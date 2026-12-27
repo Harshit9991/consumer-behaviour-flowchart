@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumer behaviour flowchart</title>
+<meta name="claude:search" content="An interactive study map of consumer behaviour: how a consumer moves from a need gap through motivation, awareness, evoked, consideration and selection sets to a decision, wrapped by personality and culture. Click any box in the hand-drawn style flowchart to read the notes, examples and models for that stage. Includes a decision-rule matrix, a multi-attribute attitude calculator and a diffusion of innovation chart. Also called a consumer decision journey or purchase funnel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#1c1f24;--soft:#596170;
+--red:#1f4e8c;--green:#3d4757;--blue:#0b6b66;--purple:#5e4a86;
+--rule:#e1e5ec;--line:#e3e8ef;--margin:#e8a6b1;
+--hi:#fbf0a0;--panel:transparent;--onred:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(90deg,transparent calc(max(5vw,16px) - 14px),var(--margin) calc(max(5vw,16px) - 14px),var(--margin) calc(max(5vw,16px) - 12px),transparent calc(max(5vw,16px) - 12px)),repeating-linear-gradient(180deg,transparent 0 37px,var(--line) 37px 38px);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+.hand{font-family:Kalam,"Comic Sans MS",cursive}
+
+/* hero: notebook page */
+.hero{padding-bottom:20px}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 24px;margin-bottom:8px}
+h1{font-family:Kalam,cursive;font-weight:700;font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0}
+.sub{margin:4px 0 0;color:var(--soft);font-size:16px}
+.tbtn{min-height:44px;padding:8px 16px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);cursor:pointer;font-weight:600}
+.tbtn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+
+/* map */
+.mapbox{overflow-x:auto;padding-block:6px}
+.map{position:relative;min-width:860px;display:grid;grid-template-columns:auto auto repeat(4,minmax(0,1fr)) minmax(0,.75fr);grid-template-rows:auto auto auto auto;column-gap:26px;row-gap:16px;align-items:center;padding:4px 4px 8px}
+.arcs{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.arcs path{fill:none;stroke:var(--purple);stroke-width:3;stroke-linecap:round}
+.node{position:relative;z-index:1;cursor:pointer;border:2px solid var(--red);border-radius:12px;background:var(--bg);padding:10px 8px;text-align:center;font-family:Kalam,cursive;line-height:1.15;min-height:44px;transition:transform .15s,box-shadow .15s}
+.node:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0002}
+.node .nm{display:block;color:var(--red);font-weight:700;font-size:19px}
+.node .nm b{font-weight:400;opacity:.55}
+.node .num{display:block;color:var(--green);font-size:17px;margin-top:2px}
+.node .drv{display:block;color:var(--blue);font-size:17px}
+.node[aria-current=true]{background:var(--red);border-color:var(--red)}
+.node[aria-current=true] .nm,.node[aria-current=true] .num,.node[aria-current=true] .drv{color:var(--onred)}
+.node.done::before{content:"✓";position:absolute;top:-11px;right:-9px;width:22px;height:22px;border-radius:50%;background:var(--blue);color:var(--bg);font:700 13px/22px Inter,sans-serif}
+.force{border-color:var(--blue)}
+.force .nm{color:var(--blue)}
+.force[aria-current=true]{background:var(--blue);border-color:var(--blue)}
+.force[aria-current=true] .nm,.force[aria-current=true] .drv{color:var(--onred)}
+.wrapper{border-color:var(--purple);padding-inline:18px}
+.wrapper .nm{color:var(--purple);font-size:24px}
+.wrapper .drv{color:var(--purple)}
+.wrapper[aria-current=true]{background:var(--purple);border-color:var(--purple)}
+.need .is{display:block;font:700 15px Inter,sans-serif;color:var(--ink)}
+.need[aria-current=true] .is{color:var(--onred)}
+.flow::after{content:"⟶";position:absolute;right:-27px;top:50%;transform:translateY(-55%);font:26px Kalam,cursive;color:var(--ink);pointer-events:none}
+.down::after{content:"↓";position:absolute;left:50%;bottom:-31px;transform:translateX(-50%);font:24px Kalam,cursive;color:var(--ink)}
+#n-personality{grid-row:1;grid-column:1/-1;justify-self:center;margin-bottom:34px}
+#n-awareness{grid-row:2;grid-column:3;margin-bottom:12px}
+#n-need-gap{grid-row:3;grid-column:1}
+#n-motivation{grid-row:3;grid-column:2}
+#n-evoked{grid-row:3;grid-column:3}
+#n-consideration{grid-row:3;grid-column:4}
+#n-selection{grid-row:3;grid-column:5}
+#n-decision{grid-row:3;grid-column:6}
+#n-do-i{grid-row:3;grid-column:7}
+#n-culture{grid-row:4;grid-column:1/-1;justify-self:center;margin-top:44px}
+.hint{margin:6px 0 0;color:var(--soft);font-size:14px}
+@media(max-width:640px){
+ .map{min-width:0;grid-template-columns:minmax(0,1fr);row-gap:34px;justify-items:stretch}
+ .map>.node{grid-row:auto!important;grid-column:1!important;margin:0!important;justify-self:stretch!important}
+ .arcs{display:none}
+ #n-personality{order:0}#n-need-gap{order:1}#n-motivation{order:2}#n-awareness{order:3}#n-evoked{order:4}#n-consideration{order:5}#n-selection{order:6}#n-decision{order:7}#n-do-i{order:8}#n-culture{order:9}
+ .flow::after{content:"↓";right:auto;left:50%;top:auto;bottom:-31px;transform:translateX(-50%);font-size:24px}
+ .node .nm,.node .num,.node .drv{display:inline;margin:0 4px}
+}
+
+/* panel */
+.panel{background:none}
+table{background:var(--bg)}
+.phead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-bottom:18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav button{min-height:44px;min-width:44px;padding:8px 14px;border-radius:10px;border:2px solid var(--rule);background:var(--bg);cursor:pointer;font-weight:600}
+.nav label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:10px;border:2px solid var(--rule);background:var(--bg);cursor:pointer;font-weight:600}
+.nav input{width:20px;height:20px;accent-color:var(--blue)}
+.crumb{color:var(--soft);font-size:15px}
+article>header h2{font-family:Kalam,cursive;font-size:clamp(32px,4.4vw,46px);line-height:1.05;margin:0;color:var(--red)}
+article.f>header h2{color:var(--blue)}
+article.w>header h2{color:var(--purple)}
+article>header .tags{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0 0;font-family:Kalam,cursive;font-size:20px}
+.tags .g{color:var(--green)}.tags .b{color:var(--blue)}.tags .p{color:var(--purple)}
+.lead{font-size:18px;max-width:70ch;margin:12px 0 22px}
+.cols{columns:2 400px;column-gap:48px}
+.blk{break-inside:avoid;border-top:2px solid var(--rule);padding:14px 0 18px;margin:0}
+.blk.wide{column-span:all}
+h3{font-size:18px;margin:0 0 8px;line-height:1.3}
+h4{font-size:16px;margin:12px 0 4px}
+p{margin:0 0 10px}
+ul,ol{margin:0 0 10px;padding-left:22px}
+li{margin-bottom:4px}
+.eg{color:var(--green)}
+.eg::before{content:"Eg: ";font-weight:700;color:var(--blue)}
+mark{background:var(--hi);color:inherit;padding:0 3px;border-radius:3px}
+.key{font-weight:600}
+.steps{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:6px 0 12px;padding:0;list-style:none}
+.steps li{margin:0;padding:8px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--rule)}
+.steps li+li::before{content:"→ ";color:var(--soft)}
+.steps.v{flex-direction:column}
+.steps.v li+li::before{content:"↓ "}
+.mx{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:4px;margin:8px 0 12px;font-size:15px}
+.mx>div{padding:8px 10px;background:var(--bg);border-radius:8px;border:1px solid var(--rule)}
+.mx .h{background:none;border:0;font-weight:600;color:var(--soft);text-align:center;padding:2px}
+.mx .rh{background:none;border:0;font-weight:600;color:var(--soft);writing-mode:horizontal-tb;align-self:center}
+.mx b{display:block;color:var(--red)}
+.bars{display:grid;gap:6px;margin:8px 0 12px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;border-radius:5px;background:var(--blue);position:relative}
+.bar i span{position:absolute;left:calc(100% + 6px);top:50%;transform:translateY(-50%);font-style:normal;font-weight:600;white-space:nowrap}
+.note{font-size:14px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px;padding:0;list-style:none}
+.chips li{margin:0;padding:4px 10px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);font-size:15px}
+details{margin:6px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:center}
+th:first-child,td:first-child{text-align:left}
+[hidden]{display:none!important}
+article{--tc:var(--red)}article.f{--tc:var(--blue)}article.w{--tc:var(--purple)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.tabs button{min-height:44px;padding:8px 14px;border-radius:10px;border:2px solid var(--tc);background:var(--bg);color:var(--tc);font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--tc);color:var(--onred)}
+.cols.one{columns:auto}
+.cols.one>.blk{max-width:880px}
+.cols.one>.blk.wide{max-width:none}
+.tnext{display:block;margin:18px 0 0 auto;min-height:44px;padding:8px 16px;border-radius:10px;border:2px solid var(--tc);background:var(--bg);color:var(--tc);font-weight:600;cursor:pointer}
+.pd{display:block;width:100%;min-width:640px;height:auto;background:var(--bg);border:1px solid var(--rule);border-radius:12px}
+.pd text{font-family:Kalam,cursive;font-size:26px}
+.pd .sm{font-size:21px}
+.pd .pa{fill:var(--red)}.pd .pb{fill:var(--blue)}.pd .pc{fill:var(--green)}.pd .pk{fill:var(--ink)}
+.pd .ln{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round}
+.pd .thick{stroke-width:3.5}.pd .acc{stroke:var(--red)}
+.pd .cv{fill:var(--bg);stroke:var(--green);stroke-width:2.5}
+.pd marker path{fill:var(--ink)}
+.pd g{cursor:pointer;transition:opacity .2s}
+.pd.focus g{opacity:.12}.pd.focus g.past{opacity:.4}.pd.focus g.on{opacity:1}
+.pd-text{max-width:75ch;margin-top:12px}
+
+/* widgets */
+.tool{background:var(--bg);border:2px solid var(--ink);border-radius:14px;padding:16px;margin:8px 0 14px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.seg button{min-height:44px;padding:8px 12px;border-radius:9px;border:2px solid var(--rule);background:var(--panel);cursor:pointer;font-weight:600;font-size:15px}
+.seg button[aria-pressed=true]{border-color:var(--red);background:var(--red);color:var(--onred)}
+.opts{display:flex;flex-wrap:wrap;gap:10px 18px;margin-bottom:10px;font-size:15px}
+.opts label{display:flex;align-items:center;gap:8px}
+.opts select,.num-in{min-height:44px;font-size:16px;padding:6px 8px;border-radius:8px;border:2px solid var(--rule);background:var(--bg)}
+.num-in{width:64px;text-align:center}
+.dm td.out,.dm th.out{opacity:.35;text-decoration:line-through}
+.dm td.win,.dm th.win{background:#e1ebf8;font-weight:700}
+.dm td.hit{color:var(--blue);font-weight:700}
+.dm td.miss{color:#b42318;font-weight:700}
+.verdict{margin:12px 0 0;font-weight:600}
+.ma td,.ma th{padding:4px}
+.ma .num-in{width:58px}
+.ladder{position:relative;display:grid;gap:0;margin:10px 0;font-size:15px}
+.ladder div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;align-items:center;padding:7px 10px}
+.ladder .pr{font-weight:700}
+.ladder .z{background:#f1f3f6;color:var(--green);font-weight:600}
+.ladder .zc{background:#e1ebf8;color:var(--red);font-weight:600}
+.ladder .zp{background:#e0f2f0;color:var(--blue);font-weight:600}
+.curve{width:100%;max-width:360px;height:auto;display:block;margin:6px 0}
+.curve path{fill:none;stroke:var(--red);stroke-width:3}
+.curve line{stroke:var(--ink);stroke-width:2}
+.curve text{fill:var(--soft);font:13px Inter,sans-serif}
+footer{color:var(--soft);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:14px}.bar{grid-template-columns:7.5em minmax(0,1fr)}.mx{font-size:14px}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Consumer behaviour</h1>
+    <p class="sub">The course map: how a need becomes a purchase. Click any box to study it.</p>
+   </div>
+   <button class="tbtn" id="b-overview" data-go="overview">Start here: overview</button>
+  </div>
+
+  <div class="mapbox">
+   <div class="map" id="map">
+    <svg class="arcs" id="arcs" aria-hidden="true"><path id="arc-top"/><path id="arc-bot"/></svg>
+    <button class="node wrapper" id="n-personality" data-go="personality"><span class="nm">Personality</span><span class="drv">shapes every stage</span></button>
+    <button class="node down" id="n-awareness" data-go="awareness"><span class="nm"><b>{</b>&nbsp;Awareness set&nbsp;<b>}</b></span><span class="num">500</span><span class="drv">Learning</span></button>
+    <button class="node need flow" id="n-need-gap" data-go="need-gap"><span class="is">IS</span><span class="nm">Need gap</span><span class="is">CS</span></button>
+    <button class="node force flow" id="n-motivation" data-go="motivation"><span class="nm">Motivation</span><span class="drv">push + pull</span></button>
+    <button class="node flow" id="n-evoked" data-go="evoked"><span class="nm"><b>{</b>&nbsp;Evoked set&nbsp;<b>}</b></span><span class="num">7–8</span><span class="drv">Memory</span></button>
+    <button class="node flow" id="n-consideration" data-go="consideration"><span class="nm"><b>{</b>&nbsp;Consideration set&nbsp;<b>}</b></span><span class="num">5–6</span><span class="drv">Perception</span></button>
+    <button class="node flow" id="n-selection" data-go="selection"><span class="nm"><b>{</b>&nbsp;Selection set&nbsp;<b>}</b></span><span class="num">3–4</span><span class="drv">Attitude</span></button>
+    <button class="node flow" id="n-decision" data-go="decision"><span class="nm"><b>{</b>&nbsp;Decision making&nbsp;<b>}</b></span><span class="num">2–3</span><span class="drv">Choice set</span></button>
+    <button class="node" id="n-do-i" data-go="do-i"><span class="nm"><b>{</b>&nbsp;Do I&nbsp;<b>}</b></span><span class="num">1</span><span class="drv">Diffusion</span></button>
+    <button class="node wrapper" id="n-culture" data-go="culture"><span class="nm">Culture</span><span class="drv">{ SI, RG, OL }</span></button>
+   </div>
+  </div>
+  <p class="hint">Each box shows how many options survive that set, and in teal, what drives it. ← → keys move between stages.</p>
+ </div>
+</header>
+
+<main class="band panel" id="panel">
+ <div class="wrap">
+  <div class="phead">
+   <span class="crumb" id="crumb">Overview</span>
+   <div class="nav">
+    <button id="prev" aria-label="Previous stage">← Prev</button>
+    <button id="next" aria-label="Next stage">Next →</button>
+    <label><input type="checkbox" id="rev"> Revised</label>
+   </div>
+  </div>
+
+<!-- OVERVIEW -->
+<article id="overview" data-name="Overview">
+ <header><h2>How a consumer decides</h2>
+  <div class="tags"><span class="g">500 → 1</span><span class="b">LIP → HIP</span><span class="p">wrapped by personality &amp; culture</span></div></header>
+ <p class="lead">Consumer behaviour tries to decode the consumer's decision-making process. Read the map left to right: a need gap creates motivation, and the options shrink set by set until one is bought. Personality (above) and culture (below) act on every stage.</p>
+ <div class="cols">
+  <section class="blk" data-tab="Where it starts"><h3>Where does the decision start?</h3>
+   <ol class="steps"><li><b>Awareness</b> of the problem</li><li><b>Interest</b> to look for alternatives</li><li><b>Desire</b> to like one option</li><li><b>Action</b>: purchase or no purchase</li></ol>
+  </section>
+  <section class="blk" data-tab="The five steps"><h3>The five steps</h3>
+   <ol><li>Problem recognition</li><li>Search for alternatives</li><li>Evaluation of alternatives</li><li>Purchase / consumption</li><li>Post-purchase / consumption evaluation</li></ol>
+   <p>Steps 2 and 3 shape the decision made during step 5. In a <b>low-involvement purchase (LIP)</b>, consumers skip steps 2 and 3.</p>
+  </section>
+  <section class="blk" data-tab="How options shrink"><h3>How the options shrink</h3>
+   <div class="bars" id="funnel"></div>
+   <p class="note">Bar lengths are not to scale: 500 would dwarf the rest.</p>
+  </section>
+  <section class="blk" data-tab="The crux"><h3>The crux of the course</h3>
+   <p><mark>How do we move consumers from LIP to HIP</mark> so that any idea stands a chance to compete in the market? That is how you acquire a consumer and retain the customer: by keeping their involvement high.</p>
+   <ul><li>A market leader should keep its product HIP (through campaigns, innovation) so other players can't take its customers.</li>
+   <li>If the leader takes customers for granted, it is likely to lose them.</li>
+   <li>The moment customers look for alternatives, the purchase becomes HIP.</li></ul>
+   <p class="eg">You use Dove; Bath &amp; Body Works asks you to give it a try, and now you're thinking about it.</p>
+  </section>
+ </div>
+</article>
+
+<!-- NEED GAP -->
+<article id="need-gap" data-name="Need gap">
+ <header><h2>Need gap</h2><div class="tags"><span class="b">Ideal state − Current state</span></div></header>
+ <p class="lead">The <b>ideal state</b> is a state of perfect comfort. The moment the ideal state and the current state differ, a <b>need gap</b> arises and we look for a solution. But we only move forward when there is <b>motivation</b> for it.</p>
+ <div class="cols">
+  <section class="blk" data-tab="How it works"><h3>The mechanism</h3>
+   <ol class="steps v"><li>Ideal state (IS) vs current state (CS)</li><li>Need gap opens</li><li>Motivation / urge kicks in</li><li>Problem (push) and solution (pull) are weighed</li><li>Approach or avoidance decides the involvement</li></ol>
+   <button class="tbtn" data-go="motivation" data-tabgo="1">See the full diagram from your notes, step by step →</button>
+  </section>
+  <section class="blk" data-tab="Need gap vs motivation"><h3>Need gap vs motivation</h3>
+   <svg class="curve" viewBox="0 0 360 190" role="img" aria-label="Motivation rises with the need gap in an S curve, peaks, then dips">
+    <line x1="40" y1="160" x2="350" y2="160"/><line x1="40" y1="160" x2="40" y2="10"/>
+    <path d="M40 158 C90 158 110 150 130 110 S170 34 215 32 S290 45 315 70"/>
+    <line x1="215" y1="26" x2="215" y2="38"/>
+    <text x="190" y="182">Need gap</text><text x="0" y="14">Motivation</text>
+   </svg>
+   <p>Motivation grows slowly, then fast, peaks, and dips when the gap gets too large. <mark>Capture the customer at the growing-motivation stage.</mark></p>
+  </section>
+ </div>
+</article>
+
+<!-- MOTIVATION -->
+<article id="motivation" class="f" data-name="Motivation">
+ <header><h2>Motivation</h2><div class="tags"><span class="b">a force: push + pull</span><span class="g">value &amp; valence</span></div></header>
+ <p class="lead">Only when the urge kicks in does one start to look for an option. There can be a need, but until motivation kicks in, one won't look for options. Motivation is a <b>vector quantity</b>: a force with direction (push or pull).</p>
+ <div class="cols">
+  <section class="blk wide" data-tab="Page diagram"><h3>Need gap → motivation → valence: the whole page in one picture</h3>
+   <p>This is the diagram from the first lecture's notes. Step through it to see how each part leads to the next.</p>
+   <div class="seg" id="pd-steps" role="group" aria-label="Diagram walkthrough">
+    <button data-s="0" aria-pressed="true">Whole diagram</button>
+    <button data-s="1" aria-pressed="false">1. Need gap</button>
+    <button data-s="2" aria-pressed="false">2. Motivation</button>
+    <button data-s="3" aria-pressed="false">3. Problem (push)</button>
+    <button data-s="4" aria-pressed="false">4. Solution (pull)</button>
+    <button data-s="5" aria-pressed="false">5. Value &amp; valence</button>
+    <button data-s="6" aria-pressed="false">6. Approach vs avoidance</button>
+   </div>
+   <div class="scroll"><svg class="pd" id="pd" viewBox="0 0 1000 560" role="img" aria-label="Diagram: the gap between ideal state and current state is the need gap. Motivation, the urge, splits into problem and solution. The solution's options V1 to V3 are compared on value and valence, which point at product, process or problem, and lead to approach with high involvement or avoidance with low involvement.">
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" /></marker></defs>
+    <g data-s="1">
+     <text x="20" y="88" class="pa">Ideal state</text>
+     <text x="40" y="238" class="pa">Current state</text>
+     <text x="88" y="152" class="pb">Need</text><text x="96" y="178" class="pb">gap</text>
+     <path d="M178 100 q-14 0 -14 14 v30 q0 10 -10 12 q10 2 10 12 v30 q0 14 14 14" class="ln"/>
+     <path d="M196 92h76M234 92v132M196 224h76" class="ln thick"/>
+    </g>
+    <g data-s="2">
+     <text x="284" y="138" class="pb">Motivation</text>
+     <path d="M284 158H392" class="ln" marker-end="url(#ah)"/>
+     <text x="284" y="190" class="pb">Urge</text>
+    </g>
+    <g data-s="3">
+     <path d="M402 150L486 102" class="ln" marker-end="url(#ah)"/>
+     <text x="498" y="104" class="pa">Problem</text>
+     <text x="600" y="82" class="pa sm">{ Intensity of the need gap</text>
+     <text x="614" y="114" class="pa sm">Involvement towards problem }</text>
+    </g>
+    <g data-s="4">
+     <path d="M402 166L492 200" class="ln" marker-end="url(#ah)"/>
+     <text x="500" y="210" class="pb">Solution</text>
+     <text x="604" y="208" class="pb sm">{ Outcome attractiveness }</text>
+     <circle cx="512" cy="254" r="12" class="cv"/><circle cx="556" cy="254" r="12" class="cv"/><circle cx="600" cy="254" r="12" class="cv"/>
+     <text x="503" y="292" class="pc sm">V1</text><text x="547" y="292" class="pc sm">V2</text><text x="591" y="292" class="pc sm">V3</text>
+    </g>
+    <g data-s="5">
+     <text x="626" y="262" class="pc">{ Value, Valence }</text>
+     <path d="M834 250L872 234" class="ln" marker-end="url(#ah)"/><path d="M834 256L872 260" class="ln" marker-end="url(#ah)"/><path d="M834 262L872 286" class="ln" marker-end="url(#ah)"/>
+     <text x="880" y="238" class="pb sm">Product</text><text x="880" y="266" class="pb sm">Process</text><text x="880" y="294" class="pb sm">Problem</text>
+    </g>
+    <g data-s="6">
+     <path d="M760 290L712 370" class="ln acc" marker-end="url(#ah)"/><path d="M790 290L850 370" class="ln acc" marker-end="url(#ah)"/>
+     <text x="640" y="404" class="pa">Approach</text><text x="632" y="436" class="pa sm">(+ve outcome)</text>
+     <text x="626" y="482" class="pk">↑ Involvement</text>
+     <text x="820" y="404" class="pa">Avoidance</text><text x="836" y="436" class="pa sm">(−ve outcome)</text>
+     <text x="826" y="482" class="pk">↓ Involvement</text>
+     <path d="M880 500C860 580 760 580 722 508" class="ln" marker-end="url(#ah)"/>
+    </g>
+   </svg></div>
+   <div class="pd-text" id="pd-text">
+    <div data-s="0"><p>Read it left to right. <b>The need gap</b> creates <b>motivation</b>. Motivation is pushed by the <b>problem</b> and pulled by the <b>solution</b>. The solution's options are compared on <b>value</b>, and when values tie, <b>valence</b> decides: <b>approach</b> (high involvement) or <b>avoidance</b> (low involvement). Use the buttons to walk through each part.</p></div>
+    <div data-s="1" hidden><h4>1. Ideal state, current state and the need gap</h4><p>The <b>ideal state</b> is a state of perfect comfort; the <b>current state</b> is where you are now. The distance between them, the bar in the diagram, is the <mark>need gap</mark>. The moment there is a difference, a need arises and we look for a solution. A gap on its own doesn't move anyone: that takes motivation.</p></div>
+    <div data-s="2" hidden><h4>2. Motivation: the urge that crosses the gap</h4><p>The arrow out of the gap is <b>motivation</b>, also called the <b>urge</b>. There can be a need, but until the urge kicks in, one won't look for options. It is drawn as an arrow because motivation is a <mark>vector quantity</mark>: a force with direction. It then splits two ways: the problem pushes, the solution pulls.</p></div>
+    <div data-s="3" hidden><h4>3. Problem: the push</h4><p>The upper branch. How hard the problem pushes depends on two things:</p><ul><li><b>Intensity of the need gap</b>: how strong is the gap?</li><li><b>Involvement towards the problem</b>: how much the person cares about solving it.</li></ul><p>A big gap the person cares about gives a strong push.</p></div>
+    <div data-s="4" hidden><h4>4. Solution: the pull</h4><p>The lower branch. The solution pulls through <b>outcome attractiveness</b>: <mark>the effort one puts in ∝ the outcome attractiveness of the solution</mark>. The three circles <b>V1, V2, V3</b> are the options on offer, each with its own value. The most attractive solution is the one with the highest value (benefits − cost).</p></div>
+    <div data-s="5" hidden><h4>5. Value and valence</h4><p>Options are first compared on <b>value</b>. If two options have the same value, <mark>valence</mark> decides. The three small arrows show what the valence can be directed at:</p><ul><li>the <b>product</b> (what you get),</li><li>the <b>process</b> (how you get it),</li><li>the <b>problem</b> (what you escape).</li></ul></div>
+    <div data-s="6" hidden><h4>6. Approach vs avoidance, and involvement</h4><p>Valence splits into two kinds:</p><ul><li><b>Approach</b>: choosing an option for its positive outcome, giving <b>↑ involvement</b>. <span class="eg">Close Up ad</span></li><li><b>Avoidance</b>: choosing an option to avoid a negative outcome, giving <b>↓ involvement</b>. <span class="eg">Colgate, Itch Guard ads</span></li></ul><p>The curved arrow runs from avoidance back to approach. Read with the rest of the notes: at the same value, approach creates higher involvement, so <mark>marketers enter the market with approach valence</mark>. (If values differ, avoidance wins, because fear is powerful.)</p></div>
+   </div>
+  </section>
+  <section class="blk" data-tab="Push &amp; pull"><h3>It depends on two things</h3>
+   <h4>1. Problem (PUSH)</h4>
+   <ul><li>Intensity of the need gap: how strong is the gap?</li><li>Involvement towards the problem</li></ul>
+   <h4>2. Solution (PULL): outcome attractiveness</h4>
+   <ul><li><mark>The effort one puts in ∝ the outcome attractiveness of the solution.</mark></li><li>The most attractive solution is the one with the highest <b>value</b> (benefits − cost).</li></ul>
+  </section>
+  <section class="blk" data-tab="Valence"><h3>Valence: when options have the same value</h3>
+   <p>If two options have the same value, <b>valence</b> decides. Valence can be towards the <b>product</b>, the <b>process</b> or the <b>problem</b>.</p>
+   <ul><li><b>Approach valence</b>: choosing an option because it has a positive outcome. <span class="eg">Close Up ad</span></li>
+   <li><b>Avoidance valence</b>: choosing an option to avoid a negative outcome. <span class="eg">Colgate and Itch Guard ads. Sensodyne offers a different value from Close Up and Colgate: sensitivity.</span></li></ul>
+  </section>
+  <section class="blk" data-tab="Which valence wins"><h3>Which valence wins?</h3>
+   <ul><li>Same value: <b>approach</b> creates higher involvement than avoidance, so <mark>enter the market with approach valence</mark>.</li>
+   <li>Different value: <b>avoidance always wins</b>, because it carries very high involvement. Fear is powerful and can induce purchase.</li>
+   <li>Grudge purchases are basically avoidance.</li></ul>
+  </section>
+  <section class="blk wide" data-tab="Motivational conflict"><h3>Motivational conflict: when value and valence are both the same</h3>
+   <div class="scroll"><table class="stack">
+    <thead><tr><th>Conflict</th><th>What happens</th><th>Example</th><th>Resolve with</th></tr></thead>
+    <tbody>
+     <tr><td><b>Approach–Approach</b><br>product vs product</td><td>Same value and valence towards P1 and P2. Once one is chosen, the other seems to have ↑ perceived benefit and ↓ perceived cost, so the chosen one's perceived value drops sharply: <b>buyer's remorse</b>.</td><td>PB₁↓ + PC₁↑ ⇒ PV₁↓↓; PB₂↑ + PC₂↓ ⇒ PV₂↑↑</td><td><b>Service innovation</b> (post-sales / post-consumption service, the 6Ps)</td></tr>
+     <tr><td><b>Approach–Avoidance</b><br>end goal (product) vs means (process)</td><td>The consumer wants the end goal but the means must be avoided.</td><td>Want Maggi, but not the maida → atta noodles, multigrain roti</td><td><b>Product innovation</b></td></tr>
+     <tr><td><b>Avoidance–Avoidance</b><br>end goal (problem) vs means (process)</td><td>The consumer wants to avoid both the end goal and the means.</td><td>Don't want to be obese, don't want to exercise → Ozempic, liposuction</td><td><b>Product innovation</b></td></tr>
+    </tbody></table></div>
+   <p><mark>Enter the market through approach–avoidance and avoidance–avoidance; sustain only through approach–approach.</mark></p>
+  </section>
+  <section class="blk" data-tab="Laddering"><h3>How to know if a consumer has approach or avoidance valence?</h3>
+   <p><b>Laddering</b> (also called a hierarchical value map or terminal value map). Laddering uncovers the consumer the more you talk to them.</p>
+   <ol class="steps"><li>Features</li><li>Attributes / advantages</li><li>Benefits</li></ol>
+   <p class="eg">Laptop with 16 GB RAM (feature) → fast (advantage) → effective computing (benefit). "Doesn't hang" is avoidance; "good gaming" is approach.</p>
+  </section>
+  <section class="blk" data-tab="Research variables"><h3>Research variables</h3>
+   <ul class="chips"><li>Need: N1–N4</li><li>Intensity of need gap: H/M/L</li><li>Involvement towards problem: H/M/L</li><li>Involvement towards product: H/M/L</li><li>Involvement towards process: H/M/L</li><li>Motivation: H/M/L</li><li>Value: V1–V3</li><li>Benefits: B1–B3</li><li>Valence: approach / avoidance</li><li>Approach valence: H/M/L</li><li>Avoidance valence: H/M/L</li><li>Motivational conflict: the 3 types</li></ul>
+  </section>
+ </div>
+</article>
+
+<!-- AWARENESS -->
+<article id="awareness" data-name="Awareness set">
+ <header><h2>{ Awareness set }</h2><div class="tags"><span class="g">≈ 500 options</span><span class="b">built by Learning / Conditioning</span></div></header>
+ <p class="lead">How do we arrive at a solution? The awareness set is constructed on the basis of <mark>learning / conditioning</mark>. There are three types.</p>
+ <div class="cols">
+  <section class="blk" data-tab="Classical"><h3>1. Classical conditioning (Ivan Pavlov)</h3>
+   <p>Learning from an in-person source, or learning from ads.</p>
+   <ol class="steps v"><li>Unconditioned stimulus (UCS) → unconditioned response (UCR)</li><li>Neutral stimulus (NS) → no response (NR)</li><li>NS + UCS → UCR</li><li>Conditioned stimulus (CS) → conditioned response (CR)</li></ol>
+  </section>
+  <section class="blk" data-tab="Instrumental"><h3>2. Instrumental / operant conditioning</h3>
+   <p><mark>Learning by doing.</mark> It has two parts:</p>
+   <h4>Positive reinforcement</h4>
+   <ol><li>Make the consumer do something that results in positive reinforcement.</li><li>Repeat until the customer has behavioural loyalty towards it.</li></ol>
+   <p><mark>All consumer promos are positive reinforcement</mark>: sales / purchase inducement.</p>
+   <h4>Negative reinforcement</h4>
+   <p>Nagging until one does the right thing: there is an irritating stimulus until you do it. <span class="eg">Alarm clock, mild electric shock.</span></p>
+   <p><mark>It works very well, and faster than positive reinforcement.</mark></p>
+  </section>
+  <section class="blk" data-tab="Vicarious"><h3>3. Vicarious / observational conditioning</h3>
+   <p><mark>Learning from others' experience.</mark> A combination of classical and instrumental: they look and do, then you follow.</p>
+   <ul><li><b>Slice-of-life ads</b> present something very natural. <span class="eg">Amul: Har Ghar Amul Ghar.</span></li>
+   <li>All influencer and celebrity marketing is vicarious conditioning.</li>
+   <li>The person you learn from should have <b>authority</b> or <b>similarity / familiarity</b>.</li></ul>
+  </section>
+  <section class="blk" data-tab="Motivation vs learning"><h3>Motivation vs learning</h3>
+   <p><mark>Motivation comes from within; learning is done from outside.</mark> They connect:</p>
+   <ul><li><b>Negative reinforcement</b>: <span class="eg">a teacher's constant nagging; someday the student gets the motivation to study.</span></li>
+   <li><b>Positive reinforcement</b>: <span class="eg">dating-app ads to buy premium; someday one is motivated to buy, and then has a good date.</span></li></ul>
+  </section>
+  <section class="blk" data-tab="Research variables"><h3>Research variables</h3>
+   <ul class="chips"><li>Type of learning: classical / instrumental / vicarious</li><li>Effectiveness of classical conditioning</li><li>…of instrumental conditioning</li><li>…of positive reinforcement</li><li>…of negative reinforcement</li><li>…of vicarious conditioning</li><li>…of a person of authority</li><li>…of a person of similarity</li></ul>
+   <p class="note">Each effectiveness variable is rated H / M / L.</p>
+  </section>
+ </div>
+</article>
+
+<!-- EVOKED -->
+<article id="evoked" data-name="Evoked set">
+ <header><h2>{ Evoked set }</h2><div class="tags"><span class="g">7–8 options</span><span class="b">formed by Memory</span></div></header>
+ <p class="lead">The evoked set is formed because of <b>memory</b>: a structure by which one stores and recollects information. Everything learnt since childhood is in memory, but most of it isn't retrievable.</p>
+ <div class="cols">
+  <section class="blk" data-tab="Attributes"><h3>We look for an attribute, not a solution</h3>
+   <p><mark>Whenever there is a need, one doesn't look for a solution. One looks for an <b>attribute</b>.</mark></p>
+   <p class="eg">Hungry and asked the first time: "chhole bhature" (convenience attribute). The second time: "dosa" (indulgence attribute).</p>
+   <p>Attributes are stored as <b>memory nodes</b>. When one is thought of, every node attached to it pops up. <mark>That is why the evoked set differs from situation to situation.</mark></p>
+  </section>
+  <section class="blk" data-tab="STM → LTM"><h3>Short-term to long-term memory</h3>
+   <ol class="steps"><li><b>STM</b> (volatile / episodic)</li><li><b>Encoding</b> via a brand tag</li><li><b>LTM</b></li><li><b>Decoding</b></li><li><b>Current memory</b></li></ol>
+   <p>Things in STM, or even in LTM, often don't get recollected. To move them from STM to LTM, companies attach a <b>brand tag</b>; when one sees or hears the tag, the brand is brought to current memory.</p>
+   <ul class="chips"><li>Brand name</li><li>Jingle</li><li>Tone</li><li>Voice</li><li>Colour</li><li>Fonts</li><li>Tagline</li><li>Ambassador</li><li>Mascot</li><li>Logo</li></ul>
+   <p>Brands can use multiple tags. <span class="eg">Orange: Fanta. Red: Ferrari. "I'm lovin' it": McDonald's.</span> After encoding, any one element is enough to bring the brand back from LTM.</p>
+  </section>
+  <section class="blk" data-tab="Schema"><h3>Schema: how memory is stored</h3>
+   <p>The structure of memory is a <mark>schema / associative network</mark>. Thinking of buying something triggers a node and the elements attached to it pop up. Sometimes a different element pops up. <span class="eg">Mom's food turns "premium" instead of "comfort" when you're away from home.</span></p>
+   <p><mark>The brand closest to the node is recalled first.</mark> <span class="eg">Indulgence → spa, Chinese food, shopping.</span></p>
+  </section>
+  <section class="blk" data-tab="Memory nodes"><h3>What brands do with nodes</h3>
+   <p>Brands want to attach themselves to the <b>premium node</b>. A new brand has to dislodge the existing brand from that node.</p>
+   <p class="eg">MU wants the premium / disruptive node, but ISB already disrupted the ecosystem and sits closest to it. Dislodging ISB isn't possible, so MU attaches to the ISB node (a competitive <b>PoP</b>) and claims another node, innovative: "MU is the innovative disruptor" (a <b>PoD</b>, its unique position). When Mesa attaches to MU, it gets choked: MU won't let Mesa have a UG batch, takes its best students, and leaves it no chance of vicarious learning.</p>
+  </section>
+  <section class="blk" data-tab="Re-positioning"><h3>Re-positioning</h3>
+   <p class="eg">Cadbury was attached to the celebration node, which got cluttered, so it moved to adult celebration and added a sexiness node to reach more people.</p>
+   <p>This can't be done in one go: a <b>substantial variation</b> confuses existing customers and they walk away. Do it slowly through many small <b>cosmetic variations</b>, without detaching from the <b>core</b> (celebration). <mark>This is re-positioning.</mark></p>
+  </section>
+  <section class="blk" data-tab="Positioning maps"><h3>Positioning map vs perceptual map</h3>
+   <div class="mx"><div class="h"></div><div class="h">Positioning map</div><div class="h">Perceptual map</div>
+    <div class="rh">Whose view</div><div>Marketer's POV: how the brand wants the market to see it</div><div>Consumer's POV: how consumers actually perceive the brand</div>
+    <div class="rh">MU</div><div>Disruptive + premium, slightly below ISB</div><div>Disruptive but <b>not</b> premium</div></div>
+   <h4>What to do when they differ</h4>
+   <ol><li><b>Learning</b>: use learning mechanisms to shift the consumer's view up into premium.</li><li><b>Re-position the brand</b> (if learning fails): accept the consumer's view and move the positioning.</li><li><b>Identify whitespaces</b>: if the premium quadrants are saturated, enter the empty one: disruptive but affordable.</li></ol>
+  </section>
+  <section class="blk" data-tab="Memory fatigue"><h3>Memory fatigue and guardrails</h3>
+   <ul><li>Keep the core message consistent and create cosmetic variations to prevent memory fatigue: don't advertise the same thing.</li>
+   <li>Memory provides guardrails: moving the brand core to something completely different will fail.</li>
+   <li>Build associations across multiple memory nodes through storytelling to encode into LTM, but don't overdo it, as it creates confusion. <span class="eg">Kamasutra coming up with pani puri.</span></li></ul>
+   <p><mark>Why memory matters:</mark> how to attach to a memory node, move to another node, identify whitespace, extend your brand, prevent memory fatigue, and respect guardrails.</p>
+  </section>
+ </div>
+</article>
+
+<!-- CONSIDERATION -->
+<article id="consideration" data-name="Consideration set">
+ <header><h2>{ Consideration set }</h2><div class="tags"><span class="g">5–6 options</span><span class="b">filtered by Perception</span></div></header>
+ <p class="lead"><mark>Perception is what meets the eye.</mark> Only when consumers see something do they notice it. First you <b>organise</b> the stimulus, then you <b>interpret</b> it, and you can only interpret what you've been able to organise.</p>
+ <div class="cols">
+  <section class="blk" data-tab="JND"><h3>Crossing the threshold: JND</h3>
+   <p>Raw stimuli (ads, price tags) must be organised into something meaningful, and they first have to cross a threshold. All you can do is create a context, because everything depends on it.</p>
+   <p>The minimum change that gets noticed is the <mark>just noticeable difference (JND)</mark>, also called the perceptual barrier or differential threshold (ΔS).</p>
+   <ul><li>To highlight an improvement: go <b>just above</b> the JND. <span class="eg">Lay's chips packet</span></li><li>To hide a reduction or downgrade: stay <b>just below</b> the JND. <span class="eg">Parle-G packet</span></li></ul>
+  </section>
+  <section class="blk" data-tab="Barriers"><h3>How consumers thicken and thin the barrier</h3>
+   <div class="bars"><div class="bar"><span>Selective attention</span><i style="width:90%;background:var(--red)"></i></div><div class="bar"><span>Perceptual defence</span><i style="width:70%;background:var(--red)"></i></div><div class="bar"><span>Selective exposure</span><i style="width:18%;background:var(--green)"></i></div></div>
+   <p class="note">Barrier thickness as the notes rank it; perceptual blocking isn't ranked.</p>
+   <ol><li><b>Selective attention</b> (thickest): a very passive act; one tunes in only when something's interesting. <span class="eg">Taking notes in class only when it feels important.</span></li>
+   <li><b>Selective exposure</b> (thinnest): an active act, full attention. <span class="eg">Reading every line of a brochure.</span></li>
+   <li><b>Perceptual blocking</b>: ignoring stimuli one dislikes. <span class="eg">Cigarette warning images.</span></li>
+   <li><b>Perceptual defence</b> (thick): interpreting stimuli differently based on past experience. <span class="eg">"My grandfather smoked and lived till 93, while my uncle died healthy at 75."</span></li></ol>
+  </section>
+  <section class="blk" data-tab="Gestalt"><h3>How marketers cross the barriers: Gestalt psychology</h3>
+   <ol><li><b>Figure and ground</b>: the figure stands out and grabs attention; it can also merge into the ground to grab attention once noticed. <span class="eg">Absolut zebra + bottle; a spotlit product in an ad.</span></li>
+   <li><b>Grouping</b>: making meaning of a whole from parts. <span class="eg">Show half a logo, or a logo without the label, and consumers still recall the brand.</span></li>
+   <li><b>Closure</b>: filling gaps using expectations; keep the first and last letters, swap the middle. <span class="eg">Adidas vs Abidas.</span></li>
+   <li><b>Utility consideration</b>: internal reference price vs external reference price.</li></ol>
+  </section>
+  <section class="blk" data-tab="Total utility"><h3>Total utility = acquisition + transactional</h3>
+   <div class="tool">
+    <div class="opts"><label>List price ₹ <input class="num-in" style="width:110px" type="number" id="tu-list" value="25000" min="0" step="500"></label><label>You pay ₹ <input class="num-in" style="width:110px" type="number" id="tu-paid" value="6000" min="0" step="500"></label></div>
+    <div class="bars" id="tu-bars"></div>
+    <p class="verdict" id="tu-out"></p>
+   </div>
+   <p class="note">Notes example: suitcase at ₹25,000, ₹6,000 after discount, TU = 25,000 + 19,000 = 44,000.</p>
+   <p><mark>To make the product stand out: raise perceived value and enhance utility.</mark></p>
+  </section>
+  <section class="blk wide" data-tab="Assimilation–contrast"><h3>Assimilation–contrast theory</h3>
+   <div class="cols" style="columns:2 320px">
+    <div class="ladder">
+     <div class="zc"><span class="pr">₹1.2L</span><span>High implausible range: iPhone launch price</span></div>
+     <div class="zc"><span class="pr"></span><span>Zone of contrast → PoD</span></div>
+     <div><span class="pr">₹55–85K</span><span>Samsung's new phone</span></div>
+     <div class="z"><span class="pr">₹30–32K</span><span>High plausible range</span></div>
+     <div class="zp"><span class="pr"></span><span>Zone of assimilation → PoP</span></div>
+     <div class="z"><span class="pr">₹9.5–10K</span><span>Low plausible range</span></div>
+     <div class="zc"><span class="pr"></span><span>Zone of contrast → PoD</span></div>
+     <div class="zc"><span class="pr">₹251</span><span>Low implausible range</span></div>
+    </div>
+    <div>
+     <ol><li>The iPhone enters at ₹1.2L, in the high implausible range, so many reject it at first.</li>
+     <li>Apple sticks to the price: "an iPhone is an iPhone, not a random phone."</li>
+     <li>Samsung launches at ₹55–85K. Consumers say: not as posh as an iPhone, but better than Vivo. Samsung pulls the market price up.</li>
+     <li>The iPhone jumps from the high implausible to the high plausible range, and consumers buy it.</li></ol>
+     <p><mark>This is how a PoD turns into a PoP</mark>, so the brand has to introduce intangibles. <span class="eg">Apple introduced its ecosystem + design.</span></p>
+     <p class="key">The fundamental foundation of perception: how can a brand come in and create a PoD?</p>
+    </div>
+   </div>
+  </section>
+ </div>
+</article>
+
+<!-- SELECTION -->
+<article id="selection" data-name="Selection set">
+ <header><h2>{ Selection set }</h2><div class="tags"><span class="g">3–4 options</span><span class="b">formed by Attitude</span></div></header>
+ <p class="lead"><mark>Attitude is a learned predisposition or a formed opinion</mark> (a vector quantity). To convert LIP to HIP, or maintain HIP, you have to move attitude from low to high. Attitude is what thins the consumer's barrier to accept a product or service.</p>
+ <div class="cols">
+  <section class="blk" data-tab="How it forms"><h3>How is attitude formed?</h3>
+   <p>It is always <b>towards</b> something (positive, negative or neutral):</p>
+   <ol><li>Consumption / need → <b>market creator</b></li><li>Product / product category → <b>category definer</b></li><li>Brand → <b>brand manager</b> (easiest to enter)</li></ol>
+   <p>If attitude towards the consumption or need is low, the consumer won't move to the next stage. <span class="eg">Attitude towards drinking is very low, so one ignores every ad about it. The marketer has to turn it from negative to positive. Once it's positive, the next stage is looking at products and categories: beer, vodka.</span></p>
+   <p>Creating attitude towards a consumption that isn't there makes you a market creator; typically these aren't marketers, mostly the government.</p>
+   <p><mark>The real meaning of first-mover advantage:</mark> not entering the market first, but moving strategically so whoever follows ends up promoting you. <span class="eg">If Mesa does promotions, it helps MU, because MU is the category creator.</span></p>
+  </section>
+  <section class="blk" data-tab="Four functions"><h3>Why is attitude formed? Four functions</h3>
+   <ol><li><b>Knowledge</b>: someone with a high need for cognition; their attitude comes from knowing about it. <span class="eg">Tiffany 4C ad; "I'm an outsider and I know MU is good."</span></li>
+   <li><b>Utilitarian</b>: all about benefits / profit; usually the largest group. <span class="eg">"I paid ₹30L for an MBA and need the ₹40L job MU promised."</span></li>
+   <li><b>Ego-defensive</b>: self-protective. <span class="eg">Using Apple for status.</span></li>
+   <li><b>Value-expressive</b>: to increase one's own self-worth; the highest attitude and involvement, the smallest group. <span class="eg">Using Apple because I'm a tech geek and like the ecosystem.</span></li></ol>
+   <p><mark>To move from need to the next stage, shift attitude from knowledge → value-expressive, or utilitarian → value-expressive.</mark> Integrate the how and the why.</p>
+   <p>Grudge purchase: buying because there is no other option.</p>
+  </section>
+  <section class="blk" data-tab="Tri-component model"><h3>Tri-component model: what attitude is made of</h3>
+   <ul class="chips"><li><b>Cognition</b>: know</li><li><b>Affect</b>: feel</li><li><b>Behaviour (conation)</b>: do</li></ul>
+   <div class="scroll"><table>
+    <thead><tr><th>Case</th><th>Order</th><th>Marketer should</th></tr></thead>
+    <tbody>
+     <tr><td>Very HIP<br><span class="note">standard learning hierarchy</span></td><td>Know → Feel → Do</td><td>Stand out with high perceived value</td></tr>
+     <tr><td>LIP<br><span class="note">low-involvement hierarchy</span></td><td>Know → Do → Feel</td><td>Purchase inducements / promotions: make them try at least once</td></tr>
+     <tr><td>Impulse<br><span class="note">experiential hierarchy</span></td><td>Feel → Do → Know</td><td>Evocative / sensorial marketing; multi-sensory beats single-sense</td></tr>
+    </tbody></table></div>
+   <p class="eg">HIP: get to know a person, develop a feeling, then ask them out (or not). LIP: knowledge exists, so you buy; if it feels great, next time it becomes HIP. Impulse: you smell good food walking by, buy it, then find out if it's good.</p>
+   <p><mark>Enter the market with an impulse or LIP purchase.</mark></p>
+  </section>
+  <section class="blk wide" data-tab="Multi-attribute model"><h3>Multi-attribute model: Attitude = Σ importance × belief</h3>
+   <p>Importance of each attribute × belief that the product has it. Change any number to see the attitude scores move. Importance should add up to 100.</p>
+   <div class="tool">
+    <div class="scroll"><table class="ma" id="ma"></table></div>
+    <div class="bars" id="ma-bars"></div>
+    <p class="verdict" id="ma-out"></p>
+    <button class="tbtn" id="ma-reset">Reset to the class example</button>
+   </div>
+   <div class="cols" style="columns:2 320px">
+    <div><h4>The student chose MU. How can IIM-A make them shift?</h4>
+    <ol><li><b>Add a new attribute.</b> <span class="eg">MU did this: learn by doing, Outclass.</span></li>
+    <li><b>Increase the importance of attributes where you're strong.</b> <span class="eg">MU: industry professionals teach here.</span></li>
+    <li><b>Decrease the importance of attributes where you're weak.</b> <span class="eg">IIM-A: forget placements, it all depends on legacy (if it were weak on placements).</span></li>
+    <li><b>Change the belief score where you're weaker.</b> <span class="eg">IIM-A: our course is the best.</span></li>
+    <li><b>Influence the competitor's rating.</b> <span class="eg">MU saying Mesa's course is bad, so a student with an offer there changes attitude.</span></li></ol></div>
+    <div><h4>Using it in practice</h4>
+    <ul><li>Segment on the basis of different attributes, normalise each segment to a bell curve and use CLT.</li><li>Use facts and surveys to get the attributes.</li></ul>
+    <h4>Pirate journey model (AAAERRR)</h4>
+    <ol class="steps"><li>Awareness</li><li>Acquisition</li><li>Activation</li><li>Engagement</li><li>Retention</li><li>Revenue</li><li>Referral</li></ol>
+    <p>Run a multi-attribute model for every stage, in sequence.</p></div>
+   </div>
+  </section>
+ </div>
+</article>
+
+<!-- DECISION -->
+<article id="decision" data-name="Decision making">
+ <header><h2>{ Decision making }</h2><div class="tags"><span class="g">2–3 options</span><span class="b">the Choice set</span></div></header>
+ <p class="lead">The final stage. <mark>This is where the choice set happens, and it is a very quick process.</mark> At this step there aren't many attributes (2–3 at most) and they carry equal weight. Certain decision-making rules decide.</p>
+ <div class="cols">
+  <section class="blk wide" data-tab="Try the rules"><h3>Try the rules on the class example</h3>
+   <p>Someone choosing a partner scores four options, A–D, on six attributes.</p>
+   <div class="tool">
+    <div class="seg" id="dm-rules" role="group" aria-label="Decision rule">
+     <button data-r="comp" aria-pressed="true">Compensatory</button>
+     <button data-r="conj" aria-pressed="false">Conjunctive</button>
+     <button data-r="disj" aria-pressed="false">Disjunctive</button>
+     <button data-r="lex" aria-pressed="false">Lexicographic</button>
+     <button data-r="seq" aria-pressed="false">All four in order</button>
+    </div>
+    <div class="opts">
+     <label>Minimum cut-off <select id="dm-min"><option>5</option><option selected>6</option><option>7</option></select></label>
+     <label>Maximum cut-off <select id="dm-max"><option>8</option><option selected>9</option></select></label>
+     <label>Last-second attribute <select id="dm-lex"></select></label>
+    </div>
+    <div class="scroll"><table class="dm" id="dm"></table></div>
+    <p class="verdict" id="dm-out"></p>
+   </div>
+  </section>
+  <section class="blk" data-tab="Compensatory"><h3>1. Compensatory rule</h3>
+   <p>Choose the option with the <b>highest overall score</b>. When the overall is highest, some lower scores are compensated by higher ones. <span class="eg">Option D, 41.</span></p>
+  </section>
+  <section class="blk" data-tab="Non-compensatory"><h3>2. Non-compensatory rules</h3>
+   <p>One score being high <b>can't</b> compensate for another being low.</p>
+   <h4>Conjunctive rule</h4><p>A <b>minimum cut-off</b> (say 6): every attribute must score at least 6, else the option is out. <span class="eg">She should be a graduate. B and C are cancelled.</span></p>
+   <h4>Disjunctive rule</h4><p>A <b>maximum cut-off</b> (say 9): scoring 9 on any attribute gets automatic selection, no minimums. <span class="eg">Wealth. C and D are selected.</span></p>
+  </section>
+  <section class="blk" data-tab="Lexicographic"><h3>3. Lexicographic rule</h3>
+   <p>At the last second, one particular attribute suddenly gains weight, and whichever option scores highest on it is the final choice.</p>
+  </section>
+  <section class="blk" data-tab="Order of rules"><h3>The order people apply them</h3>
+   <ol class="steps"><li>Conjunctive: eliminate</li><li>Disjunctive: eliminate more</li><li>Compensatory: overall</li><li>Lexicographic: final call</li></ol>
+  </section>
+  <section class="blk" data-tab="What comes next"><h3>Then the product must spread</h3>
+   <p>If only one person "gets the girl" on Shaadi.com, that's bad for the company: everyone should use the platform. <mark>The product / innovation should be diffused in society.</mark> That is the next stage.</p>
+  </section>
+ </div>
+</article>
+
+<!-- DO I -->
+<article id="do-i" data-name="Do I">
+ <header><h2>{ Do I }</h2><div class="tags"><span class="g">1 purchase</span><span class="b">Diffusion of innovation</span></div></header>
+ <p class="lead"><b>Diffusion of innovation</b>, coined by Everett Rogers, is the <mark>spread of consumption</mark>: how does a consumption spread in society?</p>
+ <div class="cols">
+  <section class="blk" data-tab="Types of innovation"><h3>Types of innovation</h3>
+   <ol><li><b>Continuous</b>: absolutely no change in consumer behaviour. About 99% of innovations; they diffuse the fastest. <span class="eg">Toothpaste: whatever the brand, you use it the same way.</span></li>
+   <li><b>Dynamically continuous</b>: some change in behaviour. <span class="eg">Wooden vs electric toothbrush; telephone vs cordless phone; waterbed vs regular bed.</span></li>
+   <li><b>Discontinuous</b>: drastic change; these are market creations and diffuse the slowest. <span class="eg">Radio → TV, horse → car.</span></li></ol>
+  </section>
+  <section class="blk" data-tab="Diffusion speed"><h3>What makes a product diffuse faster</h3>
+   <ol><li><b>Relative advantage</b>: an advantage relatively higher than the existing product, else it won't spread. The benefit must far exceed the cost (ΔB ≫ ΔC). <span class="eg">Choolah vs gas stove.</span></li>
+   <li><b>Compatibility</b>: <i>physical</i> (works with the existing utensils) and <i>socio-cultural</i>. <span class="eg">Grandmothers who cooked on a choolah opposed the easy way and spread rumours, not wanting daughters-in-law to have it easy.</span></li>
+   <li><b>Simplicity</b>: <span class="eg">the stove is easier to use.</span></li>
+   <li><b>Observability / communicability</b>: <span class="eg">everyone uses a stove, so I will too.</span></li>
+   <li><b>Trialability / divisibility</b>: <span class="eg">the sarpanch got a stove first and built community kitchens for everyone to try, then they adopted it.</span></li></ol>
+   <h4>What slows it down</h4>
+   <ul class="chips"><li>Complexity</li><li>Usability / usage</li><li>Risks</li></ul>
+  </section>
+  <section class="blk" data-tab="Adopters"><h3>Adopters: five categories over time</h3>
+   <div class="bars" id="adopters"></div>
+   <ul><li><b>Innovators</b>: very high on consumer innovativeness.</li><li><b>Early adopters</b>: follow the innovators and become opinion leaders.</li></ul>
+   <p class="note">The notes' chart labels early majority 24%; Rogers' figure, used here, is 34%.</p>
+   <p><mark>The professor disagrees with these percentages and calls them a myth: what matters is how you sell to each adopter group.</mark></p>
+  </section>
+  <section class="blk" data-tab="Non-adopters"><h3>Non-adopters</h3>
+   <ol><li><b>Unawares</b>: don't know the product exists. With good marketing they might adopt.</li>
+   <li><b>Symbolic adopters</b>: haven't seen the product, but have to use it.</li>
+   <li><b>Symbolic rejectors</b>: haven't seen it and will never use it. They have no credibility.</li>
+   <li><b>Trial adopters</b>: have seen it but can't use it because of inability (after trial).</li>
+   <li><b>Trial rejectors</b>: have seen it and won't use it, thinking it's trash (after trial).</li></ol>
+  </section>
+ </div>
+</article>
+
+<!-- PERSONALITY -->
+<article id="personality" class="w" data-name="Personality">
+ <header><h2>Personality</h2><div class="tags"><span class="p">acts on every stage of the flow</span></div></header>
+ <p class="lead">What the consumer considers is based on who they are. That is where personality comes in. <mark>80–90% is the personality we are</mark>; the remaining 10–20% is explained by the multiphrenic self and personality traits.</p>
+ <div class="cols">
+  <section class="blk" data-tab="Freud"><h3>Freud: three dimensions</h3>
+   <ul><li><b>Id</b>: seeks instant gratification.</li><li><b>Ego</b>: the actual self, between id and superego.</li><li><b>Superego</b>: the "godly" self that makes you follow social norms.</li></ul>
+   <p>Id and superego combine, which is why we're called social animals; where the id dominates, the superego has to dominate. For Freud everything connected to sex, the primal need: humans are the only species that can control and be sensual at will. <mark>But Freud couldn't classify people by these personalities.</mark></p>
+  </section>
+  <section class="blk" data-tab="Jung"><h3>Carl Gustav Jung</h3>
+   <p>Drew on dramaturgy and classified people into types (hero, rebel and so on). But these personalities are relative to the situation: a person can have different personas in different situations, learn new ones, or go to different places to fulfil them.</p>
+  </section>
+  <section class="blk" data-tab="Horney"><h3>Karen Horney</h3>
+   <ul><li>When young, personality is fluid; it solidifies with age.</li><li>It's problematic when it solidifies at a young age, most likely due to trauma.</li><li>Once solid, it can still change after major incidents: the birth of a child, the death of a loved one.</li><li>The moment personality shifts, the person experiences depression.</li></ul>
+  </section>
+  <section class="blk wide" data-tab="Horney's types"><h3>Horney's three personality types, on Maslow's triangle</h3>
+   <div class="scroll"><table class="stack">
+    <thead><tr><th>Type</th><th>Maslow level</th><th>The person</th><th>Example ads</th></tr></thead>
+    <tbody>
+     <tr><td><b>Compliant</b></td><td>Social</td><td>Follows norms, has a desire to belong, needs affiliation</td><td>Corona: the norm of getting up and going out with friends</td></tr>
+     <tr><td><b>Aggressive</b></td><td>Esteem</td><td>Seeks success and power; needs esteem and achievement</td><td>Microsoft Copilot ("Watch me"), Nandu lungi</td></tr>
+     <tr><td><b>Detached</b></td><td>Self-actualisation</td><td>Breaks rules, challenges the status quo, high need for self-actualisation and self-power</td><td>Lincoln Aviator, Tag Heuer, Apple "Think Different"</td></tr>
+    </tbody></table></div>
+   <p>Together, compliant, aggressive and detached are the <mark>trio of needs</mark>.</p>
+  </section>
+  <section class="blk" data-tab="Multiphrenic self"><h3>1. Multiphrenic self (Goffman)</h3>
+   <p>Goffman first elaborated this using dramaturgy: life is like a drama, and you do a <mark>self-presentation</mark> before the audience, depending on who the audience is.</p>
+   <div class="mx"><div class="h"></div><div class="h">Self</div><div class="h">Social</div>
+    <div class="rh">Actual</div><div><b>Actual self</b>Who am I?</div><div><b>Social self</b>Who do others think I am?</div>
+    <div class="rh">Ideal</div><div><b>Ideal self</b>Who do I want to be?</div><div><b>Ideal social self</b>Who do I want others to think I am?</div></div>
+  </section>
+  <section class="blk" data-tab="Traits"><h3>2. Personality traits</h3>
+   <p>Mostly inborn, and <b>non-orthogonal</b>: one may or may not be the opposite of another. Each is rated H / M / L.</p>
+   <details open><summary>Product and belief traits</summary>
+   <ul><li><b>Consumer innovativeness</b> (product): uses the same product in different ways; develops behavioural loyalty quickly. <span class="eg">Apple; making lassi in a washing machine.</span></li>
+   <li><b>Dogmatism</b> (belief): unwillingness to change one's belief, not the product; this is where cults form. <mark>Vicarious learning from a high-authority person who induces fear can change the belief.</mark></li>
+   <li><b>Variety / novelty seeking</b> (product): looks at different products for variety, without being innovative.</li></ul></details>
+   <details><summary>Subsets of dogmatism</summary>
+   <ul><li><b>Consumer ethnocentrism</b>: in-group behaviour; buys only their own region's products. <span class="eg">Germans buy only German cars.</span> Related: the <b>country-of-origin effect</b>, wanting a product for its heritage (luxury). <span class="eg">A Swiss watch.</span></li>
+   <li><b>Consumer xenocentrism</b>: <span class="eg">an Indian who prefers US products.</span></li>
+   <li><b>Consumer ethnophobia</b>: <span class="eg">an Indian who will never buy Indian products.</span></li>
+   <li><b>Consumer xenophobia</b>: <span class="eg">an Indian who always boycotts Chinese products.</span></li></ul></details>
+   <details><summary>Thinking and stimulation traits</summary>
+   <ul><li><b>Need for cognition</b>: high need for knowledge; asks many questions; a high-involvement consumer, which is a good thing.</li>
+   <li><b>Visualisation</b>: comprehends things as visuals. <b>Verbalisation</b>: as words.</li>
+   <li><b>Inner-directedness</b>: consumes for one's own pleasure. <b>Outer-directedness</b>: gives up something one likes to obey others.</li>
+   <li><b>Optimal stimulation level (OSL)</b>: the level of sensory input one desires or can handle. Everyone has an internal frequency (low IF → low OSL, high IF → high OSL); every environment has an external frequency. <mark>If IF and EF don't match: negative reviews, bad for the brand.</mark></li></ul></details>
+  </section>
+ </div>
+</article>
+
+<!-- CULTURE -->
+<article id="culture" class="w" data-name="Culture">
+ <header><h2>Culture</h2><div class="tags"><span class="p">{ SI: sociological intersectionalities, RG: reference groups, OL: opinion leadership }</span></div></header>
+ <p class="lead"><mark>Culture is a set of norms, beliefs, values and practices</mark>, and it determines every aspect of one's consumption.</p>
+
+ <div class="cols ct" id="c-si">
+  <section class="blk" data-tab="SI: Intersectionalities"><h3>How culture operates</h3>
+   <ul><li>Culture only sustains in the presence of an <b>other / enemy</b>; if there is none, one gets created.</li>
+   <li>Its fundamental foundation is <b>power</b>. Once a group loses it, it becomes extremely scared and protective of its culture.</li>
+   <li>The more powerful the enemy is perceived, the stronger the group. Even a small enemy must be perceived as powerful for the majority to consolidate.</li>
+   <li>The smaller group won't stay quiet: it expands and seeks support, and history and culture move in that direction. If it becomes the majority, it ends up vilifying the other group. It's a cycle.</li></ul>
+  </section>
+  <section class="blk" data-tab="SI: Intersectionalities"><h3>From culture to consumption</h3>
+   <ol class="steps v"><li><b>Culturally constitutional world</b>, shaped by sociological intersectionalities</li><li><b>Advertising &amp; fashion</b> pick heavily from it</li><li><b>Consumption world</b></li></ol>
+   <p>All of us are intersections of patriarchy, casteism, fundamentalism (religious, linguistic), racism and homophobia; together they represent <b>conservatism</b>.</p>
+   <p class="eg">The size-zero ideal today vs healthy women in the past, driven by beauty pageants. In fashion, smoking by women was once rebellious.</p>
+   <p>The advertising world is everything one sees, not just literal ads.</p>
+  </section>
+  <section class="blk" data-tab="SI: Intersectionalities"><h3>We consume for only four reasons</h3>
+   <ol><li><b>Possession</b>: to have something</li><li><b>Exchange</b>: to share or receive</li><li><b>Grooming</b>: to look better</li><li><b>Divestment</b>: to not look like others</li></ol>
+  </section>
+  <section class="blk wide" data-tab="SI: Intersectionalities"><h3>Capturing intersectionalities: Hofstede's dimensions (H / M / L)</h3>
+   <div class="scroll"><table class="stack">
+    <thead><tr><th>Dimension</th><th>Meaning</th><th>Link to conservatism / notes</th></tr></thead>
+    <tbody>
+     <tr><td><b>Power distance</b></td><td>Willingness to accept, or unwillingness to question, authority</td><td>More unwillingness to question = higher power distance. <span class="eg">The Japanese don't question authority.</span></td></tr>
+     <tr><td><b>Masculinity vs femininity</b></td><td>Masculinity focuses on power; femininity on nurture</td><td>Low on power distance → high on femininity</td></tr>
+     <tr><td><b>Uncertainty avoidance</b></td><td>Unwillingness to take a risk</td><td>Conservative people are high. Necessity entrepreneurship: high; opportunity entrepreneurship: low</td></tr>
+     <tr><td><b>Individualism vs collectivism</b></td><td>Self first vs group first</td><td>Low conservatism → individualism; high conservatism → collectivism</td></tr>
+     <tr><td><b>Long- vs short-term orientation</b></td><td>Futuristic vs in the present</td><td>Long-term: low conservatism; short-term: high</td></tr>
+     <tr><td><b>Indulgence vs restraint</b></td><td></td><td>Indulgence: low conservatism; restraint: high</td></tr>
+    </tbody></table></div>
+  </section>
+ </div>
+
+ <div class="cols ct" id="c-rg">
+  <section class="blk" data-tab="RG: Reference groups"><h3>Reference groups</h3>
+   <p>After understanding intersectionalities through Hofstede, divide culture by <mark>the groups one is part of, wants to be part of, or doesn't want to be part of</mark>. Belonging to several groups creates contradictions, which give us attributes to <b>segment</b> on.</p>
+   <p class="eg">Someone is part of the male group, wants to join the six-pack group, and doesn't want to be in the female group. All of these influence their consumption.</p>
+  </section>
+  <section class="blk" data-tab="RG: Reference groups"><h3>By mode of entry</h3>
+   <ul><li><b>Formal</b>: <span class="eg">the entire MU batch, who completed a formal procedure to get in.</span></li><li><b>Informal</b>: <span class="eg">gossip group, study group.</span></li></ul>
+   <p class="note">Religious groups can be either; they overlap, so this isn't a concrete classification.</p>
+   <h4>By membership status</h4>
+   <ul><li><b>Normative</b>: currently a member. <span class="eg">The 10K-follower gang.</span></li><li><b>Comparative</b>: want to be a member. <span class="eg">Wanting to reach the 1M gang.</span></li></ul>
+   <p class="note">Doesn't cover not wanting to be part of a group, so not concrete either.</p>
+  </section>
+  <section class="blk" data-tab="RG: Reference groups"><h3>By utility</h3>
+   <ul><li><b>Informational</b>: join to get information about the domain. <span class="eg">In the MU group to gather info.</span></li><li><b>Utilitarian</b>: already in the domain; need the group's network. <span class="eg">In the MU group for connections.</span></li><li><b>Value-expressive</b>: love the domain, it's a passion. <span class="eg">In the MU group because you love staying up to date and being part of it.</span></li></ul>
+   <p class="note">Also not concrete: it ignores not wanting to belong.</p>
+  </section>
+  <section class="blk" data-tab="RG: Reference groups"><h3>Membership × influence on self-image</h3>
+   <div class="mx"><div class="h"></div><div class="h">Positive</div><div class="h">Negative</div>
+    <div class="rh">Member</div><div><b>Contactual</b>Hero Cycles ad; already at MU and proud</div><div><b>Disclaimant</b>NIIT ad; in a group but don't want people to know</div>
+    <div class="rh">Not a member</div><div><b>Aspirational</b>Raymond and Wills ads; want to move up</div><div><b>Avoidance</b>HIV groups, cancer groups</div></div>
+  </section>
+  <section class="blk" data-tab="RG: Reference groups"><h3>Self-centrality of consumption × strength of social ties</h3>
+   <div class="mx"><div class="h"></div><div class="h">High centrality</div><div class="h">Low centrality</div>
+    <div class="rh">Strong ties</div><div><b>Insider</b>Tight ideological groups; followers can still question them</div><div><b>Mingler</b>A group that moves from Insta to Snap; there to mingle, not for the brand</div>
+    <div class="rh">Weak ties</div><div><b>Devotee</b>Followers who don't question. Cult brands always want these</div><div><b>Tourist</b>On social media 5 minutes a day; doesn't care</div></div>
+  </section>
+ </div>
+
+ <div class="cols ct" id="c-ol">
+  <section class="blk" data-tab="OL: Opinion leadership"><h3>Why become an opinion leader?</h3>
+   <ol><li><b>Post-purchase / consumption dissonance</b>: to settle one's own dissonance. <span class="eg">Buying a water bottle and telling everyone so they buy it too (validation).</span></li>
+   <li><b>Product involvement</b>: actually believing in the product. <span class="eg">Really liking MU as a brand, so you talk about it.</span></li>
+   <li><b>Message involvement</b>: liking the message, maybe not the product. <span class="eg">Barack Obama supporting the liberal party.</span></li>
+   <li><b>Social validation</b>: for money, power, influence; depends heavily on the three above.</li></ol>
+   <p><mark>You have to latch on to one of these to become an opinion leader.</mark></p>
+  </section>
+  <section class="blk" data-tab="OL: Opinion leadership"><h3>Who can be an opinion leader?</h3>
+   <ol><li><b>Need for cognition</b>: reads a lot of content</li><li><b>Consumer innovativeness</b>: how creatively you convey the content</li><li><b>Gregariousness</b>: a very outgoing personality, inherent or developed</li><li><b>Social standing</b></li><li><b>Confidence</b></li></ol>
+   <p><mark>Latch on to at least 3–4 of these to become an opinion leader, and pick up all of them to sustain it.</mark></p>
+  </section>
+  <section class="blk" data-tab="OL: Opinion leadership"><h3>Types: a two-way street</h3>
+   <p>Opinion leaders don't only give opinions; they listen to them too.</p>
+   <div class="mx"><div class="h"></div><div class="h">Giving: high</div><div class="h">Giving: low</div>
+    <div class="rh">Seeking: high</div><div><b>Socially integrated</b></div><div><b>Socially dependent</b></div>
+    <div class="rh">Seeking: low</div><div><b>Socially independent</b></div><div><b>Socially isolated</b></div></div>
+  </section>
+  <section class="blk" data-tab="OL: Opinion leadership"><h3>Market mavens</h3>
+   <p><mark>Someone who knows everything about the market but won't buy any particular product.</mark> They have credibility, but it isn't sustained.</p>
+   <p class="eg">Someone who knows all the gossip but doesn't indulge in any.</p>
+  </section>
+ </div>
+
+ <div class="cols ct" id="c-clash">
+  <section class="blk" data-tab="Attitude–culture clash"><h3>Theory of reasoned action</h3>
+   <ol class="steps v"><li><b>Attitude</b> (belief + importance of outcome) pushes intent + / −</li><li><b>Culture / subjective norm</b> (importance of referent + motivation to comply with the referent) pushes intent − / +</li><li><b>Intent</b> → <b>Behaviour</b></li></ol>
+   <p class="eg">Attitude: "Marrying this one person will give me happiness" (attitude shoots up). Culture: being forced to marry within caste because of mom (culture shoots up).</p>
+  </section>
+  <section class="blk" data-tab="Attitude–culture clash"><h3>Perceived behavioural control</h3>
+   <p>To reason out every decision taken, <mark>perceived behavioural control</mark> comes in: products that let attitude win without breaking the culture.</p>
+   <ul><li><span class="eg">Want to eat meat (attitude ↑, culture ↓) → mock meat.</span></li><li><span class="eg">Want to smoke, parents don't allow it (attitude ↑, culture ↓) → Nicorette.</span></li></ul>
+  </section>
+  <section class="blk wide" data-tab="Attitude–culture clash"><h3>Attribution theory: pacifying oneself after the decision</h3>
+   <p>Once the decision is taken, success or failure, one has to pacify oneself. <mark>Success is always attributed to oneself; failure is always attributed to outside / others.</mark> "+ Brand" marks the cells where a brand can take the credit.</p>
+   <div class="cols" style="columns:2 300px">
+    <div><h4>Self (locus of causality × stability)</h4>
+     <div class="mx"><div class="h"></div><div class="h">Internal</div><div class="h">External</div>
+      <div class="rh">Stable</div><div><b>Ability</b>+ Brand</div><div><b>Task difficulty</b></div>
+      <div class="rh">Unstable</div><div><b>Effort</b>+ Brand</div><div><b>Bad luck</b></div></div></div>
+    <div><h4>Others</h4>
+     <div class="mx"><div class="h"></div><div class="h">Internal</div><div class="h">External</div>
+      <div class="rh">Stable</div><div><b>Inability</b></div><div><b>Task easiness</b>+ Brand</div>
+      <div class="rh">Unstable</div><div><b>Lack of effort</b></div><div><b>Good luck</b>+ Brand</div></div></div>
+   </div>
+  </section>
+ </div>
+</article>
+
+ </div>
+</main>
+
+<footer class="band"><div class="wrap">Built from CB Term 2 handwritten notes, lectures 1–14. Examples are as given in class.</div></footer>
+
+<script>
+{
+const order=['overview','need-gap','motivation','awareness','evoked','consideration','selection','decision','do-i','personality','culture'];
+const $=id=>document.getElementById(id);
+const arts=[...document.querySelectorAll('#panel article')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let done={};
+try{done=JSON.parse(localStorage.getItem('cbflow-revised')||'{}')||{}}catch(e){done={}}
+let cur='overview';
+
+function paintDone(){
+ order.forEach(id=>{const n=$('n-'+id);if(n)n.classList.toggle('done',!!done[id])});
+ $('rev').checked=!!done[cur];
+}
+function show(id,scroll){
+ if(!order.includes(id))id='overview';
+ cur=id;
+ arts.forEach(a=>a.hidden=a.id!==id);
+ document.querySelectorAll('[data-go]').forEach(b=>b.setAttribute('aria-current',b.dataset.go===id?'true':'false'));
+ $('b-overview').setAttribute('aria-pressed',id==='overview'?'true':'false');
+ const i=order.indexOf(id);
+ $("crumb").textContent=i===0?"Overview":"Stage "+i+" of "+(order.length-1)+" · "+$(id).dataset.name;
+ $('prev').disabled=i===0;$('next').disabled=i===order.length-1;
+ paintDone();
+ if(scroll){const p=$('panel').getBoundingClientRect().top;if(p>innerHeight*.55||p<0)$('panel').scrollIntoView({behavior:reduce?'auto':'smooth'})}
+}
+function go(id,scroll){
+ if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+ show(id,scroll);
+}
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go,true)));
+$('prev').addEventListener('click',()=>go(order[Math.max(0,order.indexOf(cur)-1)],false));
+$('next').addEventListener('click',()=>go(order[Math.min(order.length-1,order.indexOf(cur)+1)],false));
+addEventListener('hashchange',()=>show(location.hash.slice(1),false));
+addEventListener('keydown',e=>{
+ if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowRight')$('next').click();
+ if(e.key==='ArrowLeft')$('prev').click();
+});
+$('rev').addEventListener('change',e=>{
+ done[cur]=e.target.checked;
+ try{localStorage.setItem('cbflow-revised',JSON.stringify(done))}catch(err){}
+ paintDone();
+});
+
+/* arcs drawn from the real node positions */
+function drawArcs(){
+ const map=$('map'),svg=$('arcs');
+ if(getComputedStyle(svg).display==='none')return;
+ const m=map.getBoundingClientRect(),r=id=>$(id).getBoundingClientRect();
+ const need=r('n-need-gap'),aw=r('n-awareness'),doi=r('n-do-i');
+ const mains=['n-need-gap','n-motivation','n-evoked','n-consideration','n-selection','n-decision','n-do-i'].map(r);
+ const x0=need.left-m.left-2,x1=doi.right-m.left+4,w=x1-x0;
+ svg.setAttribute('viewBox','0 0 '+m.width+' '+m.height);
+ const y0=need.top-m.top+6,ye=doi.top-m.top+2;
+ const t=Math.min(.45,Math.max(.1,(aw.left-m.left-x0)/w));
+ const a=(1-t)**3+t**3,b=1-a;
+ const c=(aw.top-m.top-12-a*(y0+ye)/2)/b;
+ $('arc-top').setAttribute('d','M'+x0+' '+y0+' C'+(x0+w*.15)+' '+c+' '+(x0+w*.85)+' '+c+' '+x1+' '+ye);
+ const yb0=need.bottom-m.top-6,ybe=doi.bottom-m.top-2;
+ const low=Math.max(...mains.map(q=>q.bottom))-m.top+22;
+ const cb=(low-.25*(yb0+ybe)/2)/.75;
+ $('arc-bot').setAttribute('d','M'+x0+' '+yb0+' C'+(x0+w*.15)+' '+cb+' '+(x0+w*.85)+' '+cb+' '+x1+' '+ybe);
+}
+const arcRO=new ResizeObserver(drawArcs);arcRO.observe($('map'));
+document.fonts&&document.fonts.ready.then(drawArcs);
+
+/* funnel */
+const fun=[['Awareness set','500',100],['Evoked set','7–8',46],['Consideration set','5–6',36],['Selection set','3–4',26],['Decision making','2–3',17],['Do I','1',8]];
+$('funnel').innerHTML=fun.map(f=>'<div class="bar"><span>'+f[0]+'</span><i style="width:'+f[2]*.82+'%;background:var(--red)"><span>'+f[1]+'</span></i></div>').join('');
+
+/* adopters */
+const ad=[['Innovators',2.5],['Early adopters',13.5],['Early majority',34],['Late majority',34],['Laggards',16]];
+$('adopters').innerHTML=ad.map(a=>'<div class="bar"><span>'+a[0]+'</span><i style="width:'+(a[1]/34*80)+'%"><span>'+a[1]+'%</span></i></div>').join('');
+
+/* utility */
+const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+function tu(){
+ const L=Math.max(0,+$('tu-list').value||0),P=Math.max(0,+$('tu-paid').value||0),T=L-P,tot=L+T,mx=Math.max(tot,1);
+ $('tu-bars').innerHTML=[['Acquisition',L,'var(--blue)'],['Transactional',T,'var(--green)'],['Total utility',tot,'var(--red)']].map(x=>'<div class="bar"><span>'+x[0]+'</span><i style="width:'+Math.max(0,x[1]/mx*75)+'%;background:'+x[2]+'"><span>'+inr(x[1])+'</span></i></div>').join('');
+ $('tu-out').textContent='TU = '+inr(L)+' + '+inr(T)+' = '+inr(tot)+(T<0?' (paying above the reference price cuts utility)':'');
+}
+['tu-list','tu-paid'].forEach(i=>$(i).addEventListener('input',tu));tu();
+
+/* decision rules */
+const dmA=['Family oriented','Independent','Beauty','Wealth','Kindness','Intelligent'];
+const dmS={A:[6,7,6,7,6,6],B:[7,5,7,7,6,8],C:[6,6,7,9,5,7],D:[7,9,7,6,6,6]};
+const opts=Object.keys(dmS),sum=o=>dmS[o].reduce((p,q)=>p+q,0);
+$('dm-lex').innerHTML=dmA.map((a,i)=>'<option value="'+i+'"'+(i===3?' selected':'')+'>'+a+'</option>').join('');
+let rule='comp';
+function best(list,f){const m=Math.max(...list.map(f));return list.filter(o=>f(o)===m)}
+function dm(){
+ const mn=+$('dm-min').value,mxc=+$('dm-max').value,lx=+$('dm-lex').value;
+ let alive=[...opts],win=[],msg='',mark=()=>'';
+ if(rule==='comp'){win=best(opts,sum);msg='Highest overall score wins: '+win.join(', ')+' ('+sum(win[0])+'). Low scores are compensated by high ones.'}
+ if(rule==='conj'){alive=opts.filter(o=>dmS[o].every(s=>s>=mn));win=alive;mark=s=>s<mn?'miss':'';msg='Every attribute must score at least '+mn+'. Still in: '+(alive.join(', ')||'nobody')+'.'}
+ if(rule==='disj'){alive=opts.filter(o=>dmS[o].some(s=>s>=mxc));win=alive;mark=s=>s>=mxc?'hit':'';msg='A score of '+mxc+'+ on any attribute means automatic selection: '+(alive.join(', ')||'nobody')+'.'}
+ if(rule==='lex'){win=best(opts,o=>dmS[o][lx]);msg='At the last second "'+dmA[lx]+'" is all that matters: '+win.join(', ')+' wins.'}
+ if(rule==='seq'){
+  const s1=opts.filter(o=>dmS[o].every(s=>s>=mn));
+  const s2h=s1.filter(o=>dmS[o].some(s=>s>=mxc)),s2=s2h.length?s2h:s1;
+  const s3=s2.length?best(s2,sum):[];
+  const s4=s3.length>1?best(s3,o=>dmS[o][lx]):s3;
+  alive=s2;win=s4;
+  msg='Conjunctive leaves '+(s1.join(', ')||'nobody')+' → disjunctive '+(s2h.length?'keeps '+s2h.join(', '):'selects nobody, so all stay')+' → compensatory picks '+(s3.join(', ')||'nobody')+(s3.length>1?' → lexicographic on '+dmA[lx]+' picks '+s4.join(', '):'')+'. Final choice: '+(s4.join(', ')||'none')+'.';
+ }
+ const cls=o=>win.includes(o)?'win':(alive.includes(o)?'':'out');
+ $('dm').innerHTML='<thead><tr><th>Attribute</th>'+opts.map(o=>'<th class="'+cls(o)+'">'+o+'</th>').join('')+'</tr></thead><tbody>'+
+  dmA.map((a,i)=>'<tr><td>'+a+'</td>'+opts.map(o=>'<td class="'+cls(o)+' '+(rule==='lex'&&i===lx?'hit':mark(dmS[o][i]))+'">'+dmS[o][i]+'</td>').join('')+'</tr>').join('')+
+  '<tr><th>Total</th>'+opts.map(o=>'<th class="'+cls(o)+'">'+sum(o)+'</th>').join('')+'</tr></tbody>';
+ $('dm-out').textContent=msg;
+}
+document.querySelectorAll('#dm-rules button').forEach(b=>b.addEventListener('click',()=>{rule=b.dataset.r;document.querySelectorAll('#dm-rules button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));dm()}));
+['dm-min','dm-max','dm-lex'].forEach(i=>$(i).addEventListener('change',dm));dm();
+
+/* multi-attribute model */
+const maB=['IIM-A','MU','SP Jain'];
+const maD=[['Placements',30,[8,9,8]],['Entrepreneurial route',30,[8,9,7]],['Networking',20,[9,7,8]],['Party',5,[7,7,6]],['Knowledge',10,[5,9,7]],['Faculty',5,[7,3,6]]];
+$('ma').innerHTML='<thead><tr><th>Attribute</th><th>Importance</th>'+maB.map(b=>'<th>'+b+'</th>').join('')+'</tr></thead><tbody>'+
+ maD.map((r,i)=>'<tr><td>'+r[0]+'</td><td><input class="num-in" type="number" min="0" max="100" id="ma-w'+i+'" value="'+r[1]+'" aria-label="Importance of '+r[0]+'"></td>'+r[2].map((v,j)=>'<td><input class="num-in" type="number" min="0" max="10" id="ma-b'+i+'-'+j+'" value="'+v+'" aria-label="'+maB[j]+' belief on '+r[0]+'"></td>').join('')+'</tr>').join('')+
+ '<tr><th>Total</th><th id="ma-wsum"></th>'+maB.map((b,j)=>'<th id="ma-t'+j+'"></th>').join('')+'</tr></tbody>';
+function ma(){
+ const w=maD.map((r,i)=>+$('ma-w'+i).value||0),ws=w.reduce((a,b)=>a+b,0);
+ const t=maB.map((b,j)=>maD.reduce((s,r,i)=>s+w[i]*(+$('ma-b'+i+'-'+j).value||0),0));
+ $('ma-wsum').textContent=ws+(ws===100?'':' ≠ 100');
+ t.forEach((v,j)=>$('ma-t'+j).textContent=v);
+ const mx=Math.max(...t,1),top=Math.max(...t);
+ $('ma-bars').innerHTML=maB.map((b,j)=>'<div class="bar"><span>'+b+'</span><i style="width:'+(t[j]/mx*78)+'%;background:'+(t[j]===top?'var(--red)':'var(--blue)')+'"><span>'+t[j]+'</span></i></div>').join('');
+ const wins=maB.filter((b,j)=>t[j]===top);
+ $('ma-out').textContent='Highest attitude: '+wins.join(' and ')+' ('+top+').';
+}
+$('ma').addEventListener('input',ma);
+$('ma-reset').addEventListener('click',()=>{maD.forEach((r,i)=>{$('ma-w'+i).value=r[1];r[2].forEach((v,j)=>$('ma-b'+i+'-'+j).value=v)});ma()});
+ma();
+
+/* tabs: every subsection is a tab */
+const tabState={};
+function setTab(a,i,scroll){
+ tabState[a.id]=i;const lab=a._labs[i];
+ a._blks.forEach(b=>b.hidden=b.dataset.tab!==lab);
+ a.querySelectorAll(':scope > .cols').forEach(c=>{const vis=[...c.querySelectorAll('.blk[data-tab]')].filter(b=>!b.hidden);c.hidden=!vis.length;c.classList.toggle('one',vis.length===1)});
+ [...a._bar.children].forEach((b,k)=>{b.setAttribute('aria-selected',k===i?'true':'false');b.tabIndex=k===i?0:-1});
+ const ni=order.indexOf(a.id),last=i===a._labs.length-1;
+ a._nx.textContent=last?(ni<order.length-1?'Next stage: '+$(order[ni+1]).dataset.name+' →':''):'Next: '+a._labs[i+1]+' →';
+ a._nx.hidden=last&&ni===order.length-1;
+ if(scroll&&a._bar.getBoundingClientRect().top<0)a._bar.scrollIntoView({behavior:reduce?'auto':'smooth'});
+}
+arts.forEach(a=>{
+ const blks=[...a.querySelectorAll('.blk[data-tab]')];
+ if(!blks.length)return;
+ const labs=[...new Set(blks.map(b=>b.dataset.tab))];
+ const bar=document.createElement('div');bar.className='tabs';bar.setAttribute('role','tablist');bar.setAttribute('aria-label',a.dataset.name+' topics');
+ labs.forEach((l,i)=>{const b=document.createElement('button');b.setAttribute('role','tab');b.dataset.i=i;b.textContent=l;bar.append(b)});
+ a.querySelector(':scope > .cols').before(bar);
+ const nx=document.createElement('button');nx.className='tnext';a.append(nx);
+ Object.assign(a,{_labs:labs,_blks:blks,_bar:bar,_nx:nx});
+ bar.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTab(a,+b.dataset.i,false)});
+ nx.addEventListener('click',()=>{const i=tabState[a.id]||0;if(i<labs.length-1)setTab(a,i+1,true);else{$('next').click();$('panel').scrollIntoView({behavior:reduce?'auto':'smooth'})}});
+ setTab(a,0,false);
+});
+document.querySelectorAll('[data-tabgo]').forEach(b=>b.addEventListener('click',()=>{const a=$(b.dataset.go);if(a._labs)setTab(a,0,false)}));
+
+/* page diagram walkthrough */
+const pdB=[...document.querySelectorAll('#pd-steps button')];
+function pdStep(s){
+ s=+s;pdB.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===s?'true':'false'));
+ const svg=$('pd');svg.classList.toggle('focus',s>0);
+ svg.querySelectorAll('g[data-s]').forEach(g=>{const k=+g.dataset.s;g.classList.toggle('on',k===s);g.classList.toggle('past',k<s)});
+ document.querySelectorAll('#pd-text > div').forEach(d=>d.hidden=+d.dataset.s!==s);
+}
+pdB.forEach(b=>b.addEventListener('click',()=>pdStep(b.dataset.s)));
+$('pd').querySelectorAll('g[data-s]').forEach(g=>g.addEventListener('click',()=>pdStep(g.dataset.s)));
+pdStep(0);
+
+show(location.hash.slice(1)||'overview',false);
+drawArcs();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
