@@ -178,6 +178,21 @@ article{--tc:var(--red)}article.f{--tc:var(--blue)}article.w{--tc:var(--purple)}
 .abbr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:6px 0 12px;font-size:15px}
 .abbr dt{font-weight:700;color:var(--red)}.abbr dd{margin:0}
 
+/* Riya running example */
+.riya{margin:14px 0 8px;padding:12px 16px 4px;border:2px solid #cfe3e0;border-left:6px solid var(--blue);border-radius:12px;background:#f4faf9}
+.riya .rt{font-family:Kalam,cursive;font-size:21px;font-weight:700;color:var(--blue);margin:0 0 4px}
+.riya table{background:var(--bg);margin-bottom:10px}
+.riya td,.riya th{text-align:left}
+.riya td.c,.riya th.c{text-align:center}
+.sch [data-k]{transition:opacity 1.2s ease,stroke .8s ease,stroke-width .8s ease}
+.sch .far{opacity:.12}.sch .past{opacity:.42}.sch .lit{opacity:1}
+.sch .lit .nd{stroke:var(--blue);stroke-width:3.5}
+.sch line.lit{stroke:var(--blue);stroke-width:3.2}
+.gest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:6px 0 14px}
+@media(max-width:760px){.gest{grid-template-columns:minmax(0,1fr)}}
+.gest figure{margin:0}
+.gest .dg{margin:0 0 6px}
+.gest figcaption{font-size:14px;color:var(--soft)}
 /* widgets */
 .tool{background:var(--bg);border:2px solid var(--ink);border-radius:14px;padding:16px;margin:8px 0 14px}
 .seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
@@ -275,6 +290,20 @@ footer{color:var(--soft);font-size:14px}
    <li>The moment customers look for alternatives, the purchase becomes HIP.</li></ul>
    <p class="eg">You use Dove; Bath &amp; Body Works asks you to give it a try, and now you're thinking about it.</p>
   </section>
+  <section class="blk wide" data-tab="Running example: Riya"><h3>One running example: Riya buys her first scooter</h3>
+   <p><b>Riya</b> is 25 and an analyst at a firm in Bengaluru. She lives with her parents in a housing society and rides 16 km each way to work on her dad's 9-year-old petrol Activa. Her dad is cautious, her mother doesn't ride, and her office has a small group of electric-scooter owners.</p>
+   <p>Every stage follows her along <mark>one path</mark>, from the need gap to the scooter she buys. Look for the <b>Riya's path</b> boxes inside each tab.</p>
+   <ol class="steps v">
+    <li><b>Need gap</b>: the Activa breaks down twice in one month.</li>
+    <li><b>Motivation</b>: avoidance valence wins: she never wants to be stranded again.</li>
+    <li><b>Awareness set (≈ 500)</b>: every two-wheeler she has ever learnt about, petrol and electric.</li>
+    <li><b>Evoked set (8)</b>: Ather, Ola, TVS iQube, Bajaj Chetak, Hero Vida, Honda Activa, TVS Jupiter, Suzuki Access.</li>
+    <li><b>Consideration set (6)</b>: Ather, Ola, TVS iQube, Bajaj Chetak, Hero Vida, a new Activa.</li>
+    <li><b>Selection set (3)</b>: Ather, Ola, TVS iQube.</li>
+    <li><b>Decision</b>: TVS iQube.</li>
+   </ol>
+   <p class="note">Prices, specs and scores in Riya's story are made up to teach the concepts. They aren't market data.</p>
+  </section>
  </div>
 </article>
 
@@ -290,6 +319,9 @@ footer{color:var(--soft);font-size:14px}
    <li><mark>The moment the two differ, a need gap arises</mark> and we start to look for a solution. If they match, there is no need, so nothing gets bought.</li>
    <li>The bigger the gap, the more intense the need: this is the <b>intensity of the need gap</b> that pushes motivation.</li></ul>
    <p class="eg">You want to feel full (IS), but you are hungry (CS): a need gap, so you look for food.</p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Ideal state</b>: she reaches office reliably on time and fresh, and the commute is economic and stress-free.</li>
+    <li><b>Current state</b>: the Activa broke down twice this month, she spends about ₹3,000 a month on petrol, and she sits in the petrol pump queue every Sunday.</li>
+    <li><b>How the gap widened from both ends</b>:<ul><li>Her current state dropped: the breakdowns.</li><li>Her ideal state rose: a colleague glides into the office parking on a silent electric scooter and charges it there.</li></ul></li></ul></div>
    <p class="note">Not in your notes, but standard in consumer behaviour: the gap can open from either end. Usually marketers raise the ideal state (showing you a better version of life) rather than wait for the current state to drop.</p>
   </section>
   <section class="blk" data-tab="How it works"><h3>The mechanism</h3>
@@ -304,6 +336,7 @@ footer{color:var(--soft);font-size:14px}
     <text x="190" y="182">Need gap</text><text x="0" y="14">Motivation</text>
    </svg>
    <p>Motivation grows slowly, then fast, peaks, and dips when the gap gets too large. <mark>Capture the customer at the growing-motivation stage.</mark></p>
+   <div class="riya"><p class="rt">Riya's path</p><p>The gap has been growing for months, but she only acts at the second breakdown. That's the "growing motivation" point where a brand should catch her.</p></div>
   </section>
  </div>
 </article>
@@ -380,6 +413,8 @@ footer{color:var(--soft);font-size:14px}
    <ul><li>Intensity of the need gap: how strong is the gap?</li><li>Involvement towards the problem</li></ul>
    <h4>2. Solution (PULL): outcome attractiveness</h4>
    <ul><li><mark>The effort one puts in ∝ the outcome attractiveness of the solution.</mark></li><li>The most attractive solution is the one with the highest <b>value</b> (benefits − cost).</li></ul>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Push (problem)</b>: the intensity of the need gap is high, since she rides 32 km every day. Her involvement towards the problem is high too: she was late twice and her manager noticed.</li>
+    <li><b>Pull (solution)</b>: the options are V1, a new petrol scooter; V2, an electric scooter; V3, cabs or the metro. Value = benefits − cost.</li></ul></div>
   </section>
   <section class="blk" data-tab="Diagram &amp; valence"><h3>Valence: when options have the same value</h3>
    <p>If two options have the same value, <b>valence</b> decides. Valence can be towards the <b>product</b>, the <b>process</b> or the <b>problem</b>.</p>
@@ -389,6 +424,9 @@ footer{color:var(--soft);font-size:14px}
   <section class="blk" data-tab="Diagram &amp; valence"><h3>Which valence wins?</h3>
    <ul><li>Same value: <b>approach</b> creates higher involvement than avoidance, so <mark>enter the market with approach valence</mark>.</li>
    <li>Different value: <b>avoidance always wins</b>, because it carries very high involvement. Fear is powerful and can induce purchase.</li></ul>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Approach</b>: an EV feels modern, techy and economically affordable to run.</li>
+    <li><b>Avoidance</b>: she wants never to be stranded again, and to stop paying for petrol.</li></ul>
+    <p>Because the values differ, <b>avoidance wins</b>: the fear of breaking down is what makes her start looking.</p></div>
   </section>
   <section class="blk" data-tab="Diagram &amp; valence"><h3>Special case: grudge purchases</h3>
    <p>A <b>grudge purchase</b> is one you make only because <mark>there is no other option</mark>. It doesn't fit neatly into either valence:</p>
@@ -396,6 +434,7 @@ footer{color:var(--soft);font-size:14px}
    <li>It isn't an ordinary <b>avoidance</b> choice either: you aren't weighing options to escape a bad outcome. The purchase is forced on you, so you buy it unwillingly.</li></ul>
    <p class="eg">Insurance, a replacement tyre after a puncture, paying a fine.</p>
    <p>It comes up again under attitude (Selection set): buying because there is no other option.</p>
+   <div class="riya"><p class="rt">Riya's path</p><p>The compulsory insurance and a new helmet: she pays for them only because she has no choice. Neither approach nor avoidance explains them, so they sit apart as a grudge purchase.</p></div>
   </section>
   <section class="blk wide" data-tab="Motivational conflict"><h3>Motivational conflict: when value and valence are both the same</h3>
    <div class="scroll"><table class="stack">
@@ -406,14 +445,37 @@ footer{color:var(--soft);font-size:14px}
      <tr><td><b>Avoidance–Avoidance</b><br>end goal (problem) vs means (process)</td><td>The consumer wants to avoid both the end goal and the means.</td><td>Don't want to be obese, don't want to exercise → Ozempic, liposuction</td><td><b>Product innovation</b></td></tr>
     </tbody></table></div>
    <p><mark>Enter the market through approach–avoidance and avoidance–avoidance; sustain only through approach–approach.</mark></p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Approach–approach</b>: she likes both Ather and the TVS iQube. Once she picks the iQube, Ather starts to look better: buyer's remorse. The fix is <b>service innovation</b>, such as community rides and free service camps.</li>
+    <li><b>Approach–avoidance</b>: she wants an EV (the goal) but fears running out of charge (the means). The fix is <b>product innovation</b>, such as a portable charger and a long battery warranty.</li>
+    <li><b>Avoidance–avoidance</b>: she doesn't want breakdowns, and she doesn't want a big loan either. The fix is <b>product innovation</b>, such as renting the battery instead of buying it.</li></ul></div>
   </section>
   <section class="blk" data-tab="Laddering"><h3>How to know if a consumer has approach or avoidance valence?</h3>
    <p><b>Laddering</b> (also called a hierarchical value map or terminal value map). Laddering uncovers the consumer the more you talk to them.</p>
    <ol class="steps"><li>Features</li><li>Attributes / advantages</li><li>Benefits</li></ol>
    <p class="eg">Laptop with 16 GB RAM (feature) → fast (advantage) → effective computing (benefit). "Doesn't hang" is avoidance; "good gaming" is approach.</p>
+   <div class="riya"><p class="rt">Riya's path</p><ol class="steps"><li><b>Feature</b>: a 3 kWh battery</li><li><b>Advantage</b>: about 100 km of real range</li><li><b>Benefit</b>: she charges only twice a week</li></ol>
+    <p>Keep asking "why does that matter?" and she lands on one of two answers, both tied to her own need gap:</p>
+    <ul><li><b>Approach</b>: "I reach office fresh and on time, for a fraction of what petrol cost me."</li>
+    <li><b>Avoidance</b>: "I'm never late for work again because the scooter wouldn't start or ran dry."</li></ul>
+    <p>Riya keeps coming back to the second answer, which confirms her <b>avoidance valence</b>.</p></div>
   </section>
   <section class="blk" data-tab="Research variables"><h3>Research variables</h3>
    <ul class="chips"><li>Need: N1, N2, N3, N4</li><li>Intensity of the need gap: High / Medium / Low</li><li>Involvement towards the problem: High / Medium / Low</li><li>Involvement towards the product: High / Medium / Low</li><li>Involvement towards the process: High / Medium / Low</li><li>Motivation: High / Medium / Low</li><li>Value of the options: V1, V2, V3</li><li>Benefits of the options: B1, B2, B3</li><li>Valence: approach / avoidance</li><li>Approach valence: High / Medium / Low</li><li>Avoidance valence: High / Medium / Low</li><li>Motivational conflict: approach–approach / approach–avoidance / avoidance–avoidance</li></ul>
+   <div class="riya"><p class="rt">Riya's path</p><div class="scroll"><table><thead><tr><th>Research variable</th><th>Riya</th><th>Why</th></tr></thead><tbody>
+    <tr><td>Need: N1, N2, N3, N4</td><td>N1 a reliable commute · N2 low running cost · N3 reaching on time · N4 arriving fresh</td><td>Her four needs, read from her ideal state</td></tr>
+    <tr><td>Intensity of the need gap</td><td><b>High</b></td><td>Two breakdowns in a month, 32 km a day</td></tr>
+    <tr><td>Involvement towards the problem</td><td><b>High</b></td><td>Late twice, and her manager noticed</td></tr>
+    <tr><td>Involvement towards the product</td><td><b>Medium</b></td><td>She needs it to work; she isn't into scooters as such</td></tr>
+    <tr><td>Involvement towards the process</td><td><b>High</b></td><td>Charging, battery life and the loan all worry her</td></tr>
+    <tr><td>Motivation</td><td><b>High</b></td><td>She acts right after the second breakdown</td></tr>
+    <tr><td>Value of the options: V1, V2, V3</td><td>V1 petrol scooter: Medium · V2 electric scooter: <b>High</b> · V3 cabs / metro: Low</td><td>Value = benefits − cost</td></tr>
+    <tr><td>Benefits of the options: B1, B2, B3</td><td>B1: familiar, quick to refuel · B2: lowest running cost, fewer breakdowns, modern · B3: no riding, but slow and costly every day</td><td>What each option gives her</td></tr>
+    <tr><td>Valence</td><td><b>Avoidance</b></td><td>The values differ, so avoidance wins</td></tr>
+    <tr><td>Approach valence</td><td><b>Medium</b></td><td>She likes that an EV feels modern</td></tr>
+    <tr><td>Avoidance valence</td><td><b>High</b></td><td>Never stranded again, no more petrol bills</td></tr>
+    <tr><td>Motivational conflict</td><td><b>Approach–avoidance</b></td><td>She wants an EV but fears running out of charge</td></tr>
+    </tbody></table></div>
+    <p class="note">Your notes don't define N1–N4, so here they are read as Riya's four needs.</p></div>
   </section>
  </div>
 </article>
@@ -443,6 +505,7 @@ footer{color:var(--soft);font-size:14px}
    </ol>
    <h4>How marketers use it</h4>
    <p>The brand is the bell. An ad keeps pairing the brand (NS) with something that already makes you feel good (UCS): music, a celebrity, a celebration. After enough repetitions, the brand alone (CS) brings back that feeling (CR). <span class="eg">Cadbury, shown again and again at celebrations, until Cadbury itself feels like celebration.</span></p>
+   <div class="riya"><p class="rt">Riya's path</p><p>An EV ad keeps showing the brand (<b>NS</b>) next to upbeat music and a young city skyline (<b>UCS</b>), which already make her feel "modern me" (<b>UCR</b>). After enough repetitions, the brand's logo alone (<b>CS</b>) gives her that feeling (<b>CR</b>).</p></div>
   </section>
   <section class="blk" data-tab="Instrumental"><h3>2. Instrumental / operant conditioning</h3>
    <p><mark>Learning by doing.</mark> It has two parts:</p>
@@ -452,6 +515,8 @@ footer{color:var(--soft);font-size:14px}
    <h4>Negative reinforcement</h4>
    <p>Nagging until one does the right thing: there is an irritating stimulus until you do it. <span class="eg">Alarm clock, mild electric shock.</span></p>
    <p><mark>It works very well, and faster than positive reinforcement.</mark></p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Positive reinforcement</b>: a free test ride, an exchange bonus on the old Activa, and an app that shows "₹2,100 saved vs petrol this month". Seeing that every month builds behavioural loyalty.</li>
+    <li><b>Negative reinforcement</b>: the Sunday petrol queue is the irritating stimulus, and it only stops once she switches.</li></ul></div>
   </section>
   <section class="blk" data-tab="Vicarious"><h3>3. Vicarious / observational conditioning</h3>
    <p><mark>Learning from others' experience.</mark> A combination of classical and instrumental: they look and do, then you follow.</p>
@@ -461,11 +526,14 @@ footer{color:var(--soft);font-size:14px}
    <h4>Two modes: who you learn from</h4>
    <ul><li><b>Person of authority</b>: someone whose expertise or status makes you trust them, so you copy what they use. <span class="eg">A dentist recommending a toothpaste.</span></li>
    <li><b>Person of familiarity (similarity)</b>: someone like you, so you think "if it worked for them, it'll work for me". <span class="eg">Slice-of-life ads, everyday influencers, a friend.</span></li></ul>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Person of authority</b>: an auto YouTuber with a big following compares range in real traffic.</li>
+    <li><b>Person of familiarity</b>: her colleague says "I spend ₹400 a month on charging", and that persuades her more than any ad.</li></ul></div>
   </section>
   <section class="blk" data-tab="Motivation vs learning"><h3>Motivation vs learning</h3>
    <p><mark>Motivation comes from within; learning is done from outside.</mark> They connect:</p>
    <ul><li><b>Negative reinforcement</b>: <span class="eg">a teacher's constant nagging; someday the student gets the motivation to study.</span></li>
    <li><b>Positive reinforcement</b>: <span class="eg">dating-app ads to buy premium; someday one is motivated to buy, and then has a good date.</span></li></ul>
+   <div class="riya"><p class="rt">Riya's path</p><p>The motivation comes from within (the breakdowns). The learning comes from outside (ads, test rides, her colleague). Together they build her awareness set: every two-wheeler she has ever learnt about, around 500 models and variants.</p></div>
   </section>
   <section class="blk" data-tab="Research variables"><h3>Research variables</h3>
    <ul class="chips"><li>Type of learning: classical / instrumental / vicarious</li><li>Effectiveness of classical conditioning: High / Medium / Low</li><li>Effectiveness of instrumental conditioning: High / Medium / Low</li><li>Effectiveness of positive reinforcement: High / Medium / Low</li><li>Effectiveness of negative reinforcement: High / Medium / Low</li><li>Effectiveness of vicarious conditioning: High / Medium / Low</li><li>Effectiveness of a person of authority: High / Medium / Low</li><li>Effectiveness of a person of familiarity (similarity): High / Medium / Low</li></ul>
@@ -482,12 +550,16 @@ footer{color:var(--soft);font-size:14px}
    <p><mark>Whenever there is a need, one doesn't look for a solution. One looks for an <b>attribute</b>.</mark></p>
    <p class="eg">Hungry and asked the first time: "chhole bhature" (convenience attribute). The second time: "dosa" (indulgence attribute).</p>
    <p>Attributes are stored as <b>memory nodes</b>. When one is thought of, every node attached to it pops up. <mark>That is why the evoked set differs from situation to situation.</mark></p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li>On a stressful morning she thinks "won't break down", and the Honda Activa and TVS iQube pop up.</li>
+    <li>On a payday evening she thinks "cool tech", and Ather and Ola pop up.</li></ul>
+    <p>The evoked set changes with the situation. Across those moments, hers holds 8: Ather, Ola, TVS iQube, Bajaj Chetak, Hero Vida, Honda Activa, TVS Jupiter and Suzuki Access.</p></div>
   </section>
   <section class="blk" data-tab="Attributes"><h3>Short-term to long-term memory</h3>
    <ol class="steps"><li><b>STM</b> (volatile / episodic)</li><li><b>Encoding</b> via a brand tag</li><li><b>LTM</b></li><li><b>Decoding</b></li><li><b>Current memory</b></li></ol>
    <p>Things in STM, or even in LTM, often don't get recollected. To move them from STM to LTM, companies attach a <b>brand tag</b>; when one sees or hears the tag, the brand is brought to current memory.</p>
    <ul class="chips"><li>Brand name</li><li>Jingle</li><li>Tone</li><li>Voice</li><li>Colour</li><li>Fonts</li><li>Tagline</li><li>Ambassador</li><li>Mascot</li><li>Logo</li></ul>
    <p>Brands can use multiple tags. <span class="eg">Orange: Fanta. Red: Ferrari. "I'm lovin' it": McDonald's.</span> After encoding, any one element is enough to bring the brand back from LTM.</p>
+   <div class="riya"><p class="rt">Riya's path</p><p>Brand tags carry the brands into her long-term memory: a scooter's distinctive colour on the road, the jingle in an EV ad, the TVS logo on the moped her dad rode before the Activa. Seeing any one tag brings the brand back to mind.</p></div>
   </section>
   <section class="blk" data-tab="Schema"><h3>Schema: how memory is stored</h3>
    <svg class="dg" viewBox="0 0 720 400" role="img" aria-label="Schema: an indulgence node linked to spa, Chinese food and shopping at different distances; mom's food linked to comfort at home and premium away from home"><line class="ln" x1="200" y1="200" x2="200" y2="95"/><line class="ln" x1="200" y1="200" x2="58" y2="290"/><line class="ln" x1="200" y1="200" x2="330" y2="345"/><ellipse class="nd lp" cx="200" cy="200" rx="70" ry="30"/><text class="" x="200" y="206" text-anchor="middle">Indulgence</text><ellipse class="nd " cx="200" cy="80" rx="48" ry="26"/><text class="sm" x="200" y="86" text-anchor="middle">Spa</text><ellipse class="nd " cx="70" cy="300" rx="70" ry="26"/><text class="sm" x="70" y="306" text-anchor="middle">Chinese food</text><ellipse class="nd " cx="335" cy="355" rx="70" ry="26"/><text class="sm" x="335" y="361" text-anchor="middle">Shopping</text><text class="a xs" x="212" y="140">1st: closest</text><text class="a xs" x="96" y="236">2nd</text><text class="a xs" x="282" y="268">3rd: farthest</text><line class="ln" x1="560" y1="200" x2="560" y2="98"/><line class="ln la dash" x1="560" y1="200" x2="560" y2="302"/><ellipse class="nd lp" cx="560" cy="200" rx="72" ry="30"/><text class="" x="560" y="206" text-anchor="middle">Mom's food</text><ellipse class="nd " cx="560" cy="80" rx="64" ry="26"/><text class="sm" x="560" y="86" text-anchor="middle">Comfort</text><ellipse class="nd la" cx="560" cy="320" rx="64" ry="26"/><text class="sm" x="560" y="326" text-anchor="middle">Premium</text><text class="s xs" x="574" y="140">at home</text><text class="a xs" x="574" y="262">away from home</text><text class="s xs" x="360" y="30" text-anchor="middle">Each oval is a memory node; lines are associations</text></svg>
@@ -495,13 +567,58 @@ footer{color:var(--soft);font-size:14px}
    <p>The structure of memory is a <mark>schema / associative network</mark>. Thinking of buying something triggers a node and the elements attached to it pop up. Sometimes a different element pops up. <span class="eg">Mom's food turns "premium" instead of "comfort" when you're away from home.</span></p>
    <p><mark>The brand closest to the node is recalled first.</mark> <span class="eg">Indulgence → spa, Chinese food, shopping.</span></p>
   </section>
+  <section class="blk wide" data-tab="Schema"><h3>Riya's schema: how she moves across nodes</h3>
+   <p>Press play to watch Riya's thought move from one node to the next, slowly, the way recall works. You can also click a step.</p>
+   <div class="seg" id="sch-steps" role="group" aria-label="Riya's schema, step by step"><button id="sch-play" aria-pressed="false">▶ Play slowly</button><button data-s="1" aria-pressed="true">1. The trigger</button><button data-s="2" aria-pressed="false">2. Won't break down</button><button data-s="3" aria-pressed="false">3. Cheap to run</button><button data-s="4" aria-pressed="false">4. Cool tech</button><button data-s="5" aria-pressed="false">5. Why iQube keeps coming back</button></div>
+   <div class="scroll"><svg class="dg big sch" id="sch" viewBox="0 0 820 440" role="img" aria-label="Riya's schema: the commute node links to three attribute nodes, won't break down, cheap to run and cool tech, each linked to scooter brands; TVS iQube links to two of them">
+    <line class="ln ls" data-k="1" x1="186" y1="210" x2="228" y2="100"/><line class="ln ls" data-k="1" x1="186" y1="220" x2="240" y2="220"/><line class="ln ls" data-k="1" x1="186" y1="230" x2="256" y2="340"/>
+    <line class="ln" data-k="2" x1="412" y1="80" x2="510" y2="54"/><line class="ln" data-k="2" data-also="5" x1="412" y1="98" x2="636" y2="164"/>
+    <line class="ln" data-k="3" x1="400" y1="226" x2="516" y2="258"/><line class="ln" data-k="3" data-also="5" x1="400" y1="214" x2="636" y2="176"/>
+    <line class="ln" data-k="4" x1="384" y1="358" x2="516" y2="380"/><line class="ln" data-k="4" x1="380" y1="336" x2="522" y2="280"/>
+    <g data-k="1"><ellipse class="nd lp" cx="100" cy="220" rx="86" ry="30"/><text x="100" y="226" text-anchor="middle">Getting to office</text></g>
+    <g data-k="2"><ellipse class="nd" cx="320" cy="90" rx="92" ry="28"/><text class="sm" x="320" y="96" text-anchor="middle">Won't break down</text></g>
+    <g data-k="3"><ellipse class="nd" cx="320" cy="220" rx="80" ry="28"/><text class="sm" x="320" y="226" text-anchor="middle">Cheap to run</text></g>
+    <g data-k="4"><ellipse class="nd" cx="320" cy="350" rx="64" ry="28"/><text class="sm" x="320" y="356" text-anchor="middle">Cool tech</text></g>
+    <g data-k="2"><ellipse class="nd" cx="580" cy="46" rx="70" ry="24"/><text class="sm" x="580" y="52" text-anchor="middle">Honda Activa</text><text class="a xs" x="452" y="56">1st</text></g>
+    <g data-k="2" data-also="3 5"><ellipse class="nd lb" cx="700" cy="170" rx="64" ry="26"/><text class="sm" x="700" y="176" text-anchor="middle">TVS iQube</text></g>
+    <text class="a xs" data-k="2" x="520" y="122">2nd</text><text class="a xs" data-k="3" x="520" y="186">2nd</text>
+    <g data-k="3" data-also="4"><ellipse class="nd" cx="580" cy="265" rx="58" ry="24"/><text class="sm" x="580" y="271" text-anchor="middle">Ola</text></g>
+    <text class="a xs" data-k="3" x="446" y="260">1st</text><text class="a xs" data-k="4" x="470" y="320">2nd</text>
+    <g data-k="4"><ellipse class="nd" cx="580" cy="385" rx="58" ry="24"/><text class="sm" x="580" y="391" text-anchor="middle">Ather</text><text class="a xs" x="436" y="392">1st</text></g>
+    <text class="b sm" data-k="5" x="700" y="226" text-anchor="middle">on 2 of her 3 nodes</text>
+    <g id="sch-dot" transform="translate(14 220)"><circle r="9" fill="var(--red)"/><text class="a sm" x="0" y="-16" text-anchor="middle">Riya</text></g>
+   </svg></div>
+   <div class="pd-text" id="sch-text">
+    <div data-s="1"><p>The second breakdown fires a node in Riya's memory: <b>getting to office</b>. Three attribute nodes hang off it. She doesn't think of a brand yet: <mark>she looks for an attribute, not a solution.</mark></p></div>
+    <div data-s="2" hidden><p>Late again, she thinks <b>"won't break down"</b>. The brands attached to that node pop up, closest first: the <b>Honda Activa</b> (years of being "the reliable scooter"), then the <b>TVS iQube</b>.</p></div>
+    <div data-s="3" hidden><p>Paying ₹3,000 a month for petrol, she moves to <b>"cheap to run"</b>. Now <b>Ola</b> pops up first, and the <b>TVS iQube</b> comes up again.</p></div>
+    <div data-s="4" hidden><p>On a payday evening, after seeing her colleague's scooter, she drifts to <b>"cool tech"</b>. <b>Ather</b> sits closest to it, then <b>Ola</b>.</p></div>
+    <div data-s="5" hidden><p>The <b>TVS iQube</b> is the only brand attached to two of her three attribute nodes, so it keeps popping up whichever way she thinks. Everything that popped up, plus a few more brands, forms her <b>evoked set of 8</b>.</p></div>
+   </div>
+  </section>
   <section class="blk wide" data-tab="Memory nodes"><h3>What brands do with nodes</h3>
    <p>Brands want to attach themselves to the <b>premium node</b>. A new brand has to dislodge the existing brand from that node.</p>
    <div class="side"><p class="eg">MU wants the premium / disruptive node, but ISB already disrupted the ecosystem and sits closest to it. Dislodging ISB isn't possible, so MU attaches to the ISB node (a competitive <b>PoP</b>) and claims another node, innovative: "MU is the innovative disruptor" (a <b>PoD</b>, its unique position). When Mesa attaches to MU, it gets choked: MU won't let Mesa have a UG batch, takes its best students, and leaves it no chance of vicarious learning.</p><svg class="dg" viewBox="0 0 540 380" role="img" aria-label="Disruptive node near ISB; MU attached to ISB as competitive PoP and to the Innovative node as PoD; Mesa attached to MU inside the city"><defs><marker id="a-mn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><ellipse cx="300" cy="200" rx="78" ry="160" fill="none" stroke="#2e8b57" stroke-width="2.5"/><text class="sm" style="fill:#2e8b57" x="352" y="56">City</text><line class="ln la" x1="140" y1="88" x2="252" y2="96"/><line class="ln ls dash" x1="120" y1="104" x2="262" y2="196" marker-end="url(#a-mn)"/><text class="s xs" x="98" y="176">far: needs learning</text><line class="ln" x1="300" y1="122" x2="300" y2="172"/><text class="b xs" x="310" y="152">competitive PoP</text><line class="ln" x1="340" y1="200" x2="420" y2="200"/><text class="a xs" x="384" y="190">PoD</text><line class="ln" x1="300" y1="228" x2="300" y2="282"/><text class="s xs" x="310" y="262">choked</text><ellipse class="nd " cx="96" cy="82" rx="64" ry="26"/><text class="sm" x="96" y="88" text-anchor="middle">Disruptive</text><ellipse class="nd " cx="300" cy="98" rx="44" ry="26"/><text class="sm" x="300" y="104" text-anchor="middle">ISB</text><ellipse class="nd lb" cx="300" cy="200" rx="44" ry="26"/><text class="sm" x="300" y="206" text-anchor="middle">MU</text><ellipse class="nd " cx="300" cy="306" rx="44" ry="26"/><text class="sm" x="300" y="312" text-anchor="middle">Mesa</text><ellipse class="nd " cx="474" cy="200" rx="62" ry="26"/><text class="sm" x="474" y="206" text-anchor="middle">Innovative</text><text class="a xs" x="420" y="246">unique position</text></svg></div>
   </section>
+  <section class="blk wide" data-tab="Memory nodes"><h3>Riya's market: how the TVS iQube positions, then repositions</h3>
+   <div class="seg" data-walk="mnr" role="group" aria-label="TVS iQube positioning walkthrough"><button data-s="1" aria-pressed="true">1. The space today</button><button data-s="2" aria-pressed="false">2. iQube enters</button><button data-s="3" aria-pressed="false">3. iQube positions</button><button data-s="4" aria-pressed="false">4. iQube repositions</button></div>
+   <div class="scroll"><svg class="dg big walk" id="mnr" viewBox="0 0 820 400" role="img" aria-label="Electric scooter category with Ather near premium tech and Ola near affordable; TVS iQube enters with points of parity, claims the reliable node as its point of difference, then moves towards a modern family EV node"><defs><marker id="a-mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>
+    <g data-s="1"><ellipse cx="430" cy="200" rx="92" ry="172" fill="none" stroke="#2e8b57" stroke-width="2.5"/><text class="sm" style="fill:#2e8b57" x="430" y="20" text-anchor="middle">Electric scooters</text><line class="ln" x1="210" y1="85" x2="380" y2="85"/><text class="a xs" x="262" y="76">closest</text><line class="ln" x1="202" y1="315" x2="380" y2="315"/><text class="a xs" x="262" y="306">closest</text><ellipse class="nd" cx="130" cy="85" rx="80" ry="26"/><text class="sm" x="130" y="91" text-anchor="middle">Premium tech</text><ellipse class="nd" cx="430" cy="85" rx="50" ry="26"/><text class="sm" x="430" y="91" text-anchor="middle">Ather</text><ellipse class="nd" cx="130" cy="315" rx="72" ry="26"/><text class="sm" x="130" y="321" text-anchor="middle">Affordable</text><ellipse class="nd" cx="430" cy="315" rx="50" ry="26"/><text class="sm" x="430" y="321" text-anchor="middle">Ola</text></g>
+    <g data-s="2"><line class="ln ls dash" x1="370" y1="190" x2="200" y2="108" marker-end="url(#a-mr)"/><text class="s xs" x="168" y="162">can't dislodge Ather</text><text class="b xs" x="200" y="236">competitive PoP:</text><text class="b xs" x="200" y="256">app, connected, range</text><ellipse class="nd lb" cx="430" cy="200" rx="62" ry="26"/><text class="sm" x="430" y="206" text-anchor="middle">TVS iQube</text></g>
+    <g data-s="3"><line class="ln" x1="492" y1="200" x2="598" y2="200"/><text class="a xs" x="530" y="190">PoD</text><ellipse class="nd" cx="690" cy="200" rx="92" ry="26"/><text class="sm" x="690" y="206" text-anchor="middle">Reliable / trusted</text><text class="a xs" x="640" y="246">unique position</text></g>
+    <g data-s="4"><text class="s xs" x="500" y="222">core stays</text><path class="ln lb dash" d="M470 222 C520 290 560 326 588 330" marker-end="url(#a-mr)"/><ellipse class="nd lb" cx="690" cy="330" rx="100" ry="26"/><text class="sm" x="690" y="336" text-anchor="middle">Modern family EV</text><text class="b xs" x="470" y="372">cosmetic variations: new colours,</text><text class="b xs" x="470" y="392">bigger battery, a touchscreen</text></g>
+   </svg></div>
+   <div class="pd-text" data-walktext="mnr">
+    <div data-s="1"><p>When the iQube arrives, the electric-scooter category already has owners. <b>Ather</b> sits closest to the <b>premium tech</b> node and <b>Ola</b> to the <b>affordable</b> node, so Riya's memory recalls them first.</p></div>
+    <div data-s="2" hidden><p>As an emerging brand, the iQube can't dislodge Ather from premium tech. So it attaches to the category instead, with an app, connected features and comparable range. These are its <b>points of parity (PoP)</b>: enough to count as a "real" electric scooter.</p></div>
+    <div data-s="3" hidden><p>It then claims a node nobody in the category owns: <b>reliable / trusted</b>, borrowed from TVS's decades of scooters and its service network. That's its <b>point of difference (PoD)</b> and its unique position. For Riya, whose motivation is avoidance, it's the node that matters most.</p></div>
+    <div data-s="4" hidden><p>Over time, "reliable" starts to read as "an EV for dads". TVS repositions slowly, through <b>cosmetic variations</b> such as new colours, bigger battery options and a touchscreen, without detaching from its core (reliable). The iQube moves towards a new node, <b>modern family EV</b>. A <b>substantial variation</b>, such as jumping straight to premium tech, would confuse its existing buyers.</p></div>
+   </div>
+  </section>
   <section class="blk" data-tab="Re-positioning"><h3>Re-positioning</h3>
    <p class="eg">Cadbury was attached to the celebration node, which got cluttered, so it moved to adult celebration and added a sexiness node to reach more people.</p>
    <p>This can't be done in one go: a <b>substantial variation</b> confuses existing customers and they walk away. Do it slowly through many small <b>cosmetic variations</b>, without detaching from the <b>core</b> (celebration). <mark>This is re-positioning.</mark></p>
+   <div class="riya"><p class="rt">Riya's path</p><p>The Bajaj Chetak came back as an electric scooter without leaving its heritage core. That's a cosmetic variation, not a substantial one.</p></div>
   </section>
   <section class="blk wide" data-tab="Positioning maps"><h3>Positioning map vs perceptual map</h3>
    <div class="scroll"><svg class="dg big" viewBox="0 0 760 400" role="img" aria-label="Positioning map: MU in quadrant I below ISB, repositioning arrow to quadrant II. Perceptual map: MU in quadrant II, learning arrow to quadrant I. Green whitespace in quadrant IV of both"><defs><marker id="a-pm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><text class="a sm" x="175" y="28" text-anchor="middle">Positioning map (marketer)</text><line class="ln" x1="175" y1="50" x2="175" y2="305"/><line class="ln" x1="25" y1="175" x2="330" y2="175"/><text class="sm" x="167" y="62" text-anchor="end">Premium</text><text class="sm" x="330" y="199" text-anchor="end">Disruptive</text><text class="b sm" x="315" y="70">I</text><text class="b sm" x="32" y="70">II</text><text class="b sm" x="32" y="300">III</text><text class="b sm" x="315" y="300">IV</text><circle cx="253" cy="88" r="14" fill="none" stroke="var(--ink)" stroke-width="3"/><text class="xs" x="273" y="93">ISB</text><circle cx="235" cy="250" r="14" fill="none" stroke="#2e8b57" stroke-width="3"/><text class="a sm" x="575" y="28" text-anchor="middle">Perceptual map (consumer)</text><line class="ln" x1="575" y1="50" x2="575" y2="305"/><line class="ln" x1="425" y1="175" x2="730" y2="175"/><text class="sm" x="567" y="62" text-anchor="end">Premium</text><text class="sm" x="730" y="199" text-anchor="end">Disruptive</text><text class="b sm" x="715" y="70">I</text><text class="b sm" x="432" y="70">II</text><text class="b sm" x="432" y="300">III</text><text class="b sm" x="715" y="300">IV</text><circle cx="653" cy="88" r="14" fill="none" stroke="var(--ink)" stroke-width="3"/><text class="xs" x="673" y="93">ISB</text><circle cx="635" cy="250" r="14" fill="none" stroke="#2e8b57" stroke-width="3"/><circle cx="225" cy="125" r="14" fill="none" stroke="var(--red)" stroke-width="3"/><text class="a xs" x="245" y="130">MU</text><circle cx="85" cy="125" r="14" fill="none" stroke="#d9a400" stroke-width="3"/><line class="ln la" x1="207" y1="125" x2="104" y2="125" marker-end="url(#a-pm)"/><text class="a xs" x="118" y="114">reposition</text><circle cx="505" cy="125" r="14" fill="none" stroke="var(--red)" stroke-width="3"/><text class="a xs" x="472" y="105">MU</text><circle cx="625" cy="125" r="14" fill="none" stroke="#d9a400" stroke-width="3"/><line class="ln la" x1="524" y1="125" x2="606" y2="125" marker-end="url(#a-pm)"/><text class="a xs" x="540" y="114">learning</text><path class="ln" style="stroke:#2e8b57" d="M235 266 C260 380 610 380 635 266" marker-start="url(#a-pm)" marker-end="url(#a-pm)"/><text class="sm" style="fill:#2e8b57" x="435" y="372" text-anchor="middle">Identification of whitespaces (quadrant IV)</text></svg></div>
@@ -512,11 +629,31 @@ footer{color:var(--soft);font-size:14px}
    <h4>What to do when they differ</h4>
    <ol><li><b>Learning</b>: use learning mechanisms to shift the consumer's view up into premium.</li><li><b>Re-position the brand</b> (if learning fails): accept the consumer's view and move the positioning.</li><li><b>Identify whitespaces</b>: if the premium quadrants are saturated, enter the empty one: disruptive but affordable.</li></ol>
   </section>
+  <section class="blk wide" data-tab="Positioning maps"><h3>Riya's market: positioning vs perceptual map, step by step</h3>
+   <div class="seg" data-walk="pmr" role="group" aria-label="TVS iQube maps walkthrough"><button data-s="1" aria-pressed="true">1. The axes</button><button data-s="2" aria-pressed="false">2. Positioning map</button><button data-s="3" aria-pressed="false">3. Perceptual map</button><button data-s="4" aria-pressed="false">4. Learning (Riya's path)</button><button data-s="5" aria-pressed="false">5. Or re-position</button><button data-s="6" aria-pressed="false">6. Or a whitespace</button></div>
+   <div class="scroll"><svg class="dg big walk" id="pmr" viewBox="0 0 820 440" role="img" aria-label="Map with reliable on the horizontal axis and modern on the vertical axis; TVS positions the iQube in quadrant I, consumers perceive it in quadrant IV; learning moves the perception up; re-positioning and a whitespace in quadrant III are the alternatives"><defs><marker id="a-pr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>
+    <g data-s="6"><rect x="52" y="227" width="236" height="191" fill="#2e8b57" opacity=".14"/><text class="sm" style="fill:#2e8b57" x="70" y="300">Whitespace:</text><text class="sm" style="fill:#2e8b57" x="70" y="322">a simple, low-cost</text><text class="sm" style="fill:#2e8b57" x="70" y="344">EV for short trips</text></g>
+    <g data-s="1"><line class="ln" x1="50" y1="225" x2="530" y2="225"/><line class="ln" x1="290" y1="30" x2="290" y2="420"/><text class="sm" x="530" y="250" text-anchor="end">Reliable →</text><text class="sm" x="282" y="46" text-anchor="end">Modern / tech ↑</text><text class="b sm" x="510" y="60">I</text><text class="b sm" x="64" y="60">II</text><text class="b sm" x="64" y="410">III</text><text class="b sm" x="510" y="410">IV</text></g>
+    <g data-s="2"><circle cx="360" cy="70" r="13" fill="none" stroke="var(--ink)" stroke-width="3"/><text class="xs" x="380" y="75">Ather</text><circle cx="150" cy="95" r="13" fill="none" stroke="var(--ink)" stroke-width="3"/><text class="xs" x="170" y="100">Ola</text><circle cx="450" cy="110" r="13" fill="var(--red)"/><text class="a xs" x="472" y="100">iQube: how TVS positions it</text></g>
+    <g data-s="3"><line class="ln ls dash" x1="450" y1="126" x2="450" y2="316"/><text class="s xs" x="380" y="292">the gap</text><circle cx="450" cy="330" r="13" fill="none" stroke="#d9534f" stroke-width="3"/><text class="xs" style="fill:#b42318" x="500" y="335">iQube as Riya's dad sees it:</text><text class="xs" style="fill:#b42318" x="500" y="355">"reliable, but an EV for uncles"</text></g>
+    <g data-s="4" data-until="4"><line class="ln lb" x1="482" y1="318" x2="482" y2="132" stroke-width="3" marker-end="url(#a-pr)"/><text class="b xs" x="500" y="190">learning: test ride,</text><text class="b xs" x="500" y="210">app demo, colleague's review</text></g>
+    <g data-s="5" data-until="5"><line class="ln la" x1="420" y1="122" x2="420" y2="314" stroke-width="3" marker-end="url(#a-pr)"/><text class="a xs" x="412" y="190" text-anchor="end">re-position: own</text><text class="a xs" x="412" y="210" text-anchor="end">"the reliable family EV"</text></g>
+   </svg></div>
+   <div class="pd-text" data-walktext="pmr">
+    <div data-s="1"><p>Two attributes from Riya's schema become the axes: how <b>reliable</b> a scooter is (right) and how <b>modern / tech-forward</b> it is (up).</p></div>
+    <div data-s="2" hidden><p><b>Positioning map (TVS's view)</b>: TVS wants the iQube in quadrant I, reliable <i>and</i> modern, just below Ather on tech. Ola sits in quadrant II: modern, but less reliable.</p></div>
+    <div data-s="3" hidden><p><b>Perceptual map (the consumer's view)</b>: Riya's dad, and Riya at first, see the iQube in quadrant IV: reliable, but old-fashioned, "an EV for uncles". The distance between the two dots is the gap TVS has to close.</p></div>
+    <div data-s="4" hidden><p><b>Option 1, learning.</b> <mark>This is what happens on Riya's path</mark>: a test ride, the app demo and her colleague's review move her perception up into quadrant I. Now the iQube is reliable and modern enough for her.</p></div>
+    <div data-s="5" hidden><p><b>Option 2, re-position</b> (if learning had failed): TVS accepts the consumer's view and openly owns quadrant IV as "the reliable family EV".</p></div>
+    <div data-s="6" hidden><p><b>Option 3, identify a whitespace</b>: if the quadrants it wants are saturated, a brand enters the empty one. Here quadrant III is empty: a simple, low-cost EV for short trips. It doesn't meet Riya's need, but no brand owns it.</p></div>
+   </div>
+  </section>
   <section class="blk" data-tab="Memory fatigue"><h3>Memory fatigue and guardrails</h3>
    <ul><li>Keep the core message consistent and create cosmetic variations to prevent memory fatigue: don't advertise the same thing.</li>
    <li>Memory provides guardrails: moving the brand core to something completely different will fail.</li>
    <li>Build associations across multiple memory nodes through storytelling to encode into LTM, but don't overdo it, as it creates confusion. <span class="eg">Kamasutra coming up with pani puri.</span></li></ul>
    <p><mark>Why memory matters:</mark> how to attach to a memory node, move to another node, identify whitespace, extend your brand, prevent memory fatigue, and respect guardrails.</p>
+   <div class="riya"><p class="rt">Riya's path</p><p>One brand runs the same ad 20 times a day. By the second week, she stops noticing it.</p></div>
   </section>
  </div>
 </article>
@@ -530,6 +667,9 @@ footer{color:var(--soft);font-size:14px}
    <p>Raw stimuli (ads, price tags) must be organised into something meaningful, and they first have to cross a threshold. All you can do is create a context, because everything depends on it.</p>
    <p>The minimum change that gets noticed is the <mark>just noticeable difference (JND)</mark>, also called the perceptual barrier or differential threshold (ΔS).</p>
    <ul><li>To highlight an improvement: go <b>just above</b> the JND. <span class="eg">Lay's chips packet</span></li><li>To hide a reduction or downgrade: stay <b>just below</b> the JND. <span class="eg">Parle-G packet</span></li></ul>
+   <p><mark>Companies use the JND to choose whether a change gets discovered.</mark> A change <b>outside (above) the JND</b> is meant to be noticed, so they advertise it. A change <b>inside (below) the JND</b> slips past consumers, which is useful when they would rather it wasn't seen.</p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li>A brand raises range from 151 to 181 km. That's above the JND, so it's advertised loudly: "now 30 km more range".</li>
+    <li>A ₹1,200 price rise is folded into the on-road price. That's below the JND, so nobody notices.</li></ul></div>
   </section>
   <section class="blk" data-tab="Barriers"><h3>How consumers thicken and thin the barrier</h3>
    <div class="bars"><div class="bar"><span>Selective attention</span><i style="width:90%;background:var(--red)"></i></div><div class="bar"><span>Perceptual defence</span><i style="width:70%;background:var(--red)"></i></div><div class="bar"><span>Selective exposure</span><i style="width:18%;background:var(--green)"></i></div></div>
@@ -538,12 +678,24 @@ footer{color:var(--soft);font-size:14px}
    <li><b>Selective exposure</b> (thinnest): an active act, full attention. <span class="eg">Reading every line of a brochure.</span></li>
    <li><b>Perceptual blocking</b>: ignoring stimuli one dislikes. <span class="eg">Cigarette warning images.</span></li>
    <li><b>Perceptual defence</b> (thick): interpreting stimuli differently based on past experience. <span class="eg">"My grandfather smoked and lived till 93, while my uncle died healthy at 75."</span></li></ol>
+   <div class="riya"><p class="rt">Riya's path</p><ol><li><b>Selective attention</b> (a passive act: one tunes in only when something is interesting). Before the breakdowns, Riya scrolled past every EV ad. Now it's petrol-scooter ads she tunes out, so the TVS Jupiter and Suzuki Access never cross her barrier.</li>
+    <li><b>Selective exposure</b> (an active act, full attention). She now reads every line of the spec sheets and range comparisons. This is the thinnest barrier, so the EV brands get through easily.</li>
+    <li><b>Perceptual blocking</b> (ignoring stimuli one dislikes). When a news story about an electric scooter catching fire comes up, she skips it.</li>
+    <li><b>Perceptual defence</b> (interpreting stimuli differently based on past experience). Her dad reads the same brochure and says, "My Activa ran 9 years with no battery to replace. These won't last."</li></ol>
+    <p>Her evoked set of 8 shrinks to a consideration set of 6: Ather, Ola, TVS iQube, Bajaj Chetak, Hero Vida and a new Activa.</p></div>
   </section>
   <section class="blk" data-tab="Gestalt"><h3>How marketers cross the barriers: Gestalt psychology</h3>
    <ol><li><b>Figure and ground</b>: the figure stands out and grabs attention; it can also merge into the ground to grab attention once noticed. <span class="eg">Absolut zebra + bottle; a spotlit product in an ad.</span></li>
    <li><b>Grouping</b>: making meaning of a whole from parts. <span class="eg">Show half a logo, or a logo without the label, and consumers still recall the brand.</span></li>
    <li><b>Closure</b>: filling gaps using expectations; keep the first and last letters, swap the middle. <span class="eg">Adidas vs Abidas.</span></li>
    <li><b>Utility consideration</b>: internal reference price vs external reference price.</li></ol>
+   <div class="riya"><p class="rt">Riya's path</p><p>Riya first really notices the iQube in a showroom ad: dark everywhere except one spotlit scooter. That's <b>figure and ground</b> getting a brand across her barrier. The sketches below give two or three ad ideas for each principle.</p></div>
+  </section>
+  <section class="blk wide" data-tab="Gestalt"><h3>Ad ideas for each principle, from Riya's market</h3>
+   <h4>1. Figure and ground</h4><div class="gest"><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="A spotlit scooter on a dark background"><rect width="240" height="160" fill="#2a2f38"/><polygon points="102,0 138,0 206,150 34,150" fill="#fff6c4" opacity=".9"/><g transform="translate(120 112) scale(1.0)" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g></svg><figcaption><b>Spotlight.</b> A showroom ad that's dark everywhere except one spotlit iQube. The figure grabs her attention.</figcaption></figure><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="Grey scooters in traffic around one coloured scooter in a clear lane"><g transform="translate(30 34) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><g transform="translate(90 26) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><g transform="translate(150 38) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><g transform="translate(210 28) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><g transform="translate(28 136) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><g transform="translate(92 142) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><g transform="translate(160 134) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><g transform="translate(214 140) scale(0.42)" fill="none" stroke="#b8bec8" stroke-width="5.9523809523809526" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><path d="M20 74 H70 M30 92 H80" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round"/><g transform="translate(140 78) scale(0.85)" fill="none" stroke="var(--blue)" stroke-width="4.11764705882353" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g></svg><figcaption><b>One clear lane.</b> A hoarding of grey petrol scooters stuck in traffic (the ground), with one teal electric scooter gliding through an empty lane (the figure).</figcaption></figure><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="A charging plug whose cord becomes the road a scooter rides on"><rect x="18" y="42" width="34" height="42" rx="7" fill="none" stroke="var(--ink)" stroke-width="2.5"/><path d="M52 54 H66 M52 72 H66" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/><path d="M18 64 Q-2 110 34 128 H232" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><g transform="translate(150 104) scale(0.8)" fill="none" stroke="var(--ink)" stroke-width="3.125" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g></svg><figcaption><b>The cord becomes the road.</b> A print ad where the charging cord turns into the road the scooter rides on. Once noticed, figure and ground merge into one idea: plug in and go.</figcaption></figure></div>
+   <h4>2. Grouping</h4><div class="gest"><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="A brand name half hidden behind a bus"><text x="26" y="100" style="font-size:46px;font-weight:700;fill:var(--blue)">iQube</text><rect x="104" y="34" width="124" height="86" rx="10" fill="#e9edf2" stroke="var(--ink)" stroke-width="2.5"/><path d="M116 50 H216 V78 H116 Z" fill="#fff" stroke="var(--ink)" stroke-width="2"/><circle cx="130" cy="122" r="11" fill="#fff" stroke="var(--ink)" stroke-width="2.5"/><circle cx="204" cy="122" r="11" fill="#fff" stroke="var(--ink)" stroke-width="2.5"/></svg><figcaption><b>Half the name.</b> A hoarding half-hidden behind a bus. Riya sees only part of the name and still reads the whole brand.</figcaption></figure><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="Dots arranged to form the outline of a scooter"><g transform="translate(120 84) scale(1.25)" fill="none" stroke="var(--blue)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0 12"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g></svg><figcaption><b>Dots make a scooter.</b> Charging-station pins on a city map, placed so that together they form a scooter. The parts group into a whole.</figcaption></figure><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="Three ads in the same colour and style without a logo"><rect x="14" y="26" width="64" height="108" rx="8" fill="var(--blue)"/><path d="M20 104 Q36 90 46 104 T72 104" fill="none" stroke="#fff" stroke-width="3"/><g transform="translate(46 64) scale(0.4)" fill="none" stroke="#fff" stroke-width="6.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><rect x="88" y="26" width="64" height="108" rx="8" fill="var(--blue)"/><path d="M94 104 Q110 90 120 104 T146 104" fill="none" stroke="#fff" stroke-width="3"/><g transform="translate(120 64) scale(0.4)" fill="none" stroke="#fff" stroke-width="6.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g><rect x="162" y="26" width="64" height="108" rx="8" fill="var(--blue)"/><path d="M168 104 Q184 90 194 104 T220 104" fill="none" stroke="#fff" stroke-width="3"/><g transform="translate(194 64) scale(0.4)" fill="none" stroke="#fff" stroke-width="6.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g></svg><figcaption><b>Same look, no logo.</b> Three ads in the same teal-and-white style. She reads them as one brand's campaign even before she sees a logo.</figcaption></figure></div>
+   <h4>3. Closure</h4><div class="gest"><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="A scooter drawn with a broken dashed outline"><g transform="translate(120 84) scale(1.25)" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"><circle cx="-34" cy="18" r="12"/><circle cx="36" cy="18" r="12"/><path d="M-50 12 Q-52 -12 -24 -12 H-6 Q2 -12 4 4 H22"/><path d="M-42 -14 Q-28 -24 -8 -15"/><path d="M22 4 L30 -30"/><path d="M23 -30 H39"/><path d="M22 8 Q36 0 50 12"/></g></svg><figcaption><b>Just the outline.</b> A scooter drawn only in broken dashes. The mind closes the gaps and sees a complete scooter.</figcaption></figure><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="A brand name with one letter missing"><text x="120" y="98" text-anchor="middle" style="font-size:52px;font-weight:700;fill:var(--blue)">iQ  be</text><path d="M108 108 H134" stroke="var(--soft)" stroke-width="3" stroke-dasharray="4 4"/></svg><figcaption><b>A missing letter.</b> A hoarding with one letter knocked out. People still read the full name, and look twice.</figcaption></figure><figure><svg class="dg" viewBox="0 0 240 160" role="img" aria-label="A circular range gauge with a gap"><circle cx="120" cy="80" r="52" fill="none" stroke="var(--blue)" stroke-width="12" stroke-linecap="round" stroke-dasharray="282 45" transform="rotate(-70 120 80)"/><text x="120" y="88" text-anchor="middle" style="font-size:28px;font-weight:700">100 km</text></svg><figcaption><b>An open ring.</b> A range gauge drawn with a gap. The eye closes it into a full charge: "you'll always have enough".</figcaption></figure></div>
+   <p class="note">Sketches of ad ideas, drawn to match the notebook. Brand names are used only as examples.</p>
   </section>
   <section class="blk" data-tab="Total utility"><h3>Total utility = acquisition + transactional</h3>
    <p>Utility consideration is the fourth way marketers cross the perceptual barrier. Consumers compare an <b>internal reference price</b> (what they think it should cost, from memory and past purchases) with the <b>external reference price</b> (the price they're shown: the MRP, the "was" price).</p>
@@ -556,14 +708,22 @@ footer{color:var(--soft);font-size:14px}
    </div>
    <p class="note">Notes example: suitcase at ₹25,000, ₹6,000 after discount, TU = 25,000 + 19,000 = 44,000. This matches your notes. In Thaler's original model, acquisition utility is the product's value minus the price paid (₹25,000 − ₹6,000), which would give ₹38,000; your class uses the simpler version.</p>
    <p><mark>To make the product stand out: raise perceived value and enhance utility.</mark></p>
+   <div class="riya"><p class="rt">Riya's path</p><p>The TVS iQube's ex-showroom price, her external reference price, is ₹1,50,000. After the state subsidy and a festive offer she pays ₹1,30,000.</p>
+    <p>TU = ₹1,50,000 (acquisition) + ₹20,000 (transactional) = <b>₹1,70,000</b>. The deal makes the iQube feel worth more than its price tag.</p></div>
   </section>
   <section class="blk wide" data-tab="Assimilation–contrast"><h3>Assimilation–contrast theory</h3>
    <p>Step through the diagram from your notes (lecture 8) to see how a price that is rejected can become accepted.</p>
    <div class="seg" data-walk="acw" role="group" aria-label="Assimilation–contrast walkthrough"><button data-s="1" aria-pressed="true">1. The price ladder</button><button data-s="2" aria-pressed="false">2. The zones</button><button data-s="3" aria-pressed="false">3. iPhone enters</button><button data-s="4" aria-pressed="false">4. Samsung launches</button><button data-s="5" aria-pressed="false">5. The market price moves up</button><button data-s="6" aria-pressed="false">6. iPhone becomes plausible</button></div>
-   <div class="scroll"><svg class="dg big walk" id="acw" viewBox="0 0 960 430" role="img" aria-label="Assimilation contrast theory: price lines from 251 rupees to 1.2 lakh, zones of contrast and assimilation, and how the iPhone moves into the plausible range"><defs><marker id="a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><g data-s="2" data-until="4"><rect x="120" y="50" width="440" height="142" fill="#d9534f" opacity=".14"/><rect x="120" y="192" width="440" height="126" fill="#2e8b57" opacity=".16"/><rect x="120" y="318" width="440" height="80" fill="#d9534f" opacity=".14"/><path class="ln lp" d="M760 54V188M760 198V314M760 324V394" marker-start="url(#a-ac)" marker-end="url(#a-ac)"/><text class="p sm" x="772" y="121">PoD</text><text class="s xs" x="772" y="141">zone of contrast</text><text class="p sm" x="772" y="255">PoP</text><text class="s xs" x="772" y="275">zone of assimilation</text><text class="p sm" x="772" y="358">PoD</text><text class="s xs" x="772" y="378">zone of contrast</text></g><g data-s="5" data-until="5"><rect x="120" y="50" width="440" height="75" fill="#d9534f" opacity=".14"/><rect x="120" y="125" width="440" height="165" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="6"><rect x="120" y="36" width="440" height="254" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="1"><line class="ln la" x1="120" y1="50" x2="560" y2="50" stroke-width="2.5"/><line class="ln lb" x1="120" y1="180" x2="560" y2="180" stroke-width="2.5"/><line class="ln " x1="120" y1="192" x2="560" y2="192" stroke-width="2.5"/><line class="ln ls dash" x1="120" y1="250" x2="560" y2="250" stroke-width="1.5"/><line class="ln " x1="120" y1="318" x2="560" y2="318" stroke-width="2.5"/><line class="ln lb" x1="120" y1="330" x2="560" y2="330" stroke-width="2.5"/><line class="ln la" x1="120" y1="398" x2="560" y2="398" stroke-width="2.5"/><text class="sm a" x="110" y="55" text-anchor="end">₹1.2L</text><text class="sm b" x="110" y="179" text-anchor="end">₹32K</text><text class="sm " x="110" y="203" text-anchor="end">₹30K</text><text class="sm s" x="110" y="255" text-anchor="end">₹26K</text><text class="sm " x="110" y="317" text-anchor="end">₹10K</text><text class="sm b" x="110" y="341" text-anchor="end">₹9.5K</text><text class="sm a" x="110" y="403" text-anchor="end">₹251</text><text class="sm a" x="574" y="55">High implausible range</text><text class="sm c" x="574" y="191">High plausible range</text><text class="sm c" x="574" y="329">Low plausible range</text><text class="sm a" x="574" y="403">Low implausible range</text></g><g data-s="3"><circle cx="200" cy="50" r="9" fill="var(--red)"/><text class="a sm" x="216" y="38">iPhone enters at ₹1.2L: rejected by many</text></g><g data-s="4"><line class="ln lc" x1="120" y1="125" x2="560" y2="125" stroke-width="3"/><text class="sm c" x="110" y="130" text-anchor="end">₹55K</text><text class="c sm" x="200" y="115">Samsung at ₹55–85K: "better than Vivo"</text></g><g data-s="5"><line class="ln lb" x1="300" y1="194" x2="300" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="400" y1="194" x2="400" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="500" y1="194" x2="500" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="290" y1="316" x2="320" y2="296" marker-end="url(#a-ac)"/><line class="ln lb" x1="390" y1="316" x2="420" y2="296" marker-end="url(#a-ac)"/><line class="ln lb" x1="490" y1="316" x2="520" y2="296" marker-end="url(#a-ac)"/><text class="b sm" x="574" y="130">plausible range moves up</text></g><g data-s="6"><line class="ln la" x1="200" y1="62" x2="200" y2="176" stroke-width="3" marker-end="url(#a-ac)"/><text class="a sm" x="574" y="78">iPhone now plausible: PoD → PoP</text></g></svg></div>
+   <div class="scroll"><svg class="dg big walk" id="acw" viewBox="0 0 960 430" role="img" aria-label="Assimilation contrast theory: price lines from 251 rupees to 1.2 lakh, zones of contrast and assimilation, and how the iPhone moves into the plausible range"><defs><marker id="a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><g data-s="2" data-until="4"><rect x="120" y="50" width="440" height="142" fill="#d9534f" opacity=".14"/><rect x="120" y="192" width="440" height="126" fill="#2e8b57" opacity=".16"/><rect x="120" y="318" width="440" height="80" fill="#d9534f" opacity=".14"/><path class="ln lp" d="M760 54V188M760 198V314M760 324V394" marker-start="url(#a-ac)" marker-end="url(#a-ac)"/><text class="p sm" x="772" y="121">PoD</text><text class="s xs" x="772" y="141">zone of contrast</text><text class="p sm" x="772" y="255">PoP</text><text class="s xs" x="772" y="275">zone of assimilation</text><text class="p sm" x="772" y="358">PoD</text><text class="s xs" x="772" y="378">zone of contrast</text></g><g data-s="5" data-until="5"><rect x="120" y="50" width="440" height="75" fill="#d9534f" opacity=".14"/><rect x="120" y="125" width="440" height="165" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="6"><rect x="120" y="36" width="440" height="254" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="1"><line class="ln la" x1="120" y1="50" x2="560" y2="50" stroke-width="2.5"/><line class="ln lb" x1="120" y1="180" x2="560" y2="180" stroke-width="2.5"/><line class="ln " x1="120" y1="192" x2="560" y2="192" stroke-width="2.5"/><line class="ln ls dash" x1="120" y1="250" x2="560" y2="250" stroke-width="1.5"/><line class="ln " x1="120" y1="318" x2="560" y2="318" stroke-width="2.5"/><line class="ln lb" x1="120" y1="330" x2="560" y2="330" stroke-width="2.5"/><line class="ln la" x1="120" y1="398" x2="560" y2="398" stroke-width="2.5"/><text class="sm a" x="110" y="55" text-anchor="end">₹1.2L</text><text class="sm b" x="110" y="179" text-anchor="end">₹32K</text><text class="sm " x="110" y="203" text-anchor="end">₹30K</text><text class="sm s" x="110" y="255" text-anchor="end">₹26K</text><text class="sm " x="110" y="317" text-anchor="end">₹10K</text><text class="sm b" x="110" y="341" text-anchor="end">₹9.5K</text><text class="sm a" x="110" y="403" text-anchor="end">₹251</text><text class="sm a" x="574" y="55">High implausible range</text><text class="sm c" x="574" y="191">High plausible range</text><text class="sm c" x="574" y="329">Low plausible range</text><text class="sm a" x="574" y="403">Low implausible range</text></g><g data-s="3"><circle cx="200" cy="50" r="9" fill="var(--red)"/><text class="a sm" x="216" y="38">iPhone enters at ₹1.2L: rejected by many</text></g><g data-s="4"><line class="ln lc" x1="120" y1="125" x2="560" y2="125" stroke-width="3"/><text class="sm c" x="110" y="130" text-anchor="end">₹55K</text><text class="c sm" x="216" y="115">Samsung at ₹55–85K: "better than Vivo"</text></g><g data-s="5"><line class="ln lb" x1="300" y1="194" x2="300" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="400" y1="194" x2="400" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="500" y1="194" x2="500" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="290" y1="316" x2="320" y2="296" marker-end="url(#a-ac)"/><line class="ln lb" x1="390" y1="316" x2="420" y2="296" marker-end="url(#a-ac)"/><line class="ln lb" x1="490" y1="316" x2="520" y2="296" marker-end="url(#a-ac)"/><text class="b sm" x="574" y="130">plausible range moves up</text></g><g data-s="6"><line class="ln la" x1="200" y1="62" x2="200" y2="176" stroke-width="3" marker-end="url(#a-ac)"/><text class="a sm" x="574" y="78">iPhone now plausible: PoD → PoP</text></g></svg></div>
    <div class="pd-text" data-walktext="acw"><div data-s="1"><p>Consumers carry a ladder of prices in their head for a category. Prices in the <b>plausible ranges</b> (₹30–32K at the top, ₹9.5–10K at the bottom) feel acceptable. Prices beyond them are <b>implausible</b>: ₹1.2L is too expensive to take seriously, ₹251 is too cheap to trust.</p></div><div data-s="2" hidden><p>Between the two plausible ranges is the <b>zone of assimilation</b>: prices here all feel "about the same", so products compete on points of parity (<b>PoP</b>). Outside it are two <b>zones of contrast</b>: a price there stands out as different, a point of difference (<b>PoD</b>), and is pushed away.</p></div><div data-s="3" hidden><p>The iPhone enters at ₹1.2L, in the high implausible range, so it gets rejected at first by many. But Apple sticks to the price: "an iPhone is an iPhone, not a random phone."</p></div><div data-s="4" hidden><p>Samsung launches a new phone at ₹55–85K. Consumers say it isn't as posh as an iPhone, but it's better than Vivo, and they accept it.</p></div><div data-s="5" hidden><p><mark>Samsung pulls the market price up.</mark> What consumers accept as a high-but-plausible price rises towards ₹55–85K, and the whole plausible range shifts upwards.</p></div><div data-s="6" hidden><p>The iPhone jumps from the high implausible range to the high plausible range, and consumers buy it. <mark>This is how a PoD turns into a PoP</mark>, so Apple has to introduce intangibles to stand apart again. <span class="eg">Apple introduced its ecosystem + design.</span></p></div></div>
    <p class="key">The fundamental foundation of perception: how can a brand come in and create a PoD?</p>
    <p class="note">My reading of the arrows in your drawing: the blue arrows show the plausible range moving up, the red ones show the iPhone being pulled into it. Tell me if your professor meant something different.</p>
+  </section>
+  <section class="blk wide" data-tab="Assimilation–contrast"><h3>Riya's price ladder, step by step</h3>
+   <p>The same theory on Riya's path: how a ₹1.6L scooter she rejects ends up in her consideration set.</p>
+   <div class="seg" data-walk="acr" role="group" aria-label="Riya's assimilation–contrast walkthrough"><button data-s="1" aria-pressed="true">1. Riya's price ladder</button><button data-s="2" aria-pressed="false">2. The zones</button><button data-s="3" aria-pressed="false">3. Ather enters</button><button data-s="4" aria-pressed="false">4. TVS iQube launches</button><button data-s="5" aria-pressed="false">5. Her plausible range moves up</button><button data-s="6" aria-pressed="false">6. Ather becomes plausible</button></div>
+   <div class="scroll"><svg class="dg big walk" id="acr" viewBox="0 0 960 430" role="img" aria-label="Riya's price ladder for a scooter from 40 thousand to 1.6 lakh rupees; the TVS iQube at 1.3 lakh pulls her plausible range up until Ather at 1.6 lakh becomes plausible"><defs><marker id="a-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><g data-s="2" data-until="4"><rect x="120" y="50" width="440" height="142" fill="#d9534f" opacity=".14"/><rect x="120" y="192" width="440" height="126" fill="#2e8b57" opacity=".16"/><rect x="120" y="318" width="440" height="80" fill="#d9534f" opacity=".14"/><path class="ln lp" d="M760 54V188M760 198V314M760 324V394" marker-start="url(#a-ar)" marker-end="url(#a-ar)"/><text class="p sm" x="772" y="121">PoD</text><text class="s xs" x="772" y="141">zone of contrast</text><text class="p sm" x="772" y="255">PoP</text><text class="s xs" x="772" y="275">zone of assimilation</text><text class="p sm" x="772" y="358">PoD</text><text class="s xs" x="772" y="378">zone of contrast</text></g><g data-s="5" data-until="5"><rect x="120" y="50" width="440" height="75" fill="#d9534f" opacity=".14"/><rect x="120" y="125" width="440" height="165" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="6"><rect x="120" y="36" width="440" height="254" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="1"><line class="ln la" x1="120" y1="50" x2="560" y2="50" stroke-width="2.5"/><line class="ln lb" x1="120" y1="180" x2="560" y2="180" stroke-width="2.5"/><line class="ln " x1="120" y1="192" x2="560" y2="192" stroke-width="2.5"/><line class="ln ls dash" x1="120" y1="250" x2="560" y2="250" stroke-width="1.5"/><line class="ln " x1="120" y1="318" x2="560" y2="318" stroke-width="2.5"/><line class="ln lb" x1="120" y1="330" x2="560" y2="330" stroke-width="2.5"/><line class="ln la" x1="120" y1="398" x2="560" y2="398" stroke-width="2.5"/><text class="sm a" x="110" y="55" text-anchor="end">₹1.6L</text><text class="sm b" x="110" y="179" text-anchor="end">₹1.1L</text><text class="sm " x="110" y="203" text-anchor="end">₹1.0L</text><text class="sm s" x="110" y="255" text-anchor="end">₹90K</text><text class="sm " x="110" y="317" text-anchor="end">₹80K</text><text class="sm b" x="110" y="341" text-anchor="end">₹75K</text><text class="sm a" x="110" y="403" text-anchor="end">₹40K</text><text class="sm a" x="574" y="55">High implausible range</text><text class="sm c" x="574" y="191">High plausible range</text><text class="sm c" x="574" y="329">Low plausible range</text><text class="sm a" x="574" y="403">Low implausible range</text></g><g data-s="3"><circle cx="200" cy="50" r="9" fill="var(--red)"/><text class="a sm" x="216" y="38">Ather enters at ₹1.6L: "too much for a scooter"</text></g><g data-s="4"><line class="ln lc" x1="120" y1="125" x2="560" y2="125" stroke-width="3"/><text class="sm c" x="110" y="130" text-anchor="end">₹1.3L</text><text class="c sm" x="216" y="115">TVS iQube at ₹1.3L: "better than petrol"</text></g><g data-s="5"><line class="ln lb" x1="300" y1="194" x2="300" y2="133" marker-end="url(#a-ar)"/><line class="ln lb" x1="400" y1="194" x2="400" y2="133" marker-end="url(#a-ar)"/><line class="ln lb" x1="500" y1="194" x2="500" y2="133" marker-end="url(#a-ar)"/><line class="ln lb" x1="290" y1="316" x2="320" y2="296" marker-end="url(#a-ar)"/><line class="ln lb" x1="390" y1="316" x2="420" y2="296" marker-end="url(#a-ar)"/><line class="ln lb" x1="490" y1="316" x2="520" y2="296" marker-end="url(#a-ar)"/><text class="b sm" x="574" y="130">plausible range moves up</text></g><g data-s="6"><line class="ln la" x1="200" y1="62" x2="200" y2="176" stroke-width="3" marker-end="url(#a-ar)"/><text class="a sm" x="574" y="78">Ather now plausible: PoD → PoP</text></g></svg></div>
+   <div class="pd-text" data-walktext="acr"><div data-s="1"><p>Riya's ladder for a scooter comes from years of petrol scooters. ₹75–80K is her <b>low plausible</b> range and ₹1.0–1.1L, a top-end petrol scooter, her <b>high plausible</b> range. A ₹40K no-name EV is too cheap to trust, and a ₹1.6L scooter too expensive to take seriously: both are <b>implausible</b>.</p></div><div data-s="2" hidden><p>Between ₹80K and ₹1.0L every scooter feels "about the same": the <b>zone of assimilation</b>, where brands compete on points of parity (<b>PoP</b>). Prices outside it fall in the <b>zones of contrast</b>: they stand out as different (<b>PoD</b>) and get pushed away.</p></div><div data-s="3" hidden><p><b>Ather</b> enters at ₹1.6L, in her high implausible range. Riya, and even more her dad, reject it at first: "₹1.6 lakh for a scooter?"</p></div><div data-s="4" hidden><p>The <b>TVS iQube</b> comes in at ₹1.3L on-road after the subsidy. It isn't as flashy as Ather, but it's clearly better than petrol and from a name her family trusts, so she accepts it.</p></div><div data-s="5" hidden><p><mark>The iQube pulls her price ladder up.</mark> ₹1.3L now feels like a normal price for a good scooter, so her whole plausible range shifts upwards.</p></div><div data-s="6" hidden><p>Ather's ₹1.6L moves into her high plausible range, so Ather stays in her consideration set. <mark>Its PoD (a premium price) has turned into a PoP</mark>, so Ather has to lean on intangibles to stand apart again: its charging network, its app, its owners' community.</p></div></div>
   </section>
  </div>
 </article>
@@ -579,6 +739,10 @@ footer{color:var(--soft);font-size:14px}
    <p>If attitude towards the consumption or need is low, the consumer won't move to the next stage. <span class="eg">Attitude towards drinking is very low, so one ignores every ad about it. The marketer has to turn it from negative to positive. Once it's positive, the next stage is looking at products and categories: beer, vodka.</span></p>
    <p>Creating attitude towards a consumption that isn't there makes you a market creator; typically these aren't marketers, mostly the government.</p>
    <p><mark>The real meaning of first-mover advantage:</mark> not entering the market first, but moving strategically so whoever follows ends up promoting you. <span class="eg">If Mesa does promotions, it helps MU, because MU is the category creator.</span></p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Consumption</b>: should she own a two-wheeler at all, or use cabs? Her attitude is positive.</li>
+    <li><b>Category</b>: electric or petrol? Her dad's attitude is negative ("they catch fire"). Government subsidies act as the market creator here.</li>
+    <li><b>Brand</b>: which electric scooter? This is the easiest level for a brand to enter.</li></ul>
+    <p>Attitude cuts her consideration set of 6 to a selection set of 3: Ather, Ola and the TVS iQube. The new Activa drops out because her attitude to petrol has turned negative, and the Chetak and Vida stay low on brand attitude.</p></div>
   </section>
   <section class="blk" data-tab="Four functions"><h3>Why is attitude formed? Four functions</h3>
    <ol><li><b>Knowledge</b>: someone with a high need for cognition; their attitude comes from knowing about it. <span class="eg">Tiffany 4C ad; "I'm an outsider and I know MU is good."</span></li>
@@ -586,6 +750,10 @@ footer{color:var(--soft);font-size:14px}
    <li><b>Ego-defensive</b>: self-protective. <span class="eg">Using Apple for status.</span></li>
    <li><b>Value-expressive</b>: to increase one's own self-worth; the highest attitude and involvement, the smallest group. <span class="eg">Using Apple because I'm a tech geek and like the ecosystem.</span></li></ol>
    <p><mark>To move from need to the next stage, shift attitude from knowledge → value-expressive, or utilitarian → value-expressive.</mark> Integrate the how and the why.</p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Knowledge</b>: Riya herself, with a high need for cognition.</li>
+    <li><b>Utilitarian</b>: her colleague who bought purely for ₹2,000 a month in savings.</li>
+    <li><b>Ego-defensive</b>: the manager who wants to be seen on the newest model.</li>
+    <li><b>Value-expressive</b>: her friend who rides electric because she cares about the climate.</li></ul></div>
    <p>Grudge purchase: buying because there is no other option.</p>
   </section>
   <section class="blk" data-tab="Tri-component model"><h3>Tri-component model: what attitude is made of</h3>
@@ -599,6 +767,8 @@ footer{color:var(--soft);font-size:14px}
     </tbody></table></div>
    <p class="eg">HIP: get to know a person, develop a feeling, then ask them out (or not). LIP: knowledge exists, so you buy; if it feels great, next time it becomes HIP. Impulse: you smell good food walking by, buy it, then find out if it's good.</p>
    <p><mark>Enter the market with an impulse or LIP purchase.</mark></p>
+   <div class="riya"><p class="rt">Riya's path</p><ul><li><b>Riya</b>: know → feel → do, a high-involvement purchase. She reads the specs, likes the iQube after the test ride, then books it.</li>
+    <li><b>Her cousin</b>, at an auto expo, falls for the colour and books on the spot: feel → do → know, an impulse buy.</li></ul></div>
   </section>
   <section class="blk wide" data-tab="Multi-attribute model"><h3>Multi-attribute model: Attitude = Σ importance × belief</h3>
    <p>Importance of each attribute × belief that the product has it. Change any number to see the attitude scores move. Importance should add up to 100.</p>
@@ -622,6 +792,19 @@ footer{color:var(--soft);font-size:14px}
     <p>Run a multi-attribute model for every stage, in sequence.</p></div>
    </div>
   </section>
+  <section class="blk wide" data-tab="Multi-attribute model"><h3>Riya's multi-attribute model</h3>
+   <div class="riya"><p class="rt">Riya's path</p><p>Her own importance weights and beliefs for the three scooters in her selection set:</p>
+    <div class="scroll"><table><thead><tr><th>Attribute</th><th class="c">Importance</th><th class="c">Ather</th><th class="c">Ola</th><th class="c">TVS iQube</th></tr></thead><tbody>
+    <tr><td>Reliability / after-sales</td><td class="c">30</td><td class="c">8</td><td class="c">5</td><td class="c">9</td></tr>
+    <tr><td>Range</td><td class="c">25</td><td class="c">7</td><td class="c">9</td><td class="c">7</td></tr>
+    <tr><td>Price</td><td class="c">20</td><td class="c">5</td><td class="c">8</td><td class="c">7</td></tr>
+    <tr><td>Tech / app</td><td class="c">10</td><td class="c">9</td><td class="c">8</td><td class="c">6</td></tr>
+    <tr><td>Looks</td><td class="c">10</td><td class="c">8</td><td class="c">7</td><td class="c">6</td></tr>
+    <tr><td>Resale</td><td class="c">5</td><td class="c">7</td><td class="c">5</td><td class="c">8</td></tr>
+    <tr><th>Attitude</th><th class="c">100</th><th class="c">720</th><th class="c">710</th><th class="c">745</th></tr></tbody></table></div>
+    <p>The TVS iQube leads. Ather could still win her over in five ways:</p>
+    <ol><li><b>Add a new attribute</b>: its own fast-charging network.</li><li><b>Raise the importance of an attribute where it's strong</b>: tech.</li><li><b>Lower the importance of an attribute where it's weak</b>: price, by offering easy EMIs.</li><li><b>Change her belief</b> about its service.</li><li><b>Lower her rating of a competitor</b>.</li></ol></div>
+  </section>
  </div>
 </article>
 
@@ -642,9 +825,10 @@ footer{color:var(--soft);font-size:14px}
      <ul><li>At the last second, one attribute suddenly gains weight.</li><li>Whichever option scores highest on it is the final choice.</li></ul></div>
    </div>
   </section>
-  <section class="blk wide" data-tab="The rules"><h3>Now try them on the class example</h3>
-   <p>Someone choosing a partner scores four options, A–D, on six attributes.</p>
+  <section class="blk wide" data-tab="The rules"><h3>Now try them: the class example, or Riya's choice</h3>
+   <p id="dm-intro">Someone choosing a partner scores four options, A–D, on six attributes.</p>
    <div class="tool">
+    <div class="seg" id="dm-set" role="group" aria-label="Example"><button data-set="class" aria-pressed="true">Class example (A–D)</button><button data-set="riya" aria-pressed="false">Riya's choice set</button></div>
     <div class="seg" id="dm-rules" role="group" aria-label="Decision rule">
      <button data-r="comp" aria-pressed="true">Compensatory</button>
      <button data-r="conj" aria-pressed="false">Conjunctive</button>
@@ -660,6 +844,23 @@ footer{color:var(--soft);font-size:14px}
     <div class="scroll"><table class="dm" id="dm"></table></div>
     <p class="verdict" id="dm-out"></p>
    </div>
+  </section>
+  <section class="blk wide" data-tab="The rules"><h3>Riya's choice, rule by rule</h3>
+   <div class="riya"><p class="rt">Riya's path</p><p>Her choice set is the three scooters left in her selection set, scored out of 10:</p>
+    <div class="scroll"><table><thead><tr><th>Attribute</th><th class="c">Ather</th><th class="c">Ola</th><th class="c">TVS iQube</th></tr></thead><tbody>
+    <tr><td>Reliability</td><td class="c">8</td><td class="c">5</td><td class="c">9</td></tr>
+    <tr><td>Range</td><td class="c">7</td><td class="c">9</td><td class="c">7</td></tr>
+    <tr><td>Price</td><td class="c">5</td><td class="c">8</td><td class="c">7</td></tr>
+    <tr><td>Tech</td><td class="c">9</td><td class="c">8</td><td class="c">6</td></tr>
+    <tr><th>Total</th><th class="c">29</th><th class="c">30</th><th class="c">29</th></tr></tbody></table></div>
+    <div class="scroll"><table><thead><tr><th>Rule</th><th>How it plays out for Riya</th><th>She ends up with</th></tr></thead><tbody>
+    <tr><td><b>Compensatory</b></td><td>Totals are 29, 30 and 29. Ola's range and price make up for its weak reliability.</td><td><b>Ola</b></td></tr>
+    <tr><td><b>Conjunctive</b> (at least 6 on every attribute)</td><td>Ather is out on price (5) and Ola on reliability (5).</td><td><b>TVS iQube</b></td></tr>
+    <tr><td><b>Disjunctive</b> (a 9 on any attribute)</td><td>Ather (tech 9), Ola (range 9) and the iQube (reliability 9) all qualify, so this rule alone can't decide.</td><td>All three stay</td></tr>
+    <tr><td><b>Lexicographic</b> (one attribute decides)</td><td>At the showroom, reliability is all that matters to her, because she's avoiding another breakdown.</td><td><b>TVS iQube</b> (9)</td></tr>
+    <tr><td><b>All four in order</b> (how she actually decides)</td><td>Conjunctive leaves only the iQube, disjunctive keeps it (reliability 9), and there's nothing left to compensate or break a tie.</td><td><b>TVS iQube</b></td></tr>
+    </tbody></table></div>
+    <p><mark>Only the compensatory rule would pick Ola</mark>, and Riya doesn't decide that way. Her avoidance valence means no amount of range or price can make up for a scooter that might break down, so she starts with non-compensatory cut-offs. Switch the tool above to "Riya's choice set" to try other cut-offs.</p></div>
   </section>
   <section class="blk" data-tab="Order of rules"><h3>The order people apply them</h3>
    <ol class="steps"><li>Conjunctive: eliminate</li><li>Disjunctive: eliminate more</li><li>Compensatory: overall</li><li>Lexicographic: final call</li></ol>
@@ -977,10 +1178,15 @@ function tu(){
 ['tu-list','tu-paid'].forEach(i=>$(i).addEventListener('input',tu));tu();
 
 /* decision rules */
-const dmA=['Family oriented','Independent','Beauty','Wealth','Kindness','Intelligent'];
-const dmS={A:[6,7,6,7,6,6],B:[7,5,7,7,6,8],C:[6,6,7,9,5,7],D:[7,9,7,6,6,6]};
-const opts=Object.keys(dmS),sum=o=>dmS[o].reduce((p,q)=>p+q,0);
-$('dm-lex').innerHTML=dmA.map((a,i)=>'<option value="'+i+'"'+(i===3?' selected':'')+'>'+a+'</option>').join('');
+const dmSets={
+ class:{A:['Family oriented','Independent','Beauty','Wealth','Kindness','Intelligent'],S:{A:[6,7,6,7,6,6],B:[7,5,7,7,6,8],C:[6,6,7,9,5,7],D:[7,9,7,6,6,6]},lx:3,intro:'Someone choosing a partner scores four options, A–D, on six attributes.'},
+ riya:{A:['Reliability','Range','Price','Tech'],S:{'Ather':[8,7,5,9],'Ola':[5,9,8,8],'TVS iQube':[9,7,7,6]},lx:0,intro:"Riya's choice set: three scooters, scored out of 10 on the four attributes she still cares about."}};
+let dmA,dmS,opts;const sum=o=>dmS[o].reduce((p,q)=>p+q,0);
+function dmSet(k){const d=dmSets[k];dmA=d.A;dmS=d.S;opts=Object.keys(dmS);
+ $('dm-lex').innerHTML=dmA.map((a,i)=>'<option value="'+i+'"'+(i===d.lx?' selected':'')+'>'+a+'</option>').join('');
+ $('dm-intro').textContent=d.intro;
+ document.querySelectorAll('#dm-set button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===k?'true':'false'))}
+dmSet('class');
 let rule='comp';
 function best(list,f){const m=Math.max(...list.map(f));return list.filter(o=>f(o)===m)}
 function dm(){
@@ -1006,6 +1212,7 @@ function dm(){
 }
 document.querySelectorAll('#dm-rules button').forEach(b=>b.addEventListener('click',()=>{rule=b.dataset.r;document.querySelectorAll('#dm-rules button').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));dm()}));
 ['dm-min','dm-max','dm-lex'].forEach(i=>$(i).addEventListener('change',dm));dm();
+document.querySelectorAll('#dm-set button').forEach(b=>b.addEventListener('click',()=>{dmSet(b.dataset.set);dm()}));
 
 /* multi-attribute model */
 const maB=['IIM-A','MU','SP Jain'];
@@ -1074,6 +1281,28 @@ document.querySelectorAll('[data-walk]').forEach(bar=>{
   tx.forEach(d=>d.hidden=+d.dataset.s!==s)}
  bs.forEach(b=>b.addEventListener('click',()=>go(b.dataset.s)));go(bs[0].dataset.s);
 });
+
+/* Riya's schema: slow animated walk across nodes */
+(function(){
+ const svg=$('sch');if(!svg)return;
+ const bs=[...document.querySelectorAll('#sch-steps button[data-s]')],tx=[...document.querySelectorAll('#sch-text > div')],dot=$('sch-dot'),play=$('sch-play');
+ const P={1:[14,220],2:[228,90],3:[240,220],4:[256,350],5:[700,143]};
+ let cur=P[1].slice(),raf=0,timer=0;
+ const place=p=>dot.setAttribute('transform','translate('+p[0].toFixed(1)+' '+p[1].toFixed(1)+')');
+ function move(to){cancelAnimationFrame(raf);if(reduce){cur=to.slice();place(cur);return}
+  const from=cur.slice(),t0=performance.now(),D=2200;
+  (function f(now){let k=Math.min(1,(now-t0)/D);k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;cur=[from[0]+(to[0]-from[0])*k,from[1]+(to[1]-from[1])*k];place(cur);if(k<1)raf=requestAnimationFrame(f)})(t0)}
+ function go(s){s=+s;bs.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===s?'true':'false'));
+  svg.querySelectorAll('[data-k]').forEach(e=>{const k=+e.dataset.k,also=(e.dataset.also||'').split(' ').filter(Boolean).map(Number),lit=k===s||also.includes(s)||(s===1&&k===1);
+   e.classList.toggle('lit',lit);e.classList.toggle('past',!lit&&k<s);e.classList.toggle('far',!lit&&k>s)});
+  tx.forEach(d=>d.hidden=+d.dataset.s!==s);move(P[s])}
+ function stop(){clearTimeout(timer);timer=0;play.textContent='▶ Play slowly';play.setAttribute('aria-pressed','false')}
+ bs.forEach(b=>b.addEventListener('click',()=>{stop();go(b.dataset.s)}));
+ play.addEventListener('click',()=>{if(timer){stop();return}
+  play.textContent='❚❚ Pause';play.setAttribute('aria-pressed','true');let s=1;go(s);
+  const nx=()=>{s++;if(s>5){stop();return}go(s);timer=setTimeout(nx,4500)};timer=setTimeout(nx,4500)});
+ go(1);
+})();
 
 show(location.hash.slice(1)||'overview',false);
 drawArcs();
