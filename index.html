@@ -136,7 +136,7 @@ article{--tc:var(--red)}article.f{--tc:var(--blue)}article.w{--tc:var(--purple)}
 .cols.one>.blk{max-width:880px}
 .cols.one>.blk.wide{max-width:none}
 .tnext{display:block;margin:18px 0 0 auto;min-height:44px;padding:8px 16px;border-radius:10px;border:2px solid var(--tc);background:var(--bg);color:var(--tc);font-weight:600;cursor:pointer}
-.pd{display:block;width:100%;min-width:640px;height:auto;background:var(--bg);border:1px solid var(--rule);border-radius:12px}
+.pd{display:block;width:100%;max-width:720px;min-width:520px;height:auto;background:var(--bg);border:1px solid var(--rule);border-radius:12px}
 .pd text{font-family:Kalam,cursive;font-size:26px}
 .pd .sm{font-size:21px}
 .pd .pa{fill:var(--red)}.pd .pb{fill:var(--blue)}.pd .pc{fill:var(--green)}.pd .pk{fill:var(--ink)}
@@ -147,6 +147,36 @@ article{--tc:var(--red)}article.f{--tc:var(--blue)}article.w{--tc:var(--purple)}
 .pd g{cursor:pointer;transition:opacity .2s}
 .pd.focus g{opacity:.12}.pd.focus g.past{opacity:.4}.pd.focus g.on{opacity:1}
 .pd-text{max-width:75ch;margin-top:12px}
+.dg{display:block;width:100%;max-width:720px;height:auto;background:var(--bg);border:1px solid var(--rule);border-radius:12px;margin:8px 0 12px}
+.dg.big{max-width:860px;min-width:560px}
+.dg text{font-family:Kalam,cursive;font-size:20px;fill:var(--ink)}
+.dg .sm{font-size:16px}.dg .xs{font-size:14px}
+.dg .a{fill:var(--red)}.dg .b{fill:var(--blue)}.dg .c{fill:var(--green)}.dg .p{fill:var(--purple)}.dg .s{fill:var(--soft)}
+.dg .ln{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.dg .la{stroke:var(--red)}.dg .lb{stroke:var(--blue)}.dg .lc{stroke:var(--green)}.dg .lp{stroke:var(--purple)}.dg .ls{stroke:var(--soft)}
+.dg .dash{stroke-dasharray:6 6}
+.dg .nd{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+.dg marker path{fill:var(--ink)}
+.dg g[data-s]{transition:opacity .3s}
+.dg g.hid{opacity:0;pointer-events:none}
+.dg.walk g.on text{font-weight:700}
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:center}
+.side .dg{margin:0}
+@media(max-width:760px){.side{grid-template-columns:minmax(0,1fr)}}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0 14px}
+@media(max-width:760px){.tri{grid-template-columns:minmax(0,1fr)}}
+.tri>div{background:var(--bg);border:2px solid var(--rule);border-radius:14px;padding:14px}
+.tri h4{margin:0 0 2px;font-family:Kalam,cursive;font-size:24px;color:var(--tc)}
+.tri .sub{color:var(--soft);font-size:14px;margin:0 0 8px}
+.tri ul{padding-left:18px;font-size:15px}
+.tri svg{display:block;width:120px;height:auto;margin:2px 0 8px}
+.pav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0 14px;padding:0;list-style:none}
+@media(max-width:760px){.pav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pav li{margin:0;background:var(--bg);border:2px solid var(--rule);border-radius:12px;padding:10px 12px;font-size:15px}
+.pav .st{display:block;font-size:13px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.pav .sr{display:block;font-family:Kalam,cursive;font-size:19px;margin:4px 0;color:var(--red)}
+.abbr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:6px 0 12px;font-size:15px}
+.abbr dt{font-weight:700;color:var(--red)}.abbr dd{margin:0}
 
 /* widgets */
 .tool{background:var(--bg);border:2px solid var(--ink);border-radius:14px;padding:16px;margin:8px 0 14px}
@@ -253,6 +283,15 @@ footer{color:var(--soft);font-size:14px}
  <header><h2>Need gap</h2><div class="tags"><span class="b">Ideal state − Current state</span></div></header>
  <p class="lead">The <b>ideal state</b> is a state of perfect comfort. The moment the ideal state and the current state differ, a <b>need gap</b> arises and we look for a solution. But we only move forward when there is <b>motivation</b> for it.</p>
  <div class="cols">
+  <section class="blk" data-tab="Ideal vs current state"><h3>Ideal state vs current state</h3>
+   <svg class="dg" viewBox="0 0 620 270" role="img" aria-label="Ideal state above current state; the distance between them is the need gap"><defs><marker id="a-ng" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><line class="ln lb" x1="40" y1="60" x2="360" y2="60" stroke-width="3"/><text class="b" x="40" y="48">Ideal state (IS)</text><line class="ln" x1="40" y1="210" x2="360" y2="210" stroke-width="3"/><text x="40" y="238">Current state (CS)</text><line class="ln la" x1="200" y1="68" x2="200" y2="202" marker-start="url(#a-ng)" marker-end="url(#a-ng)"/><text class="a" x="212" y="140">Need gap</text><text class="a sm" x="212" y="162">= IS − CS</text><line class="ln lc" x1="420" y1="76" x2="420" y2="34" marker-end="url(#a-ng)"/><text class="c sm" x="432" y="46">Ideal state rises</text><text class="s xs" x="432" y="66">a new ad, a friend's new phone</text><line class="ln lc" x1="420" y1="194" x2="420" y2="236" marker-end="url(#a-ng)"/><text class="c sm" x="432" y="218">Current state drops</text><text class="s xs" x="432" y="238">your phone breaks</text></svg>
+   <ul><li><b>Ideal state (IS)</b>: a state of perfect comfort, how you would like things to be.</li>
+   <li><b>Current state (CS)</b>: where you actually are right now.</li>
+   <li><mark>The moment the two differ, a need gap arises</mark> and we start to look for a solution. If they match, there is no need, so nothing gets bought.</li>
+   <li>The bigger the gap, the more intense the need: this is the <b>intensity of the need gap</b> that pushes motivation.</li></ul>
+   <p class="eg">You want to feel full (IS), but you are hungry (CS): a need gap, so you look for food.</p>
+   <p class="note">Not in your notes, but standard in consumer behaviour: the gap can open from either end. Usually marketers raise the ideal state (showing you a better version of life) rather than wait for the current state to drop.</p>
+  </section>
   <section class="blk" data-tab="How it works"><h3>The mechanism</h3>
    <ol class="steps v"><li>Ideal state (IS) vs current state (CS)</li><li>Need gap opens</li><li>Motivation / urge kicks in</li><li>Problem (push) and solution (pull) are weighed</li><li>Approach or avoidance decides the involvement</li></ol>
    <button class="tbtn" data-go="motivation" data-tabgo="1">See the full diagram from your notes, step by step →</button>
@@ -274,7 +313,7 @@ footer{color:var(--soft);font-size:14px}
  <header><h2>Motivation</h2><div class="tags"><span class="b">a force: push + pull</span><span class="g">value &amp; valence</span></div></header>
  <p class="lead">Only when the urge kicks in does one start to look for an option. There can be a need, but until motivation kicks in, one won't look for options. Motivation is a <b>vector quantity</b>: a force with direction (push or pull).</p>
  <div class="cols">
-  <section class="blk wide" data-tab="Page diagram"><h3>Need gap → motivation → valence: the whole page in one picture</h3>
+  <section class="blk wide" data-tab="Diagram &amp; valence"><h3>Need gap → motivation → valence: the whole page in one picture</h3>
    <p>This is the diagram from the first lecture's notes. Step through it to see how each part leads to the next.</p>
    <div class="seg" id="pd-steps" role="group" aria-label="Diagram walkthrough">
     <button data-s="0" aria-pressed="true">Whole diagram</button>
@@ -336,21 +375,27 @@ footer{color:var(--soft);font-size:14px}
     <div data-s="6" hidden><h4>6. Approach vs avoidance, and involvement</h4><p>Valence splits into two kinds:</p><ul><li><b>Approach</b>: choosing an option for its positive outcome, giving <b>↑ involvement</b>. <span class="eg">Close Up ad</span></li><li><b>Avoidance</b>: choosing an option to avoid a negative outcome, giving <b>↓ involvement</b>. <span class="eg">Colgate, Itch Guard ads</span></li></ul><p>The curved arrow runs from avoidance back to approach. Read with the rest of the notes: at the same value, approach creates higher involvement, so <mark>marketers enter the market with approach valence</mark>. (If values differ, avoidance wins, because fear is powerful.)</p></div>
    </div>
   </section>
-  <section class="blk" data-tab="Push &amp; pull"><h3>It depends on two things</h3>
+  <section class="blk" data-tab="Diagram &amp; valence"><h3>It depends on two things</h3>
    <h4>1. Problem (PUSH)</h4>
    <ul><li>Intensity of the need gap: how strong is the gap?</li><li>Involvement towards the problem</li></ul>
    <h4>2. Solution (PULL): outcome attractiveness</h4>
    <ul><li><mark>The effort one puts in ∝ the outcome attractiveness of the solution.</mark></li><li>The most attractive solution is the one with the highest <b>value</b> (benefits − cost).</li></ul>
   </section>
-  <section class="blk" data-tab="Valence"><h3>Valence: when options have the same value</h3>
+  <section class="blk" data-tab="Diagram &amp; valence"><h3>Valence: when options have the same value</h3>
    <p>If two options have the same value, <b>valence</b> decides. Valence can be towards the <b>product</b>, the <b>process</b> or the <b>problem</b>.</p>
    <ul><li><b>Approach valence</b>: choosing an option because it has a positive outcome. <span class="eg">Close Up ad</span></li>
    <li><b>Avoidance valence</b>: choosing an option to avoid a negative outcome. <span class="eg">Colgate and Itch Guard ads. Sensodyne offers a different value from Close Up and Colgate: sensitivity.</span></li></ul>
   </section>
-  <section class="blk" data-tab="Which valence wins"><h3>Which valence wins?</h3>
+  <section class="blk" data-tab="Diagram &amp; valence"><h3>Which valence wins?</h3>
    <ul><li>Same value: <b>approach</b> creates higher involvement than avoidance, so <mark>enter the market with approach valence</mark>.</li>
-   <li>Different value: <b>avoidance always wins</b>, because it carries very high involvement. Fear is powerful and can induce purchase.</li>
-   <li>Grudge purchases are basically avoidance.</li></ul>
+   <li>Different value: <b>avoidance always wins</b>, because it carries very high involvement. Fear is powerful and can induce purchase.</li></ul>
+  </section>
+  <section class="blk" data-tab="Diagram &amp; valence"><h3>Special case: grudge purchases</h3>
+   <p>A <b>grudge purchase</b> is one you make only because <mark>there is no other option</mark>. It doesn't fit neatly into either valence:</p>
+   <ul><li>It isn't <b>approach</b>: there is no positive outcome pulling you towards it.</li>
+   <li>It isn't an ordinary <b>avoidance</b> choice either: you aren't weighing options to escape a bad outcome. The purchase is forced on you, so you buy it unwillingly.</li></ul>
+   <p class="eg">Insurance, a replacement tyre after a puncture, paying a fine.</p>
+   <p>It comes up again under attitude (Selection set): buying because there is no other option.</p>
   </section>
   <section class="blk wide" data-tab="Motivational conflict"><h3>Motivational conflict: when value and valence are both the same</h3>
    <div class="scroll"><table class="stack">
@@ -368,7 +413,7 @@ footer{color:var(--soft);font-size:14px}
    <p class="eg">Laptop with 16 GB RAM (feature) → fast (advantage) → effective computing (benefit). "Doesn't hang" is avoidance; "good gaming" is approach.</p>
   </section>
   <section class="blk" data-tab="Research variables"><h3>Research variables</h3>
-   <ul class="chips"><li>Need: N1–N4</li><li>Intensity of need gap: H/M/L</li><li>Involvement towards problem: H/M/L</li><li>Involvement towards product: H/M/L</li><li>Involvement towards process: H/M/L</li><li>Motivation: H/M/L</li><li>Value: V1–V3</li><li>Benefits: B1–B3</li><li>Valence: approach / avoidance</li><li>Approach valence: H/M/L</li><li>Avoidance valence: H/M/L</li><li>Motivational conflict: the 3 types</li></ul>
+   <ul class="chips"><li>Need: N1, N2, N3, N4</li><li>Intensity of the need gap: High / Medium / Low</li><li>Involvement towards the problem: High / Medium / Low</li><li>Involvement towards the product: High / Medium / Low</li><li>Involvement towards the process: High / Medium / Low</li><li>Motivation: High / Medium / Low</li><li>Value of the options: V1, V2, V3</li><li>Benefits of the options: B1, B2, B3</li><li>Valence: approach / avoidance</li><li>Approach valence: High / Medium / Low</li><li>Avoidance valence: High / Medium / Low</li><li>Motivational conflict: approach–approach / approach–avoidance / avoidance–avoidance</li></ul>
   </section>
  </div>
 </article>
@@ -378,9 +423,26 @@ footer{color:var(--soft);font-size:14px}
  <header><h2>{ Awareness set }</h2><div class="tags"><span class="g">≈ 500 options</span><span class="b">built by Learning / Conditioning</span></div></header>
  <p class="lead">How do we arrive at a solution? The awareness set is constructed on the basis of <mark>learning / conditioning</mark>. There are three types.</p>
  <div class="cols">
-  <section class="blk" data-tab="Classical"><h3>1. Classical conditioning (Ivan Pavlov)</h3>
-   <p>Learning from an in-person source, or learning from ads.</p>
-   <ol class="steps v"><li>Unconditioned stimulus (UCS) → unconditioned response (UCR)</li><li>Neutral stimulus (NS) → no response (NR)</li><li>NS + UCS → UCR</li><li>Conditioned stimulus (CS) → conditioned response (CR)</li></ol>
+  <section class="blk wide" data-tab="Classical"><h3>1. Classical conditioning (Ivan Pavlov)</h3>
+   <p><mark>Learning by association</mark>: something that means nothing to you starts to trigger a reaction because it keeps showing up alongside something that already does. You learn it from an in-person source, or from ads.</p>
+   <h4>What the abbreviations mean</h4>
+   <dl class="abbr">
+    <dt>UCS</dt><dd><b>Unconditioned stimulus</b>: something that triggers a reaction naturally, with no learning needed.</dd>
+    <dt>UCR</dt><dd><b>Unconditioned response</b>: that natural, unlearned reaction to the UCS.</dd>
+    <dt>NS</dt><dd><b>Neutral stimulus</b>: something that triggers no reaction on its own.</dd>
+    <dt>NR</dt><dd><b>No response</b>: what the neutral stimulus produces before any learning.</dd>
+    <dt>CS</dt><dd><b>Conditioned stimulus</b>: the old neutral stimulus, after it has been paired with the UCS enough times.</dd>
+    <dt>CR</dt><dd><b>Conditioned response</b>: the learned reaction the CS now triggers on its own.</dd>
+   </dl>
+   <h4>Pavlov and the dog</h4>
+   <ol class="pav">
+    <li><span class="st">Step 1 · before</span><span class="sr">UCS → UCR</span>Food (UCS) makes the dog salivate (UCR). Nobody taught it that.</li>
+    <li><span class="st">Step 2 · before</span><span class="sr">NS → NR</span>A bell (NS) on its own does nothing (NR). It means nothing to the dog yet.</li>
+    <li><span class="st">Step 3 · during</span><span class="sr">NS + UCS → UCR</span>Pavlov rings the bell every time he brings the food. The dog salivates, because of the food. This is repeated many times.</li>
+    <li><span class="st">Step 4 · after</span><span class="sr">CS → CR</span>Now the bell alone (CS) makes the dog salivate (CR). It has learnt bell = food.</li>
+   </ol>
+   <h4>How marketers use it</h4>
+   <p>The brand is the bell. An ad keeps pairing the brand (NS) with something that already makes you feel good (UCS): music, a celebrity, a celebration. After enough repetitions, the brand alone (CS) brings back that feeling (CR). <span class="eg">Cadbury, shown again and again at celebrations, until Cadbury itself feels like celebration.</span></p>
   </section>
   <section class="blk" data-tab="Instrumental"><h3>2. Instrumental / operant conditioning</h3>
    <p><mark>Learning by doing.</mark> It has two parts:</p>
@@ -395,7 +457,10 @@ footer{color:var(--soft);font-size:14px}
    <p><mark>Learning from others' experience.</mark> A combination of classical and instrumental: they look and do, then you follow.</p>
    <ul><li><b>Slice-of-life ads</b> present something very natural. <span class="eg">Amul: Har Ghar Amul Ghar.</span></li>
    <li>All influencer and celebrity marketing is vicarious conditioning.</li>
-   <li>The person you learn from should have <b>authority</b> or <b>similarity / familiarity</b>.</li></ul>
+</ul>
+   <h4>Two modes: who you learn from</h4>
+   <ul><li><b>Person of authority</b>: someone whose expertise or status makes you trust them, so you copy what they use. <span class="eg">A dentist recommending a toothpaste.</span></li>
+   <li><b>Person of familiarity (similarity)</b>: someone like you, so you think "if it worked for them, it'll work for me". <span class="eg">Slice-of-life ads, everyday influencers, a friend.</span></li></ul>
   </section>
   <section class="blk" data-tab="Motivation vs learning"><h3>Motivation vs learning</h3>
    <p><mark>Motivation comes from within; learning is done from outside.</mark> They connect:</p>
@@ -403,8 +468,7 @@ footer{color:var(--soft);font-size:14px}
    <li><b>Positive reinforcement</b>: <span class="eg">dating-app ads to buy premium; someday one is motivated to buy, and then has a good date.</span></li></ul>
   </section>
   <section class="blk" data-tab="Research variables"><h3>Research variables</h3>
-   <ul class="chips"><li>Type of learning: classical / instrumental / vicarious</li><li>Effectiveness of classical conditioning</li><li>…of instrumental conditioning</li><li>…of positive reinforcement</li><li>…of negative reinforcement</li><li>…of vicarious conditioning</li><li>…of a person of authority</li><li>…of a person of similarity</li></ul>
-   <p class="note">Each effectiveness variable is rated H / M / L.</p>
+   <ul class="chips"><li>Type of learning: classical / instrumental / vicarious</li><li>Effectiveness of classical conditioning: High / Medium / Low</li><li>Effectiveness of instrumental conditioning: High / Medium / Low</li><li>Effectiveness of positive reinforcement: High / Medium / Low</li><li>Effectiveness of negative reinforcement: High / Medium / Low</li><li>Effectiveness of vicarious conditioning: High / Medium / Low</li><li>Effectiveness of a person of authority: High / Medium / Low</li><li>Effectiveness of a person of familiarity (similarity): High / Medium / Low</li></ul>
   </section>
  </div>
 </article>
@@ -419,28 +483,32 @@ footer{color:var(--soft);font-size:14px}
    <p class="eg">Hungry and asked the first time: "chhole bhature" (convenience attribute). The second time: "dosa" (indulgence attribute).</p>
    <p>Attributes are stored as <b>memory nodes</b>. When one is thought of, every node attached to it pops up. <mark>That is why the evoked set differs from situation to situation.</mark></p>
   </section>
-  <section class="blk" data-tab="STM → LTM"><h3>Short-term to long-term memory</h3>
+  <section class="blk" data-tab="Attributes"><h3>Short-term to long-term memory</h3>
    <ol class="steps"><li><b>STM</b> (volatile / episodic)</li><li><b>Encoding</b> via a brand tag</li><li><b>LTM</b></li><li><b>Decoding</b></li><li><b>Current memory</b></li></ol>
    <p>Things in STM, or even in LTM, often don't get recollected. To move them from STM to LTM, companies attach a <b>brand tag</b>; when one sees or hears the tag, the brand is brought to current memory.</p>
    <ul class="chips"><li>Brand name</li><li>Jingle</li><li>Tone</li><li>Voice</li><li>Colour</li><li>Fonts</li><li>Tagline</li><li>Ambassador</li><li>Mascot</li><li>Logo</li></ul>
    <p>Brands can use multiple tags. <span class="eg">Orange: Fanta. Red: Ferrari. "I'm lovin' it": McDonald's.</span> After encoding, any one element is enough to bring the brand back from LTM.</p>
   </section>
   <section class="blk" data-tab="Schema"><h3>Schema: how memory is stored</h3>
+   <svg class="dg" viewBox="0 0 720 400" role="img" aria-label="Schema: an indulgence node linked to spa, Chinese food and shopping at different distances; mom's food linked to comfort at home and premium away from home"><line class="ln" x1="200" y1="200" x2="200" y2="95"/><line class="ln" x1="200" y1="200" x2="58" y2="290"/><line class="ln" x1="200" y1="200" x2="330" y2="345"/><ellipse class="nd lp" cx="200" cy="200" rx="70" ry="30"/><text class="" x="200" y="206" text-anchor="middle">Indulgence</text><ellipse class="nd " cx="200" cy="80" rx="48" ry="26"/><text class="sm" x="200" y="86" text-anchor="middle">Spa</text><ellipse class="nd " cx="70" cy="300" rx="70" ry="26"/><text class="sm" x="70" y="306" text-anchor="middle">Chinese food</text><ellipse class="nd " cx="335" cy="355" rx="70" ry="26"/><text class="sm" x="335" y="361" text-anchor="middle">Shopping</text><text class="a xs" x="212" y="140">1st: closest</text><text class="a xs" x="96" y="236">2nd</text><text class="a xs" x="282" y="268">3rd: farthest</text><line class="ln" x1="560" y1="200" x2="560" y2="98"/><line class="ln la dash" x1="560" y1="200" x2="560" y2="302"/><ellipse class="nd lp" cx="560" cy="200" rx="72" ry="30"/><text class="" x="560" y="206" text-anchor="middle">Mom's food</text><ellipse class="nd " cx="560" cy="80" rx="64" ry="26"/><text class="sm" x="560" y="86" text-anchor="middle">Comfort</text><ellipse class="nd la" cx="560" cy="320" rx="64" ry="26"/><text class="sm" x="560" y="326" text-anchor="middle">Premium</text><text class="s xs" x="574" y="140">at home</text><text class="a xs" x="574" y="262">away from home</text><text class="s xs" x="360" y="30" text-anchor="middle">Each oval is a memory node; lines are associations</text></svg>
+   <p class="note">A first version of this diagram, to be revised.</p>
    <p>The structure of memory is a <mark>schema / associative network</mark>. Thinking of buying something triggers a node and the elements attached to it pop up. Sometimes a different element pops up. <span class="eg">Mom's food turns "premium" instead of "comfort" when you're away from home.</span></p>
    <p><mark>The brand closest to the node is recalled first.</mark> <span class="eg">Indulgence → spa, Chinese food, shopping.</span></p>
   </section>
-  <section class="blk" data-tab="Memory nodes"><h3>What brands do with nodes</h3>
+  <section class="blk wide" data-tab="Memory nodes"><h3>What brands do with nodes</h3>
    <p>Brands want to attach themselves to the <b>premium node</b>. A new brand has to dislodge the existing brand from that node.</p>
-   <p class="eg">MU wants the premium / disruptive node, but ISB already disrupted the ecosystem and sits closest to it. Dislodging ISB isn't possible, so MU attaches to the ISB node (a competitive <b>PoP</b>) and claims another node, innovative: "MU is the innovative disruptor" (a <b>PoD</b>, its unique position). When Mesa attaches to MU, it gets choked: MU won't let Mesa have a UG batch, takes its best students, and leaves it no chance of vicarious learning.</p>
+   <div class="side"><p class="eg">MU wants the premium / disruptive node, but ISB already disrupted the ecosystem and sits closest to it. Dislodging ISB isn't possible, so MU attaches to the ISB node (a competitive <b>PoP</b>) and claims another node, innovative: "MU is the innovative disruptor" (a <b>PoD</b>, its unique position). When Mesa attaches to MU, it gets choked: MU won't let Mesa have a UG batch, takes its best students, and leaves it no chance of vicarious learning.</p><svg class="dg" viewBox="0 0 540 380" role="img" aria-label="Disruptive node near ISB; MU attached to ISB as competitive PoP and to the Innovative node as PoD; Mesa attached to MU inside the city"><defs><marker id="a-mn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><ellipse cx="300" cy="200" rx="78" ry="160" fill="none" stroke="#2e8b57" stroke-width="2.5"/><text class="sm" style="fill:#2e8b57" x="352" y="56">City</text><line class="ln la" x1="140" y1="88" x2="252" y2="96"/><line class="ln ls dash" x1="120" y1="104" x2="262" y2="196" marker-end="url(#a-mn)"/><text class="s xs" x="98" y="176">far: needs learning</text><line class="ln" x1="300" y1="122" x2="300" y2="172"/><text class="b xs" x="310" y="152">competitive PoP</text><line class="ln" x1="340" y1="200" x2="420" y2="200"/><text class="a xs" x="384" y="190">PoD</text><line class="ln" x1="300" y1="228" x2="300" y2="282"/><text class="s xs" x="310" y="262">choked</text><ellipse class="nd " cx="96" cy="82" rx="64" ry="26"/><text class="sm" x="96" y="88" text-anchor="middle">Disruptive</text><ellipse class="nd " cx="300" cy="98" rx="44" ry="26"/><text class="sm" x="300" y="104" text-anchor="middle">ISB</text><ellipse class="nd lb" cx="300" cy="200" rx="44" ry="26"/><text class="sm" x="300" y="206" text-anchor="middle">MU</text><ellipse class="nd " cx="300" cy="306" rx="44" ry="26"/><text class="sm" x="300" y="312" text-anchor="middle">Mesa</text><ellipse class="nd " cx="474" cy="200" rx="62" ry="26"/><text class="sm" x="474" y="206" text-anchor="middle">Innovative</text><text class="a xs" x="420" y="246">unique position</text></svg></div>
   </section>
   <section class="blk" data-tab="Re-positioning"><h3>Re-positioning</h3>
    <p class="eg">Cadbury was attached to the celebration node, which got cluttered, so it moved to adult celebration and added a sexiness node to reach more people.</p>
    <p>This can't be done in one go: a <b>substantial variation</b> confuses existing customers and they walk away. Do it slowly through many small <b>cosmetic variations</b>, without detaching from the <b>core</b> (celebration). <mark>This is re-positioning.</mark></p>
   </section>
-  <section class="blk" data-tab="Positioning maps"><h3>Positioning map vs perceptual map</h3>
+  <section class="blk wide" data-tab="Positioning maps"><h3>Positioning map vs perceptual map</h3>
+   <div class="scroll"><svg class="dg big" viewBox="0 0 760 400" role="img" aria-label="Positioning map: MU in quadrant I below ISB, repositioning arrow to quadrant II. Perceptual map: MU in quadrant II, learning arrow to quadrant I. Green whitespace in quadrant IV of both"><defs><marker id="a-pm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><text class="a sm" x="175" y="28" text-anchor="middle">Positioning map (marketer)</text><line class="ln" x1="175" y1="50" x2="175" y2="305"/><line class="ln" x1="25" y1="175" x2="330" y2="175"/><text class="sm" x="167" y="62" text-anchor="end">Premium</text><text class="sm" x="330" y="199" text-anchor="end">Disruptive</text><text class="b sm" x="315" y="70">I</text><text class="b sm" x="32" y="70">II</text><text class="b sm" x="32" y="300">III</text><text class="b sm" x="315" y="300">IV</text><circle cx="253" cy="88" r="14" fill="none" stroke="var(--ink)" stroke-width="3"/><text class="xs" x="273" y="93">ISB</text><circle cx="235" cy="250" r="14" fill="none" stroke="#2e8b57" stroke-width="3"/><text class="a sm" x="575" y="28" text-anchor="middle">Perceptual map (consumer)</text><line class="ln" x1="575" y1="50" x2="575" y2="305"/><line class="ln" x1="425" y1="175" x2="730" y2="175"/><text class="sm" x="567" y="62" text-anchor="end">Premium</text><text class="sm" x="730" y="199" text-anchor="end">Disruptive</text><text class="b sm" x="715" y="70">I</text><text class="b sm" x="432" y="70">II</text><text class="b sm" x="432" y="300">III</text><text class="b sm" x="715" y="300">IV</text><circle cx="653" cy="88" r="14" fill="none" stroke="var(--ink)" stroke-width="3"/><text class="xs" x="673" y="93">ISB</text><circle cx="635" cy="250" r="14" fill="none" stroke="#2e8b57" stroke-width="3"/><circle cx="225" cy="125" r="14" fill="none" stroke="var(--red)" stroke-width="3"/><text class="a xs" x="245" y="130">MU</text><circle cx="85" cy="125" r="14" fill="none" stroke="#d9a400" stroke-width="3"/><line class="ln la" x1="207" y1="125" x2="104" y2="125" marker-end="url(#a-pm)"/><text class="a xs" x="118" y="114">reposition</text><circle cx="505" cy="125" r="14" fill="none" stroke="var(--red)" stroke-width="3"/><text class="a xs" x="472" y="105">MU</text><circle cx="625" cy="125" r="14" fill="none" stroke="#d9a400" stroke-width="3"/><line class="ln la" x1="524" y1="125" x2="606" y2="125" marker-end="url(#a-pm)"/><text class="a xs" x="540" y="114">learning</text><path class="ln" style="stroke:#2e8b57" d="M235 266 C260 380 610 380 635 266" marker-start="url(#a-pm)" marker-end="url(#a-pm)"/><text class="sm" style="fill:#2e8b57" x="435" y="372" text-anchor="middle">Identification of whitespaces (quadrant IV)</text></svg></div>
+   <p class="note">Redrawn from your notes (lecture 5). Axes: premium (up) and disruptive (right). Black = ISB, blue = MU today, yellow = where MU moves, green = whitespace.</p>
    <div class="mx"><div class="h"></div><div class="h">Positioning map</div><div class="h">Perceptual map</div>
     <div class="rh">Whose view</div><div>Marketer's POV: how the brand wants the market to see it</div><div>Consumer's POV: how consumers actually perceive the brand</div>
-    <div class="rh">MU</div><div>Disruptive + premium, slightly below ISB</div><div>Disruptive but <b>not</b> premium</div></div>
+    <div class="rh">MU</div><div>Disruptive + premium, slightly below ISB</div><div>Disruptive but <u>not</u> premium</div></div>
    <h4>What to do when they differ</h4>
    <ol><li><b>Learning</b>: use learning mechanisms to shift the consumer's view up into premium.</li><li><b>Re-position the brand</b> (if learning fails): accept the consumer's view and move the positioning.</li><li><b>Identify whitespaces</b>: if the premium quadrants are saturated, enter the empty one: disruptive but affordable.</li></ol>
   </section>
@@ -478,35 +546,24 @@ footer{color:var(--soft);font-size:14px}
    <li><b>Utility consideration</b>: internal reference price vs external reference price.</li></ol>
   </section>
   <section class="blk" data-tab="Total utility"><h3>Total utility = acquisition + transactional</h3>
+   <p>Utility consideration is the fourth way marketers cross the perceptual barrier. Consumers compare an <b>internal reference price</b> (what they think it should cost, from memory and past purchases) with the <b>external reference price</b> (the price they're shown: the MRP, the "was" price).</p>
+   <ul><li><b>Acquisition utility</b>: the value of the product itself, what you get. In the example, a suitcase worth ₹25,000.</li>
+   <li><b>Transactional utility</b>: the value of the deal, the reference price minus what you paid. ₹25,000 − ₹6,000 = ₹19,000.</li></ul>
    <div class="tool">
-    <div class="opts"><label>List price ₹ <input class="num-in" style="width:110px" type="number" id="tu-list" value="25000" min="0" step="500"></label><label>You pay ₹ <input class="num-in" style="width:110px" type="number" id="tu-paid" value="6000" min="0" step="500"></label></div>
+    <div class="opts"><label>Reference price ₹ <input class="num-in" style="width:110px" type="number" id="tu-list" value="25000" min="0" step="500"></label><label>You pay ₹ <input class="num-in" style="width:110px" type="number" id="tu-paid" value="6000" min="0" step="500"></label></div>
     <div class="bars" id="tu-bars"></div>
     <p class="verdict" id="tu-out"></p>
    </div>
-   <p class="note">Notes example: suitcase at ₹25,000, ₹6,000 after discount, TU = 25,000 + 19,000 = 44,000.</p>
+   <p class="note">Notes example: suitcase at ₹25,000, ₹6,000 after discount, TU = 25,000 + 19,000 = 44,000. This matches your notes. In Thaler's original model, acquisition utility is the product's value minus the price paid (₹25,000 − ₹6,000), which would give ₹38,000; your class uses the simpler version.</p>
    <p><mark>To make the product stand out: raise perceived value and enhance utility.</mark></p>
   </section>
   <section class="blk wide" data-tab="Assimilation–contrast"><h3>Assimilation–contrast theory</h3>
-   <div class="cols" style="columns:2 320px">
-    <div class="ladder">
-     <div class="zc"><span class="pr">₹1.2L</span><span>High implausible range: iPhone launch price</span></div>
-     <div class="zc"><span class="pr"></span><span>Zone of contrast → PoD</span></div>
-     <div><span class="pr">₹55–85K</span><span>Samsung's new phone</span></div>
-     <div class="z"><span class="pr">₹30–32K</span><span>High plausible range</span></div>
-     <div class="zp"><span class="pr"></span><span>Zone of assimilation → PoP</span></div>
-     <div class="z"><span class="pr">₹9.5–10K</span><span>Low plausible range</span></div>
-     <div class="zc"><span class="pr"></span><span>Zone of contrast → PoD</span></div>
-     <div class="zc"><span class="pr">₹251</span><span>Low implausible range</span></div>
-    </div>
-    <div>
-     <ol><li>The iPhone enters at ₹1.2L, in the high implausible range, so many reject it at first.</li>
-     <li>Apple sticks to the price: "an iPhone is an iPhone, not a random phone."</li>
-     <li>Samsung launches at ₹55–85K. Consumers say: not as posh as an iPhone, but better than Vivo. Samsung pulls the market price up.</li>
-     <li>The iPhone jumps from the high implausible to the high plausible range, and consumers buy it.</li></ol>
-     <p><mark>This is how a PoD turns into a PoP</mark>, so the brand has to introduce intangibles. <span class="eg">Apple introduced its ecosystem + design.</span></p>
-     <p class="key">The fundamental foundation of perception: how can a brand come in and create a PoD?</p>
-    </div>
-   </div>
+   <p>Step through the diagram from your notes (lecture 8) to see how a price that is rejected can become accepted.</p>
+   <div class="seg" data-walk="acw" role="group" aria-label="Assimilation–contrast walkthrough"><button data-s="1" aria-pressed="true">1. The price ladder</button><button data-s="2" aria-pressed="false">2. The zones</button><button data-s="3" aria-pressed="false">3. iPhone enters</button><button data-s="4" aria-pressed="false">4. Samsung launches</button><button data-s="5" aria-pressed="false">5. The market price moves up</button><button data-s="6" aria-pressed="false">6. iPhone becomes plausible</button></div>
+   <div class="scroll"><svg class="dg big walk" id="acw" viewBox="0 0 960 430" role="img" aria-label="Assimilation contrast theory: price lines from 251 rupees to 1.2 lakh, zones of contrast and assimilation, and how the iPhone moves into the plausible range"><defs><marker id="a-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs><g data-s="2" data-until="4"><rect x="120" y="50" width="440" height="142" fill="#d9534f" opacity=".14"/><rect x="120" y="192" width="440" height="126" fill="#2e8b57" opacity=".16"/><rect x="120" y="318" width="440" height="80" fill="#d9534f" opacity=".14"/><path class="ln lp" d="M760 54V188M760 198V314M760 324V394" marker-start="url(#a-ac)" marker-end="url(#a-ac)"/><text class="p sm" x="772" y="121">PoD</text><text class="s xs" x="772" y="141">zone of contrast</text><text class="p sm" x="772" y="255">PoP</text><text class="s xs" x="772" y="275">zone of assimilation</text><text class="p sm" x="772" y="358">PoD</text><text class="s xs" x="772" y="378">zone of contrast</text></g><g data-s="5" data-until="5"><rect x="120" y="50" width="440" height="75" fill="#d9534f" opacity=".14"/><rect x="120" y="125" width="440" height="165" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="6"><rect x="120" y="36" width="440" height="254" fill="#2e8b57" opacity=".16"/><rect x="120" y="290" width="440" height="108" fill="#d9534f" opacity=".14"/></g><g data-s="1"><line class="ln la" x1="120" y1="50" x2="560" y2="50" stroke-width="2.5"/><line class="ln lb" x1="120" y1="180" x2="560" y2="180" stroke-width="2.5"/><line class="ln " x1="120" y1="192" x2="560" y2="192" stroke-width="2.5"/><line class="ln ls dash" x1="120" y1="250" x2="560" y2="250" stroke-width="1.5"/><line class="ln " x1="120" y1="318" x2="560" y2="318" stroke-width="2.5"/><line class="ln lb" x1="120" y1="330" x2="560" y2="330" stroke-width="2.5"/><line class="ln la" x1="120" y1="398" x2="560" y2="398" stroke-width="2.5"/><text class="sm a" x="110" y="55" text-anchor="end">₹1.2L</text><text class="sm b" x="110" y="179" text-anchor="end">₹32K</text><text class="sm " x="110" y="203" text-anchor="end">₹30K</text><text class="sm s" x="110" y="255" text-anchor="end">₹26K</text><text class="sm " x="110" y="317" text-anchor="end">₹10K</text><text class="sm b" x="110" y="341" text-anchor="end">₹9.5K</text><text class="sm a" x="110" y="403" text-anchor="end">₹251</text><text class="sm a" x="574" y="55">High implausible range</text><text class="sm c" x="574" y="191">High plausible range</text><text class="sm c" x="574" y="329">Low plausible range</text><text class="sm a" x="574" y="403">Low implausible range</text></g><g data-s="3"><circle cx="200" cy="50" r="9" fill="var(--red)"/><text class="a sm" x="216" y="38">iPhone enters at ₹1.2L: rejected by many</text></g><g data-s="4"><line class="ln lc" x1="120" y1="125" x2="560" y2="125" stroke-width="3"/><text class="sm c" x="110" y="130" text-anchor="end">₹55K</text><text class="c sm" x="200" y="115">Samsung at ₹55–85K: "better than Vivo"</text></g><g data-s="5"><line class="ln lb" x1="300" y1="194" x2="300" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="400" y1="194" x2="400" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="500" y1="194" x2="500" y2="133" marker-end="url(#a-ac)"/><line class="ln lb" x1="290" y1="316" x2="320" y2="296" marker-end="url(#a-ac)"/><line class="ln lb" x1="390" y1="316" x2="420" y2="296" marker-end="url(#a-ac)"/><line class="ln lb" x1="490" y1="316" x2="520" y2="296" marker-end="url(#a-ac)"/><text class="b sm" x="574" y="130">plausible range moves up</text></g><g data-s="6"><line class="ln la" x1="200" y1="62" x2="200" y2="176" stroke-width="3" marker-end="url(#a-ac)"/><text class="a sm" x="574" y="78">iPhone now plausible: PoD → PoP</text></g></svg></div>
+   <div class="pd-text" data-walktext="acw"><div data-s="1"><p>Consumers carry a ladder of prices in their head for a category. Prices in the <b>plausible ranges</b> (₹30–32K at the top, ₹9.5–10K at the bottom) feel acceptable. Prices beyond them are <b>implausible</b>: ₹1.2L is too expensive to take seriously, ₹251 is too cheap to trust.</p></div><div data-s="2" hidden><p>Between the two plausible ranges is the <b>zone of assimilation</b>: prices here all feel "about the same", so products compete on points of parity (<b>PoP</b>). Outside it are two <b>zones of contrast</b>: a price there stands out as different, a point of difference (<b>PoD</b>), and is pushed away.</p></div><div data-s="3" hidden><p>The iPhone enters at ₹1.2L, in the high implausible range, so it gets rejected at first by many. But Apple sticks to the price: "an iPhone is an iPhone, not a random phone."</p></div><div data-s="4" hidden><p>Samsung launches a new phone at ₹55–85K. Consumers say it isn't as posh as an iPhone, but it's better than Vivo, and they accept it.</p></div><div data-s="5" hidden><p><mark>Samsung pulls the market price up.</mark> What consumers accept as a high-but-plausible price rises towards ₹55–85K, and the whole plausible range shifts upwards.</p></div><div data-s="6" hidden><p>The iPhone jumps from the high implausible range to the high plausible range, and consumers buy it. <mark>This is how a PoD turns into a PoP</mark>, so Apple has to introduce intangibles to stand apart again. <span class="eg">Apple introduced its ecosystem + design.</span></p></div></div>
+   <p class="key">The fundamental foundation of perception: how can a brand come in and create a PoD?</p>
+   <p class="note">My reading of the arrows in your drawing: the blue arrows show the plausible range moving up, the red ones show the iPhone being pulled into it. Tell me if your professor meant something different.</p>
   </section>
  </div>
 </article>
@@ -573,7 +630,19 @@ footer{color:var(--soft);font-size:14px}
  <header><h2>{ Decision making }</h2><div class="tags"><span class="g">2–3 options</span><span class="b">the Choice set</span></div></header>
  <p class="lead">The final stage. <mark>This is where the choice set happens, and it is a very quick process.</mark> At this step there aren't many attributes (2–3 at most) and they carry equal weight. Certain decision-making rules decide.</p>
  <div class="cols">
-  <section class="blk wide" data-tab="Try the rules"><h3>Try the rules on the class example</h3>
+  <section class="blk wide" data-tab="The rules"><h3>Three types of decision rules</h3>
+   <div class="tri">
+    <div><h4>Compensatory</h4><p class="sub">add everything up</p>
+     <ul><li>Choose the option with the <b>highest overall score</b>.</li><li>A low score on one attribute is <b>compensated</b> by a high score on another.</li><li class="eg">Option D, with 41.</li></ul></div>
+    <div><h4>Non-compensatory</h4><p class="sub">cut-offs, no trading</p>
+     <ul><li>One high score <b>can't</b> make up for another low one.</li>
+     <li><b>Conjunctive</b>: a minimum cut-off (say 6) on every attribute; below it, the option is out. <span class="eg">She should be a graduate. B and C are cancelled.</span></li>
+     <li><b>Disjunctive</b>: a maximum cut-off (say 9); scoring 9 on any attribute gets automatic selection. <span class="eg">Wealth. C and D are selected.</span></li></ul></div>
+    <div><h4>Lexicographic</h4><p class="sub">one attribute decides</p>
+     <ul><li>At the last second, one attribute suddenly gains weight.</li><li>Whichever option scores highest on it is the final choice.</li></ul></div>
+   </div>
+  </section>
+  <section class="blk wide" data-tab="The rules"><h3>Now try them on the class example</h3>
    <p>Someone choosing a partner scores four options, A–D, on six attributes.</p>
    <div class="tool">
     <div class="seg" id="dm-rules" role="group" aria-label="Decision rule">
@@ -591,17 +660,6 @@ footer{color:var(--soft);font-size:14px}
     <div class="scroll"><table class="dm" id="dm"></table></div>
     <p class="verdict" id="dm-out"></p>
    </div>
-  </section>
-  <section class="blk" data-tab="Compensatory"><h3>1. Compensatory rule</h3>
-   <p>Choose the option with the <b>highest overall score</b>. When the overall is highest, some lower scores are compensated by higher ones. <span class="eg">Option D, 41.</span></p>
-  </section>
-  <section class="blk" data-tab="Non-compensatory"><h3>2. Non-compensatory rules</h3>
-   <p>One score being high <b>can't</b> compensate for another being low.</p>
-   <h4>Conjunctive rule</h4><p>A <b>minimum cut-off</b> (say 6): every attribute must score at least 6, else the option is out. <span class="eg">She should be a graduate. B and C are cancelled.</span></p>
-   <h4>Disjunctive rule</h4><p>A <b>maximum cut-off</b> (say 9): scoring 9 on any attribute gets automatic selection, no minimums. <span class="eg">Wealth. C and D are selected.</span></p>
-  </section>
-  <section class="blk" data-tab="Lexicographic"><h3>3. Lexicographic rule</h3>
-   <p>At the last second, one particular attribute suddenly gains weight, and whichever option scores highest on it is the final choice.</p>
   </section>
   <section class="blk" data-tab="Order of rules"><h3>The order people apply them</h3>
    <ol class="steps"><li>Conjunctive: eliminate</li><li>Disjunctive: eliminate more</li><li>Compensatory: overall</li><li>Lexicographic: final call</li></ol>
@@ -652,34 +710,53 @@ footer{color:var(--soft);font-size:14px}
  <header><h2>Personality</h2><div class="tags"><span class="p">acts on every stage of the flow</span></div></header>
  <p class="lead">What the consumer considers is based on who they are. That is where personality comes in. <mark>80–90% is the personality we are</mark>; the remaining 10–20% is explained by the multiphrenic self and personality traits.</p>
  <div class="cols">
-  <section class="blk" data-tab="Freud"><h3>Freud: three dimensions</h3>
-   <ul><li><b>Id</b>: seeks instant gratification.</li><li><b>Ego</b>: the actual self, between id and superego.</li><li><b>Superego</b>: the "godly" self that makes you follow social norms.</li></ul>
-   <p>Id and superego combine, which is why we're called social animals; where the id dominates, the superego has to dominate. For Freud everything connected to sex, the primal need: humans are the only species that can control and be sensual at will. <mark>But Freud couldn't classify people by these personalities.</mark></p>
+  <section class="blk" data-tab="Freud"><h3>Freud: three parts of personality</h3>
+   <p>According to Freud, every personality is made of three parts that are always pulling against each other:</p>
+   <ul><li><b>Id</b>: the primal part that wants <b>instant gratification</b>. "I want it now."</li>
+   <li><b>Superego</b>: the "godly", rule-following part that makes you obey <b>social norms</b>. "You shouldn't."</li>
+   <li><b>Ego</b>: your <b>actual self</b>, the part in between that balances the id and the superego and decides what you actually do.</li></ul>
+   <h4>How they work together</h4>
+   <ul><li>We have both the id's urges and the superego's norms, and living with both is what makes us <b>social animals</b>.</li>
+   <li>The stronger the id's urge, the harder the superego has to work to keep it in check. The ego is where the two settle.</li>
+   <li>For Freud, the urges of the id all trace back to sex, the <b>primal need</b>. Humans are the only species that can both control that urge and act on it at will.</li></ul>
+   <p><mark>The limitation: Freud couldn't use these three parts to classify people into personality types.</mark> That is the gap Jung filled.</p>
   </section>
-  <section class="blk" data-tab="Jung"><h3>Carl Gustav Jung</h3>
-   <p>Drew on dramaturgy and classified people into types (hero, rebel and so on). But these personalities are relative to the situation: a person can have different personas in different situations, learn new ones, or go to different places to fulfil them.</p>
+  <section class="blk wide" data-tab="Jung"><h3>Carl Gustav Jung: archetypes</h3>
+   <p>Jung drew on dramaturgy and classified people into <b>archetypes</b> (hero, rebel and so on). But these personalities are <mark>relative to the situation</mark>: a person can have different personas in different situations, learn new ones, or go to different places to fulfil them.</p>
+   <h4>The 12 archetypes</h4>
+   <div class="side"><svg class="dg" viewBox="0 0 720 720" style="max-width:560px" role="img" aria-label="Wheel of the 12 archetypes in four groups: freedom, mastery, belonging and stability"><path d="M360.0 268.0L360.0 92.0A268 268 0 0 1 494.0 127.9L406.0 280.3A92 92 0 0 0 360.0 268.0z" fill="#e3edf8" stroke="#fff" stroke-width="3"/><path d="M406.0 280.3L494.0 127.9A268 268 0 0 1 592.1 226.0L439.7 314.0A92 92 0 0 0 406.0 280.3z" fill="#e3edf8" stroke="#fff" stroke-width="3"/><path d="M439.7 314.0L592.1 226.0A268 268 0 0 1 628.0 360.0L452.0 360.0A92 92 0 0 0 439.7 314.0z" fill="#e3edf8" stroke="#fff" stroke-width="3"/><path d="M452.0 360.0L628.0 360.0A268 268 0 0 1 592.1 494.0L439.7 406.0A92 92 0 0 0 452.0 360.0z" fill="#fbe6e3" stroke="#fff" stroke-width="3"/><path d="M439.7 406.0L592.1 494.0A268 268 0 0 1 494.0 592.1L406.0 439.7A92 92 0 0 0 439.7 406.0z" fill="#fbe6e3" stroke="#fff" stroke-width="3"/><path d="M406.0 439.7L494.0 592.1A268 268 0 0 1 360.0 628.0L360.0 452.0A92 92 0 0 0 406.0 439.7z" fill="#fbe6e3" stroke="#fff" stroke-width="3"/><path d="M360.0 452.0L360.0 628.0A268 268 0 0 1 226.0 592.1L314.0 439.7A92 92 0 0 0 360.0 452.0z" fill="#e2f2ef" stroke="#fff" stroke-width="3"/><path d="M314.0 439.7L226.0 592.1A268 268 0 0 1 127.9 494.0L280.3 406.0A92 92 0 0 0 314.0 439.7z" fill="#e2f2ef" stroke="#fff" stroke-width="3"/><path d="M280.3 406.0L127.9 494.0A268 268 0 0 1 92.0 360.0L268.0 360.0A92 92 0 0 0 280.3 406.0z" fill="#e2f2ef" stroke="#fff" stroke-width="3"/><path d="M268.0 360.0L92.0 360.0A268 268 0 0 1 127.9 226.0L280.3 314.0A92 92 0 0 0 268.0 360.0z" fill="#ece8f5" stroke="#fff" stroke-width="3"/><path d="M280.3 314.0L127.9 226.0A268 268 0 0 1 226.0 127.9L314.0 280.3A92 92 0 0 0 280.3 314.0z" fill="#ece8f5" stroke="#fff" stroke-width="3"/><path d="M314.0 280.3L226.0 127.9A268 268 0 0 1 360.0 92.0L360.0 268.0A92 92 0 0 0 314.0 280.3z" fill="#ece8f5" stroke="#fff" stroke-width="3"/><circle cx="360" cy="360" r="86" fill="var(--bg)" stroke="var(--rule)" stroke-width="2"/><text x="360" y="356" text-anchor="middle">12</text><text class="sm" x="360" y="380" text-anchor="middle">archetypes</text><text class="sm" x="407.9" y="181.3" text-anchor="middle">Innocent</text><text class="s xs" x="407.9" y="199.3" text-anchor="middle">Dove</text><text class="sm" x="490.8" y="229.2" text-anchor="middle">Sage</text><text class="s xs" x="490.8" y="247.2" text-anchor="middle">Google</text><text class="sm" x="538.7" y="312.1" text-anchor="middle">Explorer</text><text class="s xs" x="538.7" y="330.1" text-anchor="middle">Jeep</text><text class="sm" x="538.7" y="407.9" text-anchor="middle">Outlaw</text><text class="s xs" x="538.7" y="425.9" text-anchor="middle">Harley-Davidson</text><text class="sm" x="490.8" y="490.8" text-anchor="middle">Magician</text><text class="s xs" x="490.8" y="508.8" text-anchor="middle">Disney</text><text class="sm" x="407.9" y="538.7" text-anchor="middle">Hero</text><text class="s xs" x="407.9" y="556.7" text-anchor="middle">Nike</text><text class="sm" x="312.1" y="538.7" text-anchor="middle">Lover</text><text class="s xs" x="312.1" y="556.7" text-anchor="middle">Chanel</text><text class="sm" x="229.2" y="490.8" text-anchor="middle">Jester</text><text class="s xs" x="229.2" y="508.8" text-anchor="middle">M&amp;M's</text><text class="sm" x="181.3" y="407.9" text-anchor="middle">Everyman</text><text class="s xs" x="181.3" y="425.9" text-anchor="middle">IKEA</text><text class="sm" x="181.3" y="312.1" text-anchor="middle">Caregiver</text><text class="s xs" x="181.3" y="330.1" text-anchor="middle">Johnson &amp; Johnson</text><text class="sm" x="229.2" y="229.2" text-anchor="middle">Ruler</text><text class="s xs" x="229.2" y="247.2" text-anchor="middle">Rolex</text><text class="sm" x="312.1" y="181.3" text-anchor="middle">Creator</text><text class="s xs" x="312.1" y="199.3" text-anchor="middle">LEGO</text><text class="p" x="580.6" y="145.4" text-anchor="middle">Freedom</text><text class="p" x="580.6" y="586.6" text-anchor="middle">Mastery</text><text class="p" x="139.4" y="586.6" text-anchor="middle">Belonging</text><text class="p" x="139.4" y="145.4" text-anchor="middle">Stability</text></svg>
+   <div class="scroll"><table class="stack"><thead><tr><th>Archetype</th><th>Group</th><th>Core desire</th><th>Brand eg</th></tr></thead><tbody><tr><td><b>Innocent</b></td><td>Freedom</td><td>to be safe and happy</td><td>Dove</td></tr><tr><td><b>Sage</b></td><td>Freedom</td><td>to understand the world</td><td>Google</td></tr><tr><td><b>Explorer</b></td><td>Freedom</td><td>to be free to discover</td><td>Jeep</td></tr><tr><td><b>Outlaw (Rebel)</b></td><td>Mastery</td><td>to break the rules</td><td>Harley-Davidson</td></tr><tr><td><b>Magician</b></td><td>Mastery</td><td>to make dreams come true</td><td>Disney</td></tr><tr><td><b>Hero</b></td><td>Mastery</td><td>to prove worth through courage</td><td>Nike</td></tr><tr><td><b>Lover</b></td><td>Belonging</td><td>intimacy and pleasure</td><td>Chanel</td></tr><tr><td><b>Jester</b></td><td>Belonging</td><td>to enjoy the moment</td><td>M&amp;M's</td></tr><tr><td><b>Everyman</b></td><td>Belonging</td><td>to belong and fit in</td><td>IKEA</td></tr><tr><td><b>Caregiver</b></td><td>Stability</td><td>to protect and care for others</td><td>Johnson &amp; Johnson</td></tr><tr><td><b>Ruler</b></td><td>Stability</td><td>control and order</td><td>Rolex</td></tr><tr><td><b>Creator</b></td><td>Stability</td><td>to make something that lasts</td><td>LEGO</td></tr></tbody></table></div></div>
+   <p class="note">Not in your notes. The 12-archetype set used in branding comes from Margaret Mark and Carol Pearson's <i>The Hero and the Outlaw</i> (2001), which builds on Jung's archetypes. Brand examples are the ones commonly cited for each.</p>
   </section>
-  <section class="blk" data-tab="Horney"><h3>Karen Horney</h3>
+  <section class="blk wide" data-tab="Horney"><h3>Karen Horney</h3>
    <ul><li>When young, personality is fluid; it solidifies with age.</li><li>It's problematic when it solidifies at a young age, most likely due to trauma.</li><li>Once solid, it can still change after major incidents: the birth of a child, the death of a loved one.</li><li>The moment personality shifts, the person experiences depression.</li></ul>
-  </section>
-  <section class="blk wide" data-tab="Horney's types"><h3>Horney's three personality types, on Maslow's triangle</h3>
-   <div class="scroll"><table class="stack">
-    <thead><tr><th>Type</th><th>Maslow level</th><th>The person</th><th>Example ads</th></tr></thead>
-    <tbody>
-     <tr><td><b>Compliant</b></td><td>Social</td><td>Follows norms, has a desire to belong, needs affiliation</td><td>Corona: the norm of getting up and going out with friends</td></tr>
-     <tr><td><b>Aggressive</b></td><td>Esteem</td><td>Seeks success and power; needs esteem and achievement</td><td>Microsoft Copilot ("Watch me"), Nandu lungi</td></tr>
-     <tr><td><b>Detached</b></td><td>Self-actualisation</td><td>Breaks rules, challenges the status quo, high need for self-actualisation and self-power</td><td>Lincoln Aviator, Tag Heuer, Apple "Think Different"</td></tr>
-    </tbody></table></div>
+   <h4>Three personality types, on Maslow's triangle</h4>
+   <div class="tri">
+    <div><h4>Compliant</h4><p class="sub">Social need · moves <b>towards</b> people</p><svg viewBox="0 0 120 92" aria-hidden="true"><polygon points="60.0,4.0 60.0,4.0 71.2,20.8 48.8,20.8" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="48.8,20.8 71.2,20.8 82.4,37.6 37.6,37.6" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="37.6,37.6 82.4,37.6 93.6,54.4 26.4,54.4" fill="var(--purple)" stroke="#fff" stroke-width="1.5"/><polygon points="26.4,54.4 93.6,54.4 104.8,71.2 15.2,71.2" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="15.2,71.2 104.8,71.2 116.0,88.0 4.0,88.0" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/></svg>
+     <ul><li>Follows norms; has a desire to belong and a need for affiliation.</li>
+     <li><b>Sets them apart:</b> they choose by "will this help me fit in?" They buy what their group buys.</li>
+     <li class="eg">Corona: the norm of getting up and going out with friends.</li></ul></div>
+    <div><h4>Aggressive</h4><p class="sub">Esteem need · moves <b>against</b> people</p><svg viewBox="0 0 120 92" aria-hidden="true"><polygon points="60.0,4.0 60.0,4.0 71.2,20.8 48.8,20.8" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="48.8,20.8 71.2,20.8 82.4,37.6 37.6,37.6" fill="var(--purple)" stroke="#fff" stroke-width="1.5"/><polygon points="37.6,37.6 82.4,37.6 93.6,54.4 26.4,54.4" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="26.4,54.4 93.6,54.4 104.8,71.2 15.2,71.2" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="15.2,71.2 104.8,71.2 116.0,88.0 4.0,88.0" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/></svg>
+     <ul><li>Seeks success and power; needs esteem and achievement.</li>
+     <li><b>Sets them apart:</b> they choose by "will this put me ahead of others?" They want to win and be seen winning.</li>
+     <li class="eg">Microsoft Copilot ("Watch me"), Nandu lungi.</li></ul></div>
+    <div><h4>Detached</h4><p class="sub">Self-actualisation need · moves <b>away</b> from people</p><svg viewBox="0 0 120 92" aria-hidden="true"><polygon points="60.0,4.0 60.0,4.0 71.2,20.8 48.8,20.8" fill="var(--purple)" stroke="#fff" stroke-width="1.5"/><polygon points="48.8,20.8 71.2,20.8 82.4,37.6 37.6,37.6" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="37.6,37.6 82.4,37.6 93.6,54.4 26.4,54.4" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="26.4,54.4 93.6,54.4 104.8,71.2 15.2,71.2" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/><polygon points="15.2,71.2 104.8,71.2 116.0,88.0 4.0,88.0" fill="#ece8f5" stroke="#fff" stroke-width="1.5"/></svg>
+     <ul><li>Breaks rules and challenges the status quo; high need for self-actualisation and self-power.</li>
+     <li><b>Sets them apart:</b> they choose by "does this let me be my own person?" They ignore what the group thinks.</li>
+     <li class="eg">Lincoln Aviator, Tag Heuer, Apple "Think Different".</li></ul></div>
+   </div>
    <p>Together, compliant, aggressive and detached are the <mark>trio of needs</mark>.</p>
+   <p class="note">"Towards / against / away from people" are Horney's own terms, added from outside your notes.</p>
   </section>
+
   <section class="blk" data-tab="Multiphrenic self"><h3>1. Multiphrenic self (Goffman)</h3>
    <p>Goffman first elaborated this using dramaturgy: life is like a drama, and you do a <mark>self-presentation</mark> before the audience, depending on who the audience is.</p>
    <div class="mx"><div class="h"></div><div class="h">Self</div><div class="h">Social</div>
     <div class="rh">Actual</div><div><b>Actual self</b>Who am I?</div><div><b>Social self</b>Who do others think I am?</div>
     <div class="rh">Ideal</div><div><b>Ideal self</b>Who do I want to be?</div><div><b>Ideal social self</b>Who do I want others to think I am?</div></div>
   </section>
-  <section class="blk" data-tab="Traits"><h3>2. Personality traits</h3>
-   <p>Mostly inborn, and <b>non-orthogonal</b>: one may or may not be the opposite of another. Each is rated H / M / L.</p>
+  <section class="blk" data-tab="Research variables"><h3>2. Personality traits (research variables)</h3>
+   <p>Mostly inborn, and <b>non-orthogonal</b>: one may or may not be the opposite of another. Each is measured as High / Medium / Low.</p>
    <details open><summary>Product and belief traits</summary>
    <ul><li><b>Consumer innovativeness</b> (product): uses the same product in different ways; develops behavioural loyalty quickly. <span class="eg">Apple; making lassi in a washing machine.</span></li>
    <li><b>Dogmatism</b> (belief): unwillingness to change one's belief, not the product; this is where cults form. <mark>Vicarious learning from a high-authority person who induces fear can change the belief.</mark></li>
@@ -988,6 +1065,15 @@ function pdStep(s){
 pdB.forEach(b=>b.addEventListener('click',()=>pdStep(b.dataset.s)));
 $('pd').querySelectorAll('g[data-s]').forEach(g=>g.addEventListener('click',()=>pdStep(g.dataset.s)));
 pdStep(0);
+
+/* generic step-through diagrams */
+document.querySelectorAll('[data-walk]').forEach(bar=>{
+ const id=bar.dataset.walk,svg=$(id),bs=[...bar.querySelectorAll('button')],tx=[...document.querySelectorAll('[data-walktext="'+id+'"] > div')];
+ function go(s){s=+s;bs.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===s?'true':'false'));
+  svg.querySelectorAll('g[data-s]').forEach(g=>{const k=+g.dataset.s,u=g.dataset.until;g.classList.toggle('hid',k>s||(u!=null&&s>+u));g.classList.toggle('on',k===s)});
+  tx.forEach(d=>d.hidden=+d.dataset.s!==s)}
+ bs.forEach(b=>b.addEventListener('click',()=>go(b.dataset.s)));go(bs[0].dataset.s);
+});
 
 show(location.hash.slice(1)||'overview',false);
 drawArcs();
